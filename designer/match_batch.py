@@ -26,7 +26,7 @@ import re
 import sys
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-CONFIRMED, FO = "Confirmed Forms(74)", "FO Data Line"
+FO = "FO Data Line"
 
 
 def norm(text):
@@ -40,6 +40,8 @@ def main():
     tag = (sys.argv[sys.argv.index("--tag") + 1] if "--tag" in sys.argv
            else os.path.basename(os.path.normpath(batch)).replace(" batch", ""))
     table = json.load(open(table_path, encoding="utf-8"))
+    # (the sheet the designer opens on: "Confirmed Forms(74)", then "(83)")
+    CONFIRMED = table["defaultSheet"]
     rows = {}
     for r in table["rows"]:
         rows.setdefault((r["sheet"], norm(r["formName"])), r)
@@ -50,6 +52,13 @@ def main():
     for m in json.load(open(os.path.join(HERE, "designer", "form_matches.json"), encoding="utf-8")):
         if m.get("match") == "exact":
             known.setdefault(norm(m["file"]), []).append(m["production name"].strip())
+    # files named apart from their row in the batch's own workbook
+    for f, row in (("Investment Shares - Class I Investment Shares Buyer Request",
+                    "Investment Shares - Class I Buyer Request"),
+                   # ("Class l" with a lower-case L in the file name)
+                   ("Investment Shares - Class l TFSA Application",
+                    "Investment Shares - Class I Share TFSA Application")):
+        known.setdefault(norm(f), [row])
     out = []
     for f in sorted(os.listdir(batch)):
         if not f.lower().endswith(".pdf"):
