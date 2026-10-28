@@ -1,6 +1,7 @@
 """Which form-table row each form of a batch is, and the Config it gets.
 
     python designer/match_batch.py "2026-10-22 batch" designer/form_table_2026-10-22.json
+    python designer/match_batch.py "10 28 batch/03 BA Cleaned - Ready For Designer" designer/form_table_2026-10-22.json --tag 10-28
 
 A batch arrives with its own copy of Combined Form Requirements (read into
 the table JSON by form_table.mjs). Each form takes, as the designer's
@@ -34,7 +35,10 @@ def norm(text):
 
 def main():
     batch, table_path = sys.argv[1], sys.argv[2]
-    tag = os.path.basename(os.path.normpath(batch)).replace(" batch", "")
+    # (a batch whose PDFs sit in a subfolder - "10 28 batch/03 BA Cleaned -
+    #  Ready For Designer" - names its tag: --tag 10-28)
+    tag = (sys.argv[sys.argv.index("--tag") + 1] if "--tag" in sys.argv
+           else os.path.basename(os.path.normpath(batch)).replace(" batch", ""))
     table = json.load(open(table_path, encoding="utf-8"))
     rows = {}
     for r in table["rows"]:

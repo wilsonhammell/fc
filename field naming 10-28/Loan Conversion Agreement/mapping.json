@@ -1,0 +1,296 @@
+{
+ "as_is": true,
+ "items": {
+  "F1": {
+   "name": "PRIMARY_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "",
+   "desc": "Member's full legal name"
+  },
+  "F2": {
+   "name": "SIGNER1_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "",
+   "desc": "Signer 1's full legal name"
+  },
+  "F3": {
+   "name": "PRIMARY_BRANCH",
+   "kind": "db",
+   "label": "Mortgage/Loan No.:",
+   "desc": "Loan number part 1: branch number"
+  },
+  "F4": {
+   "name": "PRIMARY_MEMBER_NUMBER",
+   "kind": "db",
+   "label": "Mortgage/Loan No.:",
+   "desc": "Loan number part 2: member number"
+  },
+  "F5": {
+   "name": "LOAN_SUB",
+   "kind": "candidate",
+   "label": "Mortgage/Loan No.:",
+   "desc": "Loan number part 3: the loan's sub number",
+   "save": true
+  },
+  "F6": {
+   "name": "PRIMARY_MAIL_ADDR_LINE1",
+   "kind": "candidate",
+   "label": "",
+   "desc": "Member's mailing address, line 1 (the merge's address lines; the DB list has PRIMARY_MAIL_FULL_LINE as one line, or legal street/city/province/postal)",
+   "save": true
+  },
+  "F7": {
+   "name": "PRIMARY_MAIL_ADDR_LINE2",
+   "kind": "candidate",
+   "label": "",
+   "desc": "Member's mailing address, line 2"
+  },
+  "F8": {
+   "name": "PRIMARY_MAIL_ADDR_LINE3",
+   "kind": "candidate",
+   "label": "Further to the loan agreement",
+   "desc": "Member's mailing address, line 3"
+  },
+  "F9": {
+   "name": "LOAN_APPROVED_AMOUNT",
+   "kind": "candidate",
+   "label": "principal amount of $",
+   "desc": "Loan's original principal amount",
+   "save": true
+  },
+  "F10": {
+   "name": "LOAN_CONVERSION_DATE",
+   "kind": "candidate",
+   "label": "Loan (the “Loan”) to a Fixed Rate Term Loan as",
+   "desc": "Date the loan converts to a fixed rate term loan (as of ___)",
+   "save": true
+  },
+  "F11": {
+   "name": "LOAN_PRINCIPAL_BALANCE",
+   "kind": "candidate",
+   "label": "Principal Balance",
+   "desc": "Current principal balance. Printed sample value under it - the value must come off the page.",
+   "type": "text"
+  },
+  "F12": {
+   "name": "LOAN_REMAINING_AMORTIZATION",
+   "kind": "candidate",
+   "label": "Remaining Amortization (months)",
+   "desc": "Remaining amortization, months. Printed sample value under it - the value must come off the page.",
+   "type": "text"
+  },
+  "F13": {
+   "name": "PMT_FREQ_CURRENT",
+   "kind": "candidate",
+   "label": "YOUR OPTIONS FOR CONVERSION",
+   "desc": "Frequency the options are quoted at. Printed sample value under it - the value must come off the page.",
+   "type": "text"
+  },
+  "F14": {
+   "name": "RenewalOption",
+   "kind": "entry",
+   "label": "Mark (x) - 1 year closed",
+   "desc": "Pick one: the renewal option the member chooses - 1Year",
+   "save": true,
+   "option": "1Year",
+   "type": "checkbox"
+  },
+  "F15": {
+   "name": "RENEWAL_RATE_1YR",
+   "kind": "candidate",
+   "label": "Interest Rate - 1 year closed",
+   "desc": "Rate offered for the 1 year closed term",
+   "custom": "Required when RenewalOption is 1Year",
+   "type": "text"
+  },
+  "F16": {
+   "name": "RENEWAL_PAYMENT_1YR",
+   "kind": "candidate",
+   "label": "New Monthly Payment - 1 year closed",
+   "desc": "Payment at the 1 year rate. Printed sample value under it - the value must come off the page.",
+   "custom": "Required when RenewalOption is 1Year",
+   "type": "text"
+  },
+  "F17": {
+   "name": "RenewalOption",
+   "kind": "entry",
+   "label": "Mark (x) - 2 year closed",
+   "desc": "Pick one: the renewal option the member chooses - 2Year",
+   "save": true,
+   "option": "2Year",
+   "type": "checkbox"
+  },
+  "F18": {
+   "name": "RENEWAL_RATE_2YR",
+   "kind": "candidate",
+   "label": "Interest Rate - 2 year closed",
+   "desc": "Rate offered for the 2 year closed term",
+   "custom": "Required when RenewalOption is 2Year",
+   "type": "text"
+  },
+  "F19": {
+   "name": "RENEWAL_PAYMENT_2YR",
+   "kind": "candidate",
+   "label": "New Monthly Payment - 2 year closed",
+   "desc": "Payment at the 2 year rate. Printed sample value under it - the value must come off the page.",
+   "custom": "Required when RenewalOption is 2Year",
+   "type": "text"
+  },
+  "F20": {
+   "name": "RenewalOption",
+   "kind": "entry",
+   "label": "Mark (x) - 3 year closed",
+   "desc": "Pick one: the renewal option the member chooses - 3Year",
+   "save": true,
+   "option": "3Year",
+   "type": "checkbox"
+  },
+  "F21": {
+   "name": "RENEWAL_RATE_3YR",
+   "kind": "candidate",
+   "label": "Interest Rate - 3 year closed",
+   "desc": "Rate offered for the 3 year closed term",
+   "custom": "Required when RenewalOption is 3Year",
+   "type": "text"
+  },
+  "F22": {
+   "name": "RENEWAL_PAYMENT_3YR",
+   "kind": "candidate",
+   "label": "New Monthly Payment - 3 year closed",
+   "desc": "Payment at the 3 year rate. Printed sample value under it - the value must come off the page.",
+   "custom": "Required when RenewalOption is 3Year",
+   "type": "text"
+  },
+  "F23": {
+   "name": "RenewalOption",
+   "kind": "entry",
+   "label": "Mark (x) - 4 year closed",
+   "desc": "Pick one: the renewal option the member chooses - 4Year",
+   "save": true,
+   "option": "4Year",
+   "type": "checkbox"
+  },
+  "F24": {
+   "name": "RENEWAL_RATE_4YR",
+   "kind": "candidate",
+   "label": "Interest Rate - 4 year closed",
+   "desc": "Rate offered for the 4 year closed term",
+   "custom": "Required when RenewalOption is 4Year",
+   "type": "text"
+  },
+  "F25": {
+   "name": "RENEWAL_PAYMENT_4YR",
+   "kind": "candidate",
+   "label": "New Monthly Payment - 4 year closed",
+   "desc": "Payment at the 4 year rate. Printed sample value under it - the value must come off the page.",
+   "custom": "Required when RenewalOption is 4Year",
+   "type": "text"
+  },
+  "F26": {
+   "name": "RenewalOption",
+   "kind": "entry",
+   "label": "Mark (x) - 5 year closed",
+   "desc": "Pick one: the renewal option the member chooses - 5Year",
+   "save": true,
+   "option": "5Year",
+   "type": "checkbox"
+  },
+  "F27": {
+   "name": "RENEWAL_RATE_5YR",
+   "kind": "candidate",
+   "label": "Interest Rate - 5 year closed",
+   "desc": "Rate offered for the 5 year closed term",
+   "custom": "Required when RenewalOption is 5Year",
+   "type": "text"
+  },
+  "F28": {
+   "name": "RENEWAL_PAYMENT_5YR",
+   "kind": "candidate",
+   "label": "New Monthly Payment - 5 year closed",
+   "desc": "Payment at the 5 year rate. Printed sample value under it - the value must come off the page.",
+   "custom": "Required when RenewalOption is 5Year",
+   "type": "text"
+  },
+  "F29": {
+   "name": "PRIMARY_MEMBER_NUMBER",
+   "kind": "db",
+   "label": "The conversion of your",
+   "desc": "Account the payments come from (old merge tag Customer_Number)"
+  },
+  "F30": {
+   "name": "PRIMARY_BRANCH_PHONE",
+   "kind": "db",
+   "label": "contact your branch office at",
+   "desc": "Branch phone"
+  },
+  "F31": {
+   "name": "Member1Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "Signer 1 - one dropdown across the Name line, in place of the first/middle/surname merge fields"
+  },
+  "F32": {
+   "name": "Member1Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Signer 1"
+  },
+  "F33": {
+   "name": "Member1SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Signer 1"
+  },
+  "F34": {
+   "name": "Member2Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "Signer 2 - one dropdown across the Name line, in place of the first/middle/surname merge fields"
+  },
+  "F35": {
+   "name": "Member2Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Signer 2"
+  },
+  "F36": {
+   "name": "Member2SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Signer 2"
+  },
+  "F37": {
+   "name": "REQUESTUSER",
+   "kind": "db",
+   "label": "Authorizing Staff Member",
+   "desc": "Authorizing staff member"
+  },
+  "F38": {
+   "name": "PRIMARY_SIGN_DATE",
+   "kind": "db",
+   "label": "Date",
+   "desc": "Staff date"
+  },
+  "F39": {
+   "name": "PRIMARY_MEMBER_NUMBER",
+   "kind": "db",
+   "label": "Owner Number:",
+   "desc": "Member number"
+  },
+  "F40": {
+   "name": "LOAN_SUB",
+   "kind": "candidate",
+   "label": "Sub:",
+   "desc": "Loan sub number, page 2 header"
+  }
+ },
+ "skip": {
+  "B1": "space after a sentence, not a blank",
+  "B2": "space under a heading, not a blank"
+ },
+ "drop": [],
+ "notes": [
+  "No MORT_ fields used: a term loan; if term loans live in the mortgage tables, the LOAN_ candidates map to MORT_."
+ ],
+ "reviewed copy": "field naming\\Ln Conversion Agremnt -Combined"
+}

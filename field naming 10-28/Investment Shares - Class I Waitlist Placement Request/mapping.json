@@ -1,0 +1,279 @@
+{
+ "items": {
+  "F1": {
+   "name": "REQUESTDATETIME",
+   "kind": "db",
+   "label": "Request Date:",
+   "desc": "Request date - the form splits it '____ , ____'; one field, the year stub dropped"
+  },
+  "F3": {
+   "name": "PRIMARY_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "Member Name (the Member):"
+  },
+  "F4": {
+   "name": "PRIMARY_BRANCH_NAME",
+   "kind": "db",
+   "label": "Branch:"
+  },
+  "F5": {
+   "name": "PRIMARY_MEMBER_NUMBER",
+   "kind": "db",
+   "label": "Account Number:"
+  },
+  "F6": {
+   "name": "PRIMARY_HOME_PHONE",
+   "kind": "db",
+   "label": "Home Phone Number:"
+  },
+  "F7": {
+   "name": "PRIMARY_WORK_PHONE",
+   "kind": "db",
+   "label": "Business Phone Number:"
+  },
+  "F8": {
+   "name": "PRIMARY_EMAIL",
+   "kind": "db",
+   "label": "Email address IShare Fact Sheet to be sent to:"
+  },
+  "F9": {
+   "name": "JointMember1Name",
+   "kind": "special",
+   "label": "Joint Member Name (if applicable)"
+  },
+  "F10": {
+   "name": "JointMember1Number",
+   "kind": "special",
+   "label": "Joint Member Acct Number"
+  },
+  "F11": {
+   "name": "SharesRequested",
+   "kind": "entry",
+   "label": "Number of Class I Investment Shares Requested:",
+   "desc": "How many Class I Investment Shares the member asks to be wait-listed for",
+   "save": true
+  },
+  "F12": {
+   "name": "HeldShares1Series",
+   "kind": "entry",
+   "label": "Share Series",
+   "desc": "Shares currently held, row 1: series"
+  },
+  "F13": {
+   "name": "HeldShares1Ownership",
+   "kind": "entry",
+   "label": "Single or Joint Ownership",
+   "desc": "Shares currently held, row 1: single or joint ownership"
+  },
+  "F14": {
+   "name": "HeldShares1JointHolders",
+   "kind": "entry",
+   "label": "Joint Holder(s) if applicable",
+   "desc": "Shares currently held, row 1: joint holder(s)"
+  },
+  "F15": {
+   "name": "HeldShares1Type",
+   "kind": "entry",
+   "label": "TYPE Non Reg; RSP; TFSA",
+   "desc": "Shares currently held, row 1: Non Reg, RSP or TFSA"
+  },
+  "F16": {
+   "name": "HeldShares2Series",
+   "kind": "entry",
+   "label": "Share Series",
+   "desc": "Shares currently held, row 2: series"
+  },
+  "F17": {
+   "name": "HeldShares2Ownership",
+   "kind": "entry",
+   "label": "Single or Joint Ownership",
+   "desc": "Shares currently held, row 2: single or joint ownership"
+  },
+  "F18": {
+   "name": "HeldShares2JointHolders",
+   "kind": "entry",
+   "label": "Joint Holder(s) if applicable",
+   "desc": "Shares currently held, row 2: joint holder(s)"
+  },
+  "F19": {
+   "name": "HeldShares2Type",
+   "kind": "entry",
+   "label": "TYPE Non Reg; RSP; TFSA",
+   "desc": "Shares currently held, row 2: Non Reg, RSP or TFSA"
+  },
+  "F20": {
+   "name": "HeldShares3Series",
+   "kind": "entry",
+   "label": "Share Series",
+   "desc": "Shares currently held, row 3: series"
+  },
+  "F21": {
+   "name": "HeldShares3Ownership",
+   "kind": "entry",
+   "label": "Single or Joint Ownership",
+   "desc": "Shares currently held, row 3: single or joint ownership"
+  },
+  "F22": {
+   "name": "HeldShares3JointHolders",
+   "kind": "entry",
+   "label": "Joint Holder(s) if applicable",
+   "desc": "Shares currently held, row 3: joint holder(s)"
+  },
+  "F23": {
+   "name": "HeldShares3Type",
+   "kind": "entry",
+   "label": "TYPE Non Reg; RSP; TFSA",
+   "desc": "Shares currently held, row 3: Non Reg, RSP or TFSA"
+  },
+  "F24": {
+   "name": "HeldShares4Series",
+   "kind": "entry",
+   "label": "Share Series",
+   "desc": "Shares currently held, row 4: series"
+  },
+  "F25": {
+   "name": "HeldShares4Ownership",
+   "kind": "entry",
+   "label": "Single or Joint Ownership",
+   "desc": "Shares currently held, row 4: single or joint ownership"
+  },
+  "F26": {
+   "name": "HeldShares4JointHolders",
+   "kind": "entry",
+   "label": "Joint Holder(s) if applicable",
+   "desc": "Shares currently held, row 4: joint holder(s)"
+  },
+  "F27": {
+   "name": "HeldShares4Type",
+   "kind": "entry",
+   "label": "TYPE Non Reg; RSP; TFSA",
+   "desc": "Shares currently held, row 4: Non Reg, RSP or TFSA"
+  },
+  "F28": {
+   "name": "Member1Name",
+   "kind": "special"
+  },
+  "F29": {
+   "name": "Member1Signature",
+   "kind": "special"
+  },
+  "F30": {
+   "name": "Member1SignDate",
+   "kind": "special"
+  },
+  "F31": {
+   "name": "Member2Name",
+   "kind": "special"
+  },
+  "F32": {
+   "name": "Member2Signature",
+   "kind": "special"
+  },
+  "F33": {
+   "name": "Member2SignDate",
+   "kind": "special"
+  },
+  "F34": {
+   "name": "REQUESTUSER",
+   "kind": "db"
+  },
+  "F35": {
+   "name": "PRIMARY_SIGN_DATE",
+   "kind": "db"
+  },
+  "F36": {
+   "name": "HeldShares1Amount",
+   "kind": "entry",
+   "label": "Share Amount $",
+   "desc": "Shares currently held, row 1: amount",
+   "format": {
+    "category": "number",
+    "decimals": 2,
+    "separator": "comma",
+    "currency": "none",
+    "parentheses": false,
+    "redText": false
+   }
+  },
+  "F37": {
+   "name": "HeldShares2Amount",
+   "kind": "entry",
+   "label": "Share Amount $",
+   "desc": "Shares currently held, row 2: amount",
+   "format": {
+    "category": "number",
+    "decimals": 2,
+    "separator": "comma",
+    "currency": "none",
+    "parentheses": false,
+    "redText": false
+   }
+  },
+  "F38": {
+   "name": "HeldShares3Amount",
+   "kind": "entry",
+   "label": "Share Amount $",
+   "desc": "Shares currently held, row 3: amount",
+   "format": {
+    "category": "number",
+    "decimals": 2,
+    "separator": "comma",
+    "currency": "none",
+    "parentheses": false,
+    "redText": false
+   }
+  },
+  "F39": {
+   "name": "HeldShares4Amount",
+   "kind": "entry",
+   "label": "Share Amount $",
+   "desc": "Shares currently held, row 4: amount",
+   "format": {
+    "category": "number",
+    "decimals": 2,
+    "separator": "comma",
+    "currency": "none",
+    "parentheses": false,
+    "redText": false
+   }
+  }
+ },
+ "drop": [
+  "F2"
+ ],
+ "skip": {},
+ "add": [
+  {
+   "page": 0,
+   "rect": [
+    285.4,
+    275.9,
+    297.2,
+    287.7
+   ],
+   "name": "SharesPlanType",
+   "kind": "entry",
+   "label": "Non-Reg/RSP",
+   "desc": "Type of Class I Investment Shares requested: Non-Reg/RSP",
+   "option": "NonRegRSP",
+   "save": true
+  },
+  {
+   "page": 0,
+   "rect": [
+    373.3,
+    275.9,
+    385.2,
+    287.7
+   ],
+   "name": "SharesPlanType",
+   "kind": "entry",
+   "label": "TFSA (Series 5, 6, 7 only)",
+   "desc": "Type of Class I Investment Shares requested: TFSA (Series 5, 6, 7 only)",
+   "option": "TFSA",
+   "save": true
+  }
+ ],
+ "notes": [],
+ "as_is": true
+}

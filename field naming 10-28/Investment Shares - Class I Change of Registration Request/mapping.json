@@ -1,0 +1,248 @@
+{
+ "items": {
+  "F1": {
+   "name": "PRIMARY_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "Shareholder(s) Name(s) (the Seller(s))"
+  },
+  "F2": {
+   "name": "PRIMARY_BRANCH_NAME",
+   "kind": "db",
+   "label": "Branch:"
+  },
+  "F3": {
+   "name": "PRIMARY_MEMBER_NUMBER",
+   "kind": "db",
+   "label": "Account Number:"
+  },
+  "F4": {
+   "name": "PRIMARY_HOME_PHONE",
+   "kind": "db",
+   "label": "Home Phone Number:"
+  },
+  "F5": {
+   "name": "PRIMARY_WORK_PHONE",
+   "kind": "db",
+   "label": "Business Phone Number:"
+  },
+  "F6": {
+   "name": "JointMember1Name",
+   "kind": "special",
+   "label": "Joint Shareholder Name (if applicable)"
+  },
+  "F7": {
+   "name": "JointMember1Number",
+   "kind": "special",
+   "label": "Joint Shareholder Acct Number"
+  },
+  "F8": {
+   "name": "SharesSeries",
+   "kind": "entry",
+   "label": "Series #:",
+   "desc": "Series of the Class I Investment Shares",
+   "save": true
+  },
+  "F9": {
+   "name": "SharesType",
+   "kind": "entry",
+   "label": "Type:",
+   "desc": "Type of the Class I Investment Shares' account",
+   "save": true
+  },
+  "F10": {
+   "name": "SharesHeld",
+   "kind": "entry",
+   "label": "Number of Class I Investment Shares held in this Series: $",
+   "desc": "Shares held in this series, $",
+   "save": true,
+   "format": {
+    "category": "number",
+    "decimals": 2,
+    "separator": "comma",
+    "currency": "none",
+    "parentheses": false,
+    "redText": false
+   }
+  },
+  "F11": {
+   "name": "SharesToTransfer",
+   "kind": "entry",
+   "label": "Number of Class I Investment Shares to be transferred (the Transferred Shares): $",
+   "desc": "The Transferred Shares, $",
+   "save": true,
+   "format": {
+    "category": "number",
+    "decimals": 2,
+    "separator": "comma",
+    "currency": "none",
+    "parentheses": false,
+    "redText": false
+   }
+  },
+  "F12": {
+   "name": "TransferTiming",
+   "kind": "entry",
+   "label": "The earliest date for transfer following the Board meeting",
+   "desc": "Transfer at: the earliest date following the Board meeting that approves the request",
+   "save": true,
+   "option": "AfterBoardMeeting",
+   "type": "checkbox"
+  },
+  "F13": {
+   "name": "TransferTiming",
+   "kind": "entry",
+   "label": "The earliest possible date for transfer following the end of the current fiscal year",
+   "desc": "Transfer at: the earliest date following the end of the current fiscal year",
+   "save": true,
+   "option": "AfterFiscalYearEnd",
+   "type": "checkbox"
+  },
+  "F14": {
+   "name": "BuyerNames",
+   "kind": "entry",
+   "label": "Name(s) of Owner(s):",
+   "desc": "The Buyer(s): name(s) of the owner(s) the shares go to",
+   "save": true
+  },
+  "F15": {
+   "name": "BuyerAccountNumber",
+   "kind": "entry",
+   "label": "Account Number where shares will be held:",
+   "desc": "Libro account the shares will be held in",
+   "save": true,
+   "format": {
+    "category": "number",
+    "decimals": 0,
+    "separator": "none",
+    "currency": "none",
+    "parentheses": false,
+    "redText": false
+   },
+   "maxlen": 12
+  },
+  "F16": {
+   "name": "BuyerJointAccountNumbers",
+   "kind": "entry",
+   "label": "Account Number(s) of Joint Shareholder(s) (if applicable):",
+   "desc": "The buyer's joint shareholders' account number(s), if any"
+  },
+  "F17": {
+   "name": "REQUESTDATETIME",
+   "kind": "db",
+   "label": "Date:"
+  },
+  "F18": {
+   "name": "Member1Name",
+   "kind": "special"
+  },
+  "F19": {
+   "name": "Member1Signature",
+   "kind": "special"
+  },
+  "F20": {
+   "name": "Member1SignDate",
+   "kind": "special"
+  },
+  "F21": {
+   "name": "Member2Name",
+   "kind": "special"
+  },
+  "F22": {
+   "name": "Member2Signature",
+   "kind": "special"
+  },
+  "F23": {
+   "name": "Member2SignDate",
+   "kind": "special"
+  },
+  "F24": {
+   "name": "REQUESTUSER",
+   "kind": "db"
+  },
+  "F25": {
+   "name": "PRIMARY_SIGN_DATE",
+   "kind": "db"
+  },
+  "F26": {
+   "name": "Member3Name",
+   "kind": "special"
+  },
+  "F27": {
+   "name": "Member3Signature",
+   "kind": "special"
+  },
+  "F28": {
+   "name": "Member3SignDate",
+   "kind": "special"
+  },
+  "F29": {
+   "name": "Member4Name",
+   "kind": "special"
+  },
+  "F30": {
+   "name": "Member4Signature",
+   "kind": "special"
+  },
+  "F31": {
+   "name": "Member4SignDate",
+   "kind": "special"
+  },
+  "F32": {
+   "name": "REQUESTUSER",
+   "kind": "db"
+  },
+  "F33": {
+   "name": "PRIMARY_SIGN_DATE",
+   "kind": "db"
+  }
+ },
+ "drop": [],
+ "skip": {},
+ "add": [
+  {
+   "page": 0,
+   "rect": [
+    396.9,
+    258.0,
+    412.5,
+    268.2
+   ],
+   "name": "SharesSub",
+   "kind": "entry",
+   "label": "Sub:",
+   "desc": "Sub-account of the shares' account - printed as 'Sub: ___' with no box"
+  },
+  {
+   "page": 0,
+   "rect": [
+    234.6,
+    338.2,
+    245.6,
+    349.2
+   ],
+   "name": "HeldInRRSP",
+   "kind": "entry",
+   "label": "YES",
+   "desc": "Are Transferred Shares held in an RRSP?: YES",
+   "option": "Yes",
+   "save": true
+  },
+  {
+   "page": 0,
+   "rect": [
+    270.7,
+    338.2,
+    281.7,
+    349.2
+   ],
+   "name": "HeldInRRSP",
+   "kind": "entry",
+   "label": "NO",
+   "desc": "Are Transferred Shares held in an RRSP?: NO",
+   "option": "No",
+   "save": true
+  }
+ ],
+ "notes": [],
+ "as_is": true
+}

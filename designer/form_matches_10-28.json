@@ -1,0 +1,511 @@
+[
+ {
+  "production name": "Collateral Agreement-Q-Trade Investments",
+  "file": "Collateral Agreement-Q-Trade Investments",
+  "folder": "Collateral Agreement-Q-Trade Investments",
+  "root": "field naming 10-28",
+  "match": "exact",
+  "score": 1.0,
+  "sheet": "Confirmed Forms(74)",
+  "row": 10,
+  "row name": "Collateral Agreement-Q-Trade Investments",
+  "closest": "",
+  "config": {
+   "formName": "Collateral Agreement-Q-Trade Investments",
+   "formId": "L_CAQT",
+   "formDescription": "Collateral Agreement-Q-Trade Investments",
+   "foCabinet": "Lending",
+   "formMenuGroups": "Security",
+   "formType": "combined",
+   "productCodes": "Member",
+   "postProcessing": false,
+   "adminQueue": false,
+   "supportServices": false
+  },
+  "buttons": {
+   "PhoneAuthButton": true,
+   "DigitalSignatureButton": true,
+   "RemoteESignButton": true
+  },
+  "notes": []
+ },
+ {
+  "production name": "FHSA Application",
+  "file": "FHSA Application",
+  "folder": "FHSA Application",
+  "root": "field naming 10-28",
+  "match": "exact",
+  "score": 1.0,
+  "sheet": "Confirmed Forms(74)",
+  "row": 21,
+  "row name": "FHSA Application",
+  "closest": "",
+  "config": {
+   "formName": "FHSA Application",
+   "formDescription": "FHSA Application",
+   "foCabinet": "Investments",
+   "formMenuGroups": "FHSA",
+   "formType": "person",
+   "productCodes": "fhsavar, FHS",
+   "postProcessing": false,
+   "adminQueue": false,
+   "supportServices": false,
+   "formId": "L_FHSA"
+  },
+  "buttons": {
+   "PhoneAuthButton": true,
+   "DigitalSignatureButton": true,
+   "RemoteESignButton": true
+  },
+  "notes": [
+   "Confirmed Forms row 21 is misaligned (Membership \"Type\" \"YES\" not recognised.; Support Services \"33969\" not recognised.; Remote eSign \"Person (Retail)\" not recognised.): buttons, membership type and menu group from FO Data Line row 129; Form ID and product codes from Confirmed Forms"
+  ]
+ },
+ {
+  "production name": "FHSA Designation of SH, Ben with disclaimer (use until ON legislation update)",
+  "file": "FHSA Designation of SH, Ben with disclaimer (use until ON legislation update)",
+  "folder": "FHSA Designation of SH, Ben with disclaimer (use until ON legislation update)",
+  "root": "field naming 10-28",
+  "match": "exact",
+  "score": 1.0,
+  "sheet": "Confirmed Forms(74)",
+  "row": 23,
+  "row name": "FHSA Designation of SH, Ben with disclaimer (use until ON legislation update)",
+  "closest": "",
+  "config": {
+   "formName": "FHSA Designation of SH, Ben with disclaimer (use until ON legislation update)",
+   "formDescription": "FHSA Designation of SH, Ben with disclaimer (use until ON legislation update)",
+   "foCabinet": "Investments",
+   "formMenuGroups": "FHSA",
+   "formType": "person",
+   "productCodes": "fhsavar, FHS",
+   "postProcessing": false,
+   "adminQueue": false,
+   "supportServices": false,
+   "formId": "L_FHSABD"
+  },
+  "buttons": {
+   "PhoneAuthButton": true,
+   "DigitalSignatureButton": true,
+   "RemoteESignButton": true
+  },
+  "notes": [
+   "Confirmed Forms row 23 is misaligned (Membership \"Type\" \"YES\" not recognised.; Support Services \"33971\" not recognised.; Remote eSign \"Person (Retail)\" not recognised.): buttons, membership type and menu group from FO Data Line row 131; Form ID and product codes from Confirmed Forms"
+  ]
+ },
+ {
+  "production name": "FHSA Designation of SH, Ben",
+  "file": "FHSA Designation of SH, Ben",
+  "folder": "FHSA Designation of SH, Ben",
+  "root": "field naming 10-28",
+  "match": "exact",
+  "score": 1.0,
+  "sheet": "Confirmed Forms(74)",
+  "row": 22,
+  "row name": "FHSA Designation of SH, Ben",
+  "closest": "",
+  "config": {
+   "formName": "FHSA Designation of SH, Ben",
+   "formDescription": "FHSA Designation of SH, Ben",
+   "foCabinet": "Investments",
+   "formMenuGroups": "FHSA",
+   "formType": "person",
+   "productCodes": "fhsavar, FHS",
+   "postProcessing": false,
+   "adminQueue": false,
+   "supportServices": false,
+   "formId": "L_FHSAB"
+  },
+  "buttons": {
+   "PhoneAuthButton": true,
+   "DigitalSignatureButton": true,
+   "RemoteESignButton": true
+  },
+  "notes": [
+   "Confirmed Forms row 22 is misaligned (Membership \"Type\" \"YES\" not recognised.; Support Services \"33986\" not recognised.; Remote eSign \"Person (Retail)\" not recognised.): buttons, membership type and menu group from FO Data Line row 130; Form ID and product codes from Confirmed Forms"
+  ]
+ },
+ {
+  "production name": "FHSA Withdrawal Transfer",
+  "file": "FHSA Withdrawal Transfer",
+  "folder": "FHSA Withdrawal Transfer",
+  "root": "field naming 10-28",
+  "match": "exact",
+  "score": 1.0,
+  "sheet": "Confirmed Forms(74)",
+  "row": 24,
+  "row name": "FHSA Withdrawal Transfer",
+  "closest": "",
+  "config": {
+   "formName": "FHSA Withdrawal Transfer",
+   "formDescription": "FHSA Withdrawal Transfer",
+   "foCabinet": "Investments",
+   "formMenuGroups": "FHSA",
+   "formType": "person",
+   "productCodes": "fhsavar, FHS",
+   "postProcessing": false,
+   "adminQueue": false,
+   "supportServices": false,
+   "formId": "L_FHSAWT"
+  },
+  "buttons": {
+   "PhoneAuthButton": true,
+   "DigitalSignatureButton": true,
+   "RemoteESignButton": true
+  },
+  "notes": [
+   "Confirmed Forms row 24 is misaligned (Membership \"Type\" \"YES\" not recognised.; Remote eSign \"Person (Retail)\" not recognised.): buttons, membership type and menu group from FO Data Line row 132; Form ID and product codes from Confirmed Forms"
+  ]
+ },
+ {
+  "production name": "Guarantee",
+  "file": "Guarantee",
+  "folder": "Guarantee",
+  "root": "field naming 10-28",
+  "match": "exact",
+  "score": 1.0,
+  "sheet": "Confirmed Forms(74)",
+  "row": 26,
+  "row name": "Guarantee",
+  "closest": "",
+  "config": {
+   "formName": "Guarantee",
+   "formId": "L_GUA",
+   "formDescription": "Guarantee",
+   "foCabinet": "Lending",
+   "formMenuGroups": "Personal Lending and Business Lending",
+   "formType": "combined",
+   "postProcessing": false,
+   "adminQueue": false,
+   "supportServices": false,
+   "productCodes": "Member"
+  },
+  "buttons": {
+   "PhoneAuthButton": true,
+   "DigitalSignatureButton": true,
+   "RemoteESignButton": true
+  },
+  "notes": [
+   "product codes from FO Data Line row 51"
+  ]
+ },
+ {
+  "production name": "Hypothecation Agreement - Bonds",
+  "file": "Hypothecation Agreement - Bonds",
+  "folder": "Hypothecation Agreement - Bonds",
+  "root": "field naming 10-28",
+  "match": "exact",
+  "score": 1.0,
+  "sheet": "Confirmed Forms(74)",
+  "row": 28,
+  "row name": "Hypothecation Agreement - Bonds",
+  "closest": "",
+  "config": {
+   "formName": "Hypothecation Agreement - Bonds",
+   "formId": "L_HAB",
+   "formDescription": "Hypothecation Agreement - Bonds",
+   "foCabinet": "Lending",
+   "formMenuGroups": "Security",
+   "formType": "combined",
+   "productCodes": "Member",
+   "postProcessing": false,
+   "adminQueue": false,
+   "supportServices": false
+  },
+  "buttons": {
+   "PhoneAuthButton": true,
+   "DigitalSignatureButton": true,
+   "RemoteESignButton": true
+  },
+  "notes": []
+ },
+ {
+  "production name": "Hypothecation Agreement - Mutual Funds",
+  "file": "Hypothecation Agreement - Mutual Funds",
+  "folder": "Hypothecation Agreement - Mutual Funds",
+  "root": "field naming 10-28",
+  "match": "exact",
+  "score": 1.0,
+  "sheet": "Confirmed Forms(74)",
+  "row": 29,
+  "row name": "Hypothecation Agreement - Mutual Funds",
+  "closest": "",
+  "config": {
+   "formName": "Hypothecation Agreement - Mutual Funds",
+   "formId": "L_HAMF",
+   "formDescription": "Hypothecation Agreement - Mutual Funds",
+   "foCabinet": "Lending",
+   "formMenuGroups": "Security",
+   "formType": "combined",
+   "productCodes": "Member",
+   "postProcessing": false,
+   "adminQueue": false,
+   "supportServices": false
+  },
+  "buttons": {
+   "PhoneAuthButton": true,
+   "DigitalSignatureButton": true,
+   "RemoteESignButton": true
+  },
+  "notes": []
+ },
+ {
+  "production name": "Hypothecation Agreement - Stocks",
+  "file": "Hypothecation Agreement - Stocks",
+  "folder": "Hypothecation Agreement - Stocks",
+  "root": "field naming 10-28",
+  "match": "exact",
+  "score": 1.0,
+  "sheet": "Confirmed Forms(74)",
+  "row": 30,
+  "row name": "Hypothecation Agreement - Stocks",
+  "closest": "",
+  "config": {
+   "formName": "Hypothecation Agreement - Stocks",
+   "formId": "L_HAS",
+   "formDescription": "Hypothecation Agreement - Stocks",
+   "foCabinet": "Lending",
+   "formMenuGroups": "Security",
+   "formType": "combined",
+   "productCodes": "Member",
+   "postProcessing": false,
+   "adminQueue": false,
+   "supportServices": false
+  },
+  "buttons": {
+   "PhoneAuthButton": true,
+   "DigitalSignatureButton": true,
+   "RemoteESignButton": true
+  },
+  "notes": []
+ },
+ {
+  "production name": "Investment Shares - Class I Change of Registration Request",
+  "file": "Investment Shares - Class I Change of Registration Request",
+  "folder": "Investment Shares - Class I Change of Registration Request",
+  "root": "field naming 10-28",
+  "match": "unmatched - no row in the batch's workbook",
+  "config": {},
+  "buttons": {},
+  "notes": []
+ },
+ {
+  "production name": "Investment Shares - Class I Fact Sheet",
+  "file": "Investment Shares - Class I Fact Sheet",
+  "folder": "Investment Shares - Class I Fact Sheet",
+  "root": "field naming 10-28",
+  "match": "unmatched - no row in the batch's workbook",
+  "config": {},
+  "buttons": {},
+  "notes": []
+ },
+ {
+  "production name": "Investment Shares - Class I Investment Shares Buyer Request",
+  "file": "Investment Shares - Class I Investment Shares Buyer Request",
+  "folder": "Investment Shares - Class I Investment Shares Buyer Request",
+  "root": "field naming 10-28",
+  "match": "unmatched - no row in the batch's workbook",
+  "config": {},
+  "buttons": {},
+  "notes": []
+ },
+ {
+  "production name": "Investment Shares - Class I Seller Request",
+  "file": "Investment Shares - Class I Seller Request",
+  "folder": "Investment Shares - Class I Seller Request",
+  "root": "field naming 10-28",
+  "match": "unmatched - no row in the batch's workbook",
+  "config": {},
+  "buttons": {},
+  "notes": []
+ },
+ {
+  "production name": "Investment Shares - Class I Share Locking-In Agreement - Fed",
+  "file": "Investment Shares - Class I Share Locking-In Agreement - Fed",
+  "folder": "Investment Shares - Class I Share Locking-In Agreement - Fed",
+  "root": "field naming 10-28",
+  "match": "unmatched - no row in the batch's workbook",
+  "config": {},
+  "buttons": {},
+  "notes": []
+ },
+ {
+  "production name": "Investment Shares - Class I Share Locking-In Agreement - ON",
+  "file": "Investment Shares - Class I Share Locking-In Agreement - ON",
+  "folder": "Investment Shares - Class I Share Locking-In Agreement - ON",
+  "root": "field naming 10-28",
+  "match": "unmatched - no row in the batch's workbook",
+  "config": {},
+  "buttons": {},
+  "notes": []
+ },
+ {
+  "production name": "Investment Shares - Class I Waitlist Placement Request",
+  "file": "Investment Shares - Class I Waitlist Placement Request",
+  "folder": "Investment Shares - Class I Waitlist Placement Request",
+  "root": "field naming 10-28",
+  "match": "unmatched - no row in the batch's workbook",
+  "config": {},
+  "buttons": {},
+  "notes": []
+ },
+ {
+  "production name": "Investment Shares - Class l TFSA Application",
+  "file": "Investment Shares - Class l TFSA Application",
+  "folder": "Investment Shares - Class l TFSA Application",
+  "root": "field naming 10-28",
+  "match": "unmatched - no row in the batch's workbook",
+  "config": {},
+  "buttons": {},
+  "notes": []
+ },
+ {
+  "production name": "LIF Locking-in Agreement - ON",
+  "file": "LIF Locking-in Agreement - ON",
+  "folder": "LIF Locking-in Agreement - ON",
+  "root": "field naming 10-28",
+  "match": "exact",
+  "score": 1.0,
+  "sheet": "Confirmed Forms(74)",
+  "row": 33,
+  "row name": "LIF Locking-in Agreement - ON",
+  "closest": "",
+  "config": {
+   "formName": "LIF Locking-in Agreement - ON",
+   "formDescription": "LIF Locking-in Agreement - ON",
+   "foCabinet": "investments",
+   "formMenuGroups": "RIF",
+   "formType": "person",
+   "productCodes": "rrifvar , RIF",
+   "postProcessing": false,
+   "adminQueue": false,
+   "supportServices": false
+  },
+  "buttons": {
+   "PhoneAuthButton": true,
+   "DigitalSignatureButton": true,
+   "RemoteESignButton": true
+  },
+  "notes": [
+   "Confirmed Forms row 33 is misaligned (Membership \"Type\" \"NO\" not recognised.; Remote eSign \"Person (Retail)\" not recognised.): buttons, membership type and menu group from FO Data Line row 161; Form ID and product codes from Confirmed Forms"
+  ]
+ },
+ {
+  "production name": "LIRA Locking In Agreement - Fed",
+  "file": "LIRA Locking In Agreement - Fed",
+  "folder": "LIRA Locking In Agreement - Fed",
+  "root": "field naming 10-28",
+  "match": "exact",
+  "score": 1.0,
+  "sheet": "Confirmed Forms(74)",
+  "row": 36,
+  "row name": "LIRA Locking In Agreement - Fed",
+  "closest": "",
+  "config": {
+   "formName": "LIRA Locking In Agreement - Fed",
+   "formDescription": "LIRA Locking In Agreement - Fed",
+   "foCabinet": "Investments",
+   "formMenuGroups": "RRSP",
+   "formType": "person",
+   "productCodes": "rrspvar , RSP",
+   "postProcessing": false,
+   "adminQueue": false,
+   "supportServices": false
+  },
+  "buttons": {
+   "PhoneAuthButton": true,
+   "DigitalSignatureButton": true,
+   "RemoteESignButton": true
+  },
+  "notes": []
+ },
+ {
+  "production name": "LIRA Locking In Agreement - ON",
+  "file": "LIRA Locking In Agreement - ON",
+  "folder": "LIRA Locking In Agreement - ON",
+  "root": "field naming 10-28",
+  "match": "exact",
+  "score": 1.0,
+  "sheet": "Confirmed Forms(74)",
+  "row": 37,
+  "row name": "LIRA Locking In Agreement - ON",
+  "closest": "",
+  "config": {
+   "formName": "LIRA Locking In Agreement - ON",
+   "formDescription": "LIRA Locking In Agreement - ON",
+   "foCabinet": "Investments",
+   "formMenuGroups": "RRSP",
+   "formType": "person",
+   "productCodes": "rrspvar , RSP",
+   "postProcessing": false,
+   "adminQueue": false,
+   "supportServices": false
+  },
+  "buttons": {
+   "PhoneAuthButton": true,
+   "DigitalSignatureButton": true,
+   "RemoteESignButton": true
+  },
+  "notes": []
+ },
+ {
+  "production name": "Loan Conversion Agreement",
+  "file": "Loan Conversion Agreement",
+  "folder": "Loan Conversion Agreement",
+  "root": "field naming 10-28",
+  "match": "exact",
+  "score": 1.0,
+  "sheet": "Confirmed Forms(74)",
+  "row": 38,
+  "row name": "Loan Conversion Agreement",
+  "closest": "",
+  "config": {
+   "formName": "Loan Conversion Agreement",
+   "formDescription": "Loan Conversion Agreement",
+   "foCabinet": "Lending",
+   "formMenuGroups": "Personal Lending and Business Lending",
+   "formType": "combined",
+   "postProcessing": false,
+   "adminQueue": false,
+   "supportServices": false,
+   "productCodes": "loan,mortgage"
+  },
+  "buttons": {
+   "PhoneAuthButton": true,
+   "DigitalSignatureButton": true,
+   "RemoteESignButton": true
+  },
+  "notes": [
+   "product codes from FO Data Line row 49"
+  ]
+ },
+ {
+  "production name": "Mortgagor's Declaration as to Execution(s)",
+  "file": "Mortgagor's Declaration as to Execution(s)",
+  "folder": "Mortgagor's Declaration as to Execution(s)",
+  "root": "field naming 10-28",
+  "match": "exact",
+  "score": 1.0,
+  "sheet": "Confirmed Forms(74)",
+  "row": 46,
+  "row name": "Mortgagor's Declaration as to Execution(s)",
+  "closest": "",
+  "config": {
+   "formName": "Mortgagor's Declaration as to Execution(s)",
+   "formDescription": "Mortgagor's Declaration as to Execution(s)",
+   "foCabinet": "Lending",
+   "formMenuGroups": "Business Lending",
+   "formType": "combined",
+   "productCodes": "Member",
+   "postProcessing": false,
+   "adminQueue": false,
+   "supportServices": false
+  },
+  "buttons": {
+   "PhoneAuthButton": true,
+   "DigitalSignatureButton": true,
+   "RemoteESignButton": true
+  },
+  "notes": []
+ }
+]

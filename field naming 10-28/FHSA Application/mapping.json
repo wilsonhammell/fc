@@ -1,0 +1,133 @@
+{
+ "as_is": true,
+ "items": {
+  "F1": {
+   "name": "PRIMARY_BRANCH_NAME",
+   "kind": "db",
+   "label": "Branch",
+   "desc": "Member's branch. CHECK: name or number (PRIMARY_BRANCH)"
+  },
+  "F2": {
+   "name": "PRIMARY_MEMBER_NUMBER",
+   "kind": "db",
+   "label": "Holder Number",
+   "desc": "Holder's member number"
+  },
+  "F3": {
+   "name": "RSP_ACCOUNT_OPENED",
+   "kind": "db",
+   "label": "Contract Date",
+   "desc": "FHSA contract date. CHECK: is this plan in the RSP_ tables"
+  },
+  "F4": {
+   "name": "RSP_ACCOUNT_CONTRACT",
+   "kind": "db",
+   "label": "FHSA Contract Number",
+   "desc": "FHSA contract number. CHECK: is this plan in the RSP_ tables"
+  },
+  "F5": {
+   "name": "PRIMARY_SURNAME",
+   "kind": "db",
+   "label": "Holder’s Last Name",
+   "desc": "Member's surname"
+  },
+  "F6": {
+   "name": "PRIMARY_NAME",
+   "kind": "db",
+   "label": "Holder’s First Name",
+   "desc": "Member's first name"
+  },
+  "F7": {
+   "name": "PRIMARY_SIN",
+   "kind": "db",
+   "label": "Social Insurance Number",
+   "desc": "Member's SIN"
+  },
+  "F8": {
+   "name": "PRIMARY_DATE_OF_BIRTH",
+   "kind": "db",
+   "label": "Date of Birth",
+   "desc": "Member's date of birth"
+  },
+  "F9": {
+   "name": "PRIMARY_MAIL_FULL_LINE",
+   "kind": "db",
+   "label": "Address",
+   "desc": "Member's mailing address, in full on one line (the form prints one box for it)"
+  },
+  "F10": {
+   "name": "PRIMARY_LEGAL_PST",
+   "kind": "db",
+   "label": "Postal Code",
+   "desc": "Member's postal code"
+  },
+  "F11": {
+   "name": "BeneficiaryDesignation",
+   "kind": "entry",
+   "label": "The holder declines to designate a beneficiary of the proceeds",
+   "desc": "Tick: the holder declines to designate a beneficiary / successor holder",
+   "save": true,
+   "option": "Declines"
+  },
+  "F12": {
+   "name": "BeneficiaryDesignation",
+   "kind": "entry",
+   "label": "The holder confirms completion of an FHSA Beneficiary Designation Form",
+   "desc": "Tick: the holder confirms completion of the FHSA designation form",
+   "save": true,
+   "option": "Confirms"
+  },
+  "F13": {
+   "name": "Member1Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "Signer 1 (old field: Credit Union Representative)"
+  },
+  "F14": {
+   "name": "Member1Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Signer 1"
+  },
+  "F15": {
+   "name": "Member1SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Signer 1"
+  },
+  "F16": {
+   "name": "Member2Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "Signer 2"
+  },
+  "F17": {
+   "name": "Member2Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Signer 2"
+  },
+  "F18": {
+   "name": "Member2SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Signer 2"
+  },
+  "F19": {
+   "name": "REQUESTUSER",
+   "kind": "db",
+   "label": "Authorizing Staff Member",
+   "desc": "Authorizing staff member"
+  },
+  "F20": {
+   "name": "PRIMARY_SIGN_DATE",
+   "kind": "db",
+   "label": "Date",
+   "desc": "Staff date"
+  }
+ },
+ "skip": {},
+ "drop": [],
+ "notes": [],
+ "reviewed copy": "field naming\\FHSA Application"
+}

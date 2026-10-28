@@ -1,0 +1,182 @@
+{
+ "as_is": true,
+ "items": {
+  "F1": {
+   "name": "PRIMARY_BRANCH_NAME",
+   "kind": "db",
+   "label": "Information:",
+   "desc": "Branch - the label now reads 'Branch #:'; CHECK name or number (the open branch question)"
+  },
+  "F2": {
+   "name": "RSP_ACCOUNT_CONTRACT",
+   "kind": "db",
+   "label": "Contract #",
+   "desc": "LIRA contract number. CHECK: is this plan in the RSP_ tables"
+  },
+  "F3": {
+   "name": "PRIMARY_MEMBER_NUMBER",
+   "kind": "db",
+   "label": "Member#",
+   "desc": "Member number"
+  },
+  "F4": {
+   "name": "PRIMARY_BRANCH_FULL_LINE",
+   "kind": "candidate",
+   "label": "Branch Address:",
+   "desc": "The branch's address on one line - the DB lists it in parts (PRIMARY_BRANCH_ADDR1/2, CITY, PROV, PC); one line like PRIMARY_MAIL_FULL_LINE"
+  },
+  "F5": {
+   "name": "PRIMARY_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "Name:",
+   "desc": "Member's full name"
+  },
+  "F6": {
+   "name": "PRIMARY_SIN",
+   "kind": "db",
+   "label": "SIN:",
+   "desc": "Member's SIN"
+  },
+  "F7": {
+   "name": "PRIMARY_MAIL_FULL_LINE",
+   "kind": "db",
+   "label": "Annuitant's Address:",
+   "desc": "Member's mailing address, in full on one line (the form prints one box for it)"
+  },
+  "F8": {
+   "name": "SignedAtProvince",
+   "kind": "entry",
+   "label": "Executed at the",
+   "desc": "in the Province of",
+   "save": true
+  },
+  "F9": {
+   "name": "ExecutedPlaceType",
+   "kind": "entry",
+   "label": "Executed at the",
+   "desc": "Executed at the (city, town, village ...)",
+   "save": true
+  },
+  "F10": {
+   "name": "SignedMonth",
+   "kind": "entry",
+   "label": "day of",
+   "desc": "of ___ (month)",
+   "save": true
+  },
+  "F11": {
+   "name": "SignedAtCity",
+   "kind": "entry",
+   "label": "of",
+   "desc": "of (name of place)",
+   "save": true
+  },
+  "F12": {
+   "name": "SignedYear",
+   "kind": "entry",
+   "label": ", A.D.",
+   "desc": "A.D.",
+   "save": true
+  },
+  "F13": {
+   "name": "Member1Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "Signer 1"
+  },
+  "F14": {
+   "name": "Member1Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Signer 1"
+  },
+  "F15": {
+   "name": "Member1SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Signer 1"
+  },
+  "F16": {
+   "name": "REQUESTUSER",
+   "kind": "db",
+   "label": "Authorizing Staff Member",
+   "desc": "Authorizing staff member - was the witness signature box"
+  },
+  "F17": {
+   "name": "PRIMARY_SIGN_DATE",
+   "kind": "db",
+   "label": "Date",
+   "desc": "Staff date"
+  },
+  "F18": {
+   "name": "PRIMARY_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "Name:",
+   "desc": "Member's full name"
+  },
+  "F19": {
+   "name": "PRIMARY_MAIL_FULL_LINE",
+   "kind": "db",
+   "label": "Annuitant's Address:",
+   "desc": "Member's mailing address, in full on one line (the form prints one box for it)"
+  },
+  "F20": {
+   "name": "RSP_ACCOUNT_CONTRACT",
+   "kind": "db",
+   "label": "Contract #",
+   "desc": "LIRA contract number. CHECK: is this plan in the RSP_ tables"
+  }
+ },
+ "skip": {
+  "B1": "a gap read over the Executed-at box (F9), not a blank of its own"
+ },
+ "drop": [],
+ "notes": [],
+ "reviewed copy": "field naming\\LIRA Locking In Agreement - Fed",
+ "add": [
+  {
+   "page": 2,
+   "rect": [
+    72.8,
+    258.1,
+    81.8,
+    267.1
+   ],
+   "name": "PensionDifferentiation",
+   "kind": "entry",
+   "label": "differentiated",
+   "desc": "Pension benefit transferred: differentiated on the basis of sex",
+   "option": "Differentiated",
+   "save": true
+  },
+  {
+   "page": 2,
+   "rect": [
+    72.8,
+    273.5,
+    81.8,
+    282.5
+   ],
+   "name": "PensionDifferentiation",
+   "kind": "entry",
+   "label": "did not differentiate",
+   "desc": "Pension benefit transferred: did not differentiate on the basis of sex",
+   "option": "NotDifferentiated",
+   "save": true
+  },
+  {
+   "page": 2,
+   "rect": [
+    219,
+    455,
+    247,
+    469
+   ],
+   "name": "SignedDay",
+   "kind": "entry",
+   "label": ", this",
+   "desc": "Day of execution - the form prints ', this ___ day of' with no box; one added in the gap",
+   "save": true
+  }
+ ]
+}

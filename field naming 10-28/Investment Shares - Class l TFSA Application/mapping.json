@@ -1,0 +1,198 @@
+{
+ "items": {
+  "F1": {
+   "name": "PRIMARY_BRANCH_NAME",
+   "kind": "db",
+   "label": "Branch",
+   "desc": "The credit union branch (*hereinafter referred to as Credit Union)"
+  },
+  "F2": {
+   "name": "PRIMARY_BRANCH",
+   "kind": "db",
+   "label": "Branch Number"
+  },
+  "F3": {
+   "name": "PRIMARY_MEMBER_NUMBER",
+   "kind": "db",
+   "label": "Member Number"
+  },
+  "F4": {
+   "name": "RSP_ACCOUNT_CONTRACT",
+   "kind": "db",
+   "label": "Contract Number",
+   "desc": "TFSA contract number - registered plan contract, as on the TFSA Application; CHECK"
+  },
+  "F5": {
+   "name": "PRIMARY_SURNAME",
+   "kind": "db",
+   "label": "Last name"
+  },
+  "F6": {
+   "name": "PRIMARY_DATE_OF_BIRTH",
+   "kind": "db",
+   "label": "Birthdate (DD/MMM/YYYY)"
+  },
+  "F7": {
+   "name": "PRIMARY_NAME",
+   "kind": "db",
+   "label": "first name"
+  },
+  "F8": {
+   "name": "PRIMARY_SIN",
+   "kind": "db",
+   "label": "SIN"
+  },
+  "F9": {
+   "name": "PRIMARY_MAIL_ADDR_LINE1",
+   "kind": "candidate",
+   "label": "Address"
+  },
+  "F10": {
+   "name": "PRIMARY_MAIL_ADDR_LINE2",
+   "kind": "candidate",
+   "label": "Address"
+  },
+  "F11": {
+   "name": "PRIMARY_MAIL_ADDR_LINE3",
+   "kind": "candidate",
+   "label": "Address"
+  },
+  "F12": {
+   "name": "PRIMARY_LEGAL_PST",
+   "kind": "db",
+   "label": "Postal code"
+  },
+  "F13": {
+   "name": "PRIMARY_HOME_PHONE",
+   "kind": "db",
+   "label": "Telephone (residence)"
+  },
+  "F14": {
+   "name": "PRIMARY_CELL_PHONE",
+   "kind": "db",
+   "label": "Telephone (alternate)",
+   "desc": "Alternate telephone - the cell number is the DB's other personal phone; CHECK"
+  },
+  "F15": {
+   "name": "DepositAmount",
+   "kind": "entry",
+   "label": "Amount",
+   "desc": "Deposit amount",
+   "save": true,
+   "format": {
+    "category": "number",
+    "decimals": 2,
+    "separator": "comma",
+    "currency": "none",
+    "parentheses": false,
+    "redText": false
+   }
+  },
+  "F16": {
+   "name": "DepositDate",
+   "kind": "entry",
+   "label": "Deposit Date (DD/MMM/YYYY)",
+   "desc": "Date of the deposit",
+   "save": true
+  },
+  "F17": {
+   "name": "DepositSource",
+   "kind": "entry",
+   "label": "Source: Contribution",
+   "desc": "Source of the deposit: contribution",
+   "save": true,
+   "option": "Contribution"
+  },
+  "F18": {
+   "name": "DepositSource",
+   "kind": "entry",
+   "label": "Transfer",
+   "desc": "Source of the deposit: transfer",
+   "save": true,
+   "option": "Transfer"
+  },
+  "F19": {
+   "name": "VariableRate",
+   "kind": "entry",
+   "label": "Variable",
+   "desc": "Variable-rate deposit (rather than a term)",
+   "type": "checkbox"
+  },
+  "F20": {
+   "name": "TermDays",
+   "kind": "entry",
+   "label": "Term Days No.",
+   "desc": "Term in days"
+  },
+  "F21": {
+   "name": "InterestRate",
+   "kind": "entry",
+   "label": "Interest Rate %",
+   "desc": "Interest rate, per cent"
+  },
+  "F22": {
+   "name": "TermMonths",
+   "kind": "entry",
+   "label": "Term Months No.",
+   "desc": "Term in months"
+  },
+  "F23": {
+   "name": "TermYears",
+   "kind": "entry",
+   "label": "Term Years No.",
+   "desc": "Term in years"
+  },
+  "F24": {
+   "name": "MaturityDate",
+   "kind": "entry",
+   "label": "Maturity Date (DD/MMM/YYYY)",
+   "desc": "Maturity date of the deposit"
+  },
+  "F25": {
+   "name": "InterestProceeds",
+   "kind": "entry",
+   "label": "Interest Proceeds: Compound",
+   "desc": "Interest proceeds: compound",
+   "option": "Compound"
+  },
+  "F26": {
+   "name": "InterestProceeds",
+   "kind": "entry",
+   "label": "Transfer to variable",
+   "desc": "Interest proceeds: transfer to variable",
+   "option": "TransferToVariable"
+  },
+  "F27": {
+   "name": "Member1SignDate",
+   "kind": "special"
+  },
+  "F28": {
+   "name": "Member1Signature",
+   "kind": "special",
+   "label": "signature of holder"
+  },
+  "B1": {
+   "name": "StaffSignature",
+   "kind": "entry",
+   "label": "accepted by Credit Union authorized officer, as agent for the Trustee",
+   "desc": "The Trustee's agent accepts: an authorized officer signs here",
+   "save": true
+  }
+ },
+ "drop": [
+  "F29",
+  "F30",
+  "F31",
+  "F32",
+  "F33"
+ ],
+ "skip": {
+  "B2": "space beside the name box's label, not a blank",
+  "B3": "space beside the Address label, not a blank"
+ },
+ "add": [],
+ "notes": [
+  "This is the uncleaned Concentra original (7pt Verdana), byte-identical to the 10-23 input - not the 10pt rebuild."
+ ],
+ "as_is": true
+}

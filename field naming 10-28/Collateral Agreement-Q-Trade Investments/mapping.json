@@ -1,0 +1,516 @@
+{
+ "as_is": true,
+ "items": {
+  "F1": {
+   "name": "AgentName",
+   "kind": "entry",
+   "label": "(the Agent)",
+   "desc": "The investment agent (Qtrade Investor Inc.)",
+   "save": true
+  },
+  "F2": {
+   "name": "PRIMARY_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "AND:",
+   "desc": "Member's full legal name"
+  },
+  "F3": {
+   "name": "SIGNER1_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "and",
+   "desc": "Signer 1's full legal name"
+  },
+  "F4": {
+   "name": "SIGNER2_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "and",
+   "desc": "Signer 2's full legal name"
+  },
+  "F5": {
+   "name": "SIGNER3_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "and",
+   "desc": "Signer 3's full legal name"
+  },
+  "F6": {
+   "name": "AgentNoticeAddress1",
+   "kind": "entry",
+   "label": "For the Agent:",
+   "desc": "Agent's address for notices, line 1",
+   "save": true
+  },
+  "F7": {
+   "name": "AgentNoticeAddress2",
+   "kind": "entry",
+   "label": "",
+   "desc": "line 2",
+   "save": true
+  },
+  "F8": {
+   "name": "AgentNoticeAddress3",
+   "kind": "entry",
+   "label": "",
+   "desc": "line 3"
+  },
+  "F9": {
+   "name": "PRIMARY_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "For the Borrower:",
+   "desc": "Member's full legal name"
+  },
+  "F10": {
+   "name": "SIGNER1_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "and",
+   "desc": "Signer 1's full legal name"
+  },
+  "F11": {
+   "name": "SIGNER2_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "and",
+   "desc": "Signer 2's full legal name"
+  },
+  "F12": {
+   "name": "SIGNER3_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "and",
+   "desc": "Signer 3's full legal name"
+  },
+  "F13": {
+   "name": "PRIMARY_MAIL_FULL_LINE",
+   "kind": "db",
+   "label": "and",
+   "desc": "Member's mailing address, in full on one line (the form prints one box for it)"
+  },
+  "F14": {
+   "name": "AgentName",
+   "kind": "entry",
+   "label": "(the Agent)",
+   "desc": "The agent, signing",
+   "save": true
+  },
+  "F15": {
+   "name": "AgentSignature",
+   "kind": "entry",
+   "label": "Per:",
+   "desc": "Agent's authorized signature",
+   "save": true
+  },
+  "F16": {
+   "name": "AgentSignerName",
+   "kind": "entry",
+   "label": "Name:",
+   "desc": "Agent's signer, name",
+   "save": true
+  },
+  "F17": {
+   "name": "AgentSignerTitle",
+   "kind": "entry",
+   "label": "Title:",
+   "desc": "Agent's signer, title",
+   "save": true
+  },
+  "F18": {
+   "name": "StaffSignature",
+   "kind": "entry",
+   "label": "Per:",
+   "desc": "Libro (the Lender) signature",
+   "save": true
+  },
+  "F19": {
+   "name": "REQUESTUSER",
+   "kind": "db",
+   "label": "",
+   "desc": "Libro's signing officer, name"
+  },
+  "F20": {
+   "name": "REQUESTUSER_POSITION",
+   "kind": "candidate",
+   "label": "",
+   "desc": "Staff member's position / title",
+   "save": true
+  },
+  "F21": {
+   "name": "Member1Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "Signer 1 - one dropdown across the Name line, in place of the first/middle/surname merge fields"
+  },
+  "F22": {
+   "name": "Member1Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Signer 1"
+  },
+  "F23": {
+   "name": "Member1SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Signer 1"
+  },
+  "F24": {
+   "name": "Member2Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "Signer 2 - one dropdown across the Name line, in place of the first/middle/surname merge fields"
+  },
+  "F25": {
+   "name": "Member2Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Signer 2"
+  },
+  "F26": {
+   "name": "Member2SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Signer 2"
+  },
+  "F27": {
+   "name": "Member3Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "Signer 3 - one dropdown across the Name line, in place of the first/middle/surname merge fields"
+  },
+  "F28": {
+   "name": "Member3Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Signer 3"
+  },
+  "F29": {
+   "name": "Member3SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Signer 3"
+  },
+  "F30": {
+   "name": "Member4Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "Signer 4 - one dropdown across the Name line, in place of the first/middle/surname merge fields"
+  },
+  "F31": {
+   "name": "Member4Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Signer 4"
+  },
+  "F32": {
+   "name": "Member4SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Signer 4"
+  },
+  "F33": {
+   "name": "REQUESTUSER",
+   "kind": "db",
+   "label": "Authorizing Staff Member",
+   "desc": "Authorizing staff member"
+  },
+  "F34": {
+   "name": "PRIMARY_SIGN_DATE",
+   "kind": "db",
+   "label": "Date",
+   "desc": "Staff date"
+  },
+  "F35": {
+   "name": "AgentName",
+   "kind": "entry",
+   "label": "AND TO: (the Agent)",
+   "desc": "The agent",
+   "save": true
+  },
+  "F36": {
+   "name": "AgentNoticeAddress1",
+   "kind": "entry",
+   "label": "",
+   "desc": "Agent's address line 1",
+   "save": true
+  },
+  "F37": {
+   "name": "AgentNoticeAddress2",
+   "kind": "entry",
+   "label": "",
+   "desc": "Agent's address line 2",
+   "save": true
+  },
+  "F38": {
+   "name": "Member1Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "Signer 1 - one dropdown across the Name line, in place of the first/middle/surname merge fields"
+  },
+  "F39": {
+   "name": "Member1Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Signer 1"
+  },
+  "F40": {
+   "name": "Member1SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Signer 1"
+  },
+  "F41": {
+   "name": "Member2Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "Signer 2 - one dropdown across the Name line, in place of the first/middle/surname merge fields"
+  },
+  "F42": {
+   "name": "Member2Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Signer 2"
+  },
+  "F43": {
+   "name": "Member2SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Signer 2"
+  },
+  "F44": {
+   "name": "Member3Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "Signer 3 - one dropdown across the Name line, in place of the first/middle/surname merge fields"
+  },
+  "F45": {
+   "name": "Member3Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Signer 3"
+  },
+  "F46": {
+   "name": "Member3SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Signer 3"
+  },
+  "F47": {
+   "name": "Member4Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "Signer 4 - one dropdown across the Name line, in place of the first/middle/surname merge fields"
+  },
+  "F48": {
+   "name": "Member4Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Signer 4"
+  },
+  "F49": {
+   "name": "Member4SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Signer 4"
+  },
+  "F50": {
+   "name": "REQUESTUSER",
+   "kind": "db",
+   "label": "Authorizing Staff Member",
+   "desc": "Authorizing staff member"
+  },
+  "F51": {
+   "name": "PRIMARY_SIGN_DATE",
+   "kind": "db",
+   "label": "Date",
+   "desc": "Staff date"
+  },
+  "F52": {
+   "name": "PRIMARY_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "NAME:",
+   "desc": "Member's full legal name"
+  },
+  "F53": {
+   "name": "SIGNER1_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "and",
+   "desc": "Signer 1's full legal name"
+  },
+  "F54": {
+   "name": "SIGNER2_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "and",
+   "desc": "Signer 2's full legal name"
+  },
+  "F55": {
+   "name": "SIGNER3_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "and",
+   "desc": "Signer 3's full legal name"
+  },
+  "F56": {
+   "name": "PRIMARY_MEMBER_NUMBER",
+   "kind": "db",
+   "label": "ACCOUNT NO.",
+   "desc": "ACCOUNT NO., first box - the old merge tag was Customer_Number. CHECK: or the Qtrade account"
+  },
+  "F57": {
+   "name": "QTRADEAccountNumber",
+   "kind": "entry",
+   "label": "ACCOUNT NO.",
+   "desc": "The Qtrade account to be designated",
+   "save": true
+  },
+  "F58": {
+   "name": "AgentName",
+   "kind": "entry",
+   "label": "TO: (the Agent)",
+   "desc": "The agent",
+   "save": true
+  },
+  "F59": {
+   "name": "AgentNoticeAddress1",
+   "kind": "entry",
+   "label": "",
+   "desc": "Agent's address line 1",
+   "save": true
+  },
+  "F60": {
+   "name": "AgentNoticeAddress2",
+   "kind": "entry",
+   "label": "",
+   "desc": "Agent's address line 2",
+   "save": true
+  },
+  "F61": {
+   "name": "PRIMARY_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "Account Name:",
+   "desc": "Member's full legal name"
+  },
+  "F62": {
+   "name": "SIGNER1_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "and",
+   "desc": "Signer 1's full legal name"
+  },
+  "F63": {
+   "name": "SIGNER2_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "and",
+   "desc": "Signer 2's full legal name"
+  },
+  "F64": {
+   "name": "SIGNER3_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "and",
+   "desc": "Signer 3's full legal name"
+  },
+  "F65": {
+   "name": "PRIMARY_MAIL_ADDR_LINE1",
+   "kind": "candidate",
+   "label": "Address",
+   "desc": "Member's mailing address, line 1 (the merge's address lines; the DB list has PRIMARY_MAIL_FULL_LINE as one line, or legal street/city/province/postal)"
+  },
+  "F66": {
+   "name": "PRIMARY_MAIL_ADDR_LINE2",
+   "kind": "candidate",
+   "label": "Address",
+   "desc": "Member's mailing address, line 2"
+  },
+  "F67": {
+   "name": "PRIMARY_MAIL_ADDR_LINE3",
+   "kind": "candidate",
+   "label": "",
+   "desc": "Member's mailing address, line 3"
+  },
+  "F68": {
+   "name": "Member1Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "Signer 1 - one dropdown across the Name line, in place of the first/middle/surname merge fields"
+  },
+  "F69": {
+   "name": "Member1Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Signer 1"
+  },
+  "F70": {
+   "name": "Member1SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Signer 1"
+  },
+  "F71": {
+   "name": "Member2Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "Signer 2 - one dropdown across the Name line, in place of the first/middle/surname merge fields"
+  },
+  "F72": {
+   "name": "Member2Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Signer 2"
+  },
+  "F73": {
+   "name": "Member2SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Signer 2"
+  },
+  "F74": {
+   "name": "Member3Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "Signer 3 - one dropdown across the Name line, in place of the first/middle/surname merge fields"
+  },
+  "F75": {
+   "name": "Member3Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Signer 3"
+  },
+  "F76": {
+   "name": "Member3SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Signer 3"
+  },
+  "F77": {
+   "name": "Member4Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "Signer 4 - one dropdown across the Name line, in place of the first/middle/surname merge fields"
+  },
+  "F78": {
+   "name": "Member4Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Signer 4"
+  },
+  "F79": {
+   "name": "Member4SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Signer 4"
+  },
+  "F80": {
+   "name": "REQUESTUSER",
+   "kind": "db",
+   "label": "Authorizing Staff Member",
+   "desc": "Authorizing staff member"
+  },
+  "F81": {
+   "name": "PRIMARY_SIGN_DATE",
+   "kind": "db",
+   "label": "Date",
+   "desc": "Staff date"
+  }
+ },
+ "skip": {
+  "B1": "Borrower initials - an initials marker in the designer, not a field",
+  "B2": "Borrower initials - an initials marker in the designer, not a field",
+  "B3": "Borrower initials - an initials marker in the designer, not a field",
+  "B4": "Borrower initials - an initials marker in the designer, not a field"
+ },
+ "drop": [],
+ "notes": [],
+ "reviewed copy": "field naming\\Collateral Agreement-Q-Trade Investments"
+}

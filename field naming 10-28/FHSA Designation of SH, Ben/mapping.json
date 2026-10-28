@@ -1,0 +1,332 @@
+{
+ "as_is": true,
+ "items": {
+  "F1": {
+   "name": "PRIMARY_BRANCH_NAME",
+   "kind": "db",
+   "label": "Branch:",
+   "desc": "Member's branch. CHECK: name or number (PRIMARY_BRANCH)"
+  },
+  "F2": {
+   "name": "PRIMARY_MEMBER_NUMBER",
+   "kind": "db",
+   "label": "Member Number:",
+   "desc": "Member number"
+  },
+  "F3": {
+   "name": "RSP_ACCOUNT_CONTRACT",
+   "kind": "db",
+   "label": "Contract Number:",
+   "desc": "FHSA contract number. CHECK: is this plan in the RSP_ tables"
+  },
+  "F4": {
+   "name": "PRIMARY_SURNAME",
+   "kind": "db",
+   "label": "First Home Savings Account (FHSA) Holder’s Name (Surname, Given Name):",
+   "desc": "Member's surname"
+  },
+  "F5": {
+   "name": "PRIMARY_NAME",
+   "kind": "db",
+   "label": ",",
+   "desc": "Member's first name"
+  },
+  "F6": {
+   "name": "Designation",
+   "kind": "entry",
+   "label": "Initial",
+   "desc": "Tick: initial designation",
+   "save": true,
+   "option": "Initial"
+  },
+  "F7": {
+   "name": "Designation",
+   "kind": "entry",
+   "label": "Change Designation of Survivor/Successor Holder/Beneficiary",
+   "desc": "Tick: change of designation of survivor / successor holder / beneficiary",
+   "save": true,
+   "option": "Change"
+  },
+  "F8": {
+   "name": "Beneficiary1Name",
+   "kind": "entry",
+   "label": "",
+   "desc": "Beneficiary 1: name",
+   "save": true
+  },
+  "F9": {
+   "name": "Beneficiary1Account",
+   "kind": "entry",
+   "label": "",
+   "desc": "Beneficiary 1: account the designation is for",
+   "save": true,
+   "format": {
+    "category": "number",
+    "decimals": 0,
+    "separator": "none",
+    "currency": "none",
+    "parentheses": false,
+    "redText": false
+   },
+   "maxlen": 12
+  },
+  "F10": {
+   "name": "Beneficiary1DateOfBirth",
+   "kind": "entry",
+   "label": "",
+   "desc": "Beneficiary 1: date of birth",
+   "save": true
+  },
+  "F11": {
+   "name": "Beneficiary1Relationship",
+   "kind": "entry",
+   "label": "",
+   "desc": "Beneficiary 1: relationship to the holder",
+   "save": true
+  },
+  "F12": {
+   "name": "Beneficiary1Type",
+   "kind": "entry",
+   "label": "Alternate (A)",
+   "desc": "Beneficiary 1: designation: SH successor holder, P primary, A alternate",
+   "save": true
+  },
+  "F13": {
+   "name": "Beneficiary1SIN",
+   "kind": "entry",
+   "label": "",
+   "desc": "Beneficiary 1: SIN",
+   "save": true
+  },
+  "F14": {
+   "name": "Beneficiary1Percent",
+   "kind": "entry",
+   "label": "",
+   "desc": "Beneficiary 1: share, %",
+   "save": true
+  },
+  "F15": {
+   "name": "Beneficiary2Name",
+   "kind": "entry",
+   "label": "",
+   "desc": "Beneficiary 2: name",
+   "custom": "Row Beneficiary2: all or nothing - required when any of Beneficiary2Name, Beneficiary2Account, Beneficiary2DateOfBirth, Beneficiary2Relationship, Beneficiary2SIN, Beneficiary2Percent, Beneficiary2Type is filled in"
+  },
+  "F16": {
+   "name": "Beneficiary2Account",
+   "kind": "entry",
+   "label": "",
+   "desc": "Beneficiary 2: account the designation is for",
+   "custom": "Row Beneficiary2: all or nothing - required when any of Beneficiary2Name, Beneficiary2Account, Beneficiary2DateOfBirth, Beneficiary2Relationship, Beneficiary2SIN, Beneficiary2Percent, Beneficiary2Type is filled in",
+   "format": {
+    "category": "number",
+    "decimals": 0,
+    "separator": "none",
+    "currency": "none",
+    "parentheses": false,
+    "redText": false
+   },
+   "maxlen": 12
+  },
+  "F17": {
+   "name": "Beneficiary2DateOfBirth",
+   "kind": "entry",
+   "label": "",
+   "desc": "Beneficiary 2: date of birth",
+   "custom": "Row Beneficiary2: all or nothing - required when any of Beneficiary2Name, Beneficiary2Account, Beneficiary2DateOfBirth, Beneficiary2Relationship, Beneficiary2SIN, Beneficiary2Percent, Beneficiary2Type is filled in"
+  },
+  "F18": {
+   "name": "Beneficiary2Relationship",
+   "kind": "entry",
+   "label": "",
+   "desc": "Beneficiary 2: relationship to the holder",
+   "custom": "Row Beneficiary2: all or nothing - required when any of Beneficiary2Name, Beneficiary2Account, Beneficiary2DateOfBirth, Beneficiary2Relationship, Beneficiary2SIN, Beneficiary2Percent, Beneficiary2Type is filled in"
+  },
+  "F19": {
+   "name": "Beneficiary2Type",
+   "kind": "entry",
+   "label": "",
+   "desc": "Beneficiary 2: designation: SH successor holder, P primary, A alternate",
+   "custom": "Row Beneficiary2: all or nothing - required when any of Beneficiary2Name, Beneficiary2Account, Beneficiary2DateOfBirth, Beneficiary2Relationship, Beneficiary2SIN, Beneficiary2Percent, Beneficiary2Type is filled in"
+  },
+  "F20": {
+   "name": "Beneficiary2SIN",
+   "kind": "entry",
+   "label": "",
+   "desc": "Beneficiary 2: SIN",
+   "custom": "Row Beneficiary2: all or nothing - required when any of Beneficiary2Name, Beneficiary2Account, Beneficiary2DateOfBirth, Beneficiary2Relationship, Beneficiary2SIN, Beneficiary2Percent, Beneficiary2Type is filled in"
+  },
+  "F21": {
+   "name": "Beneficiary2Percent",
+   "kind": "entry",
+   "label": "",
+   "desc": "Beneficiary 2: share, %",
+   "custom": "Row Beneficiary2: all or nothing - required when any of Beneficiary2Name, Beneficiary2Account, Beneficiary2DateOfBirth, Beneficiary2Relationship, Beneficiary2SIN, Beneficiary2Percent, Beneficiary2Type is filled in"
+  },
+  "F22": {
+   "name": "Beneficiary3Name",
+   "kind": "entry",
+   "label": "",
+   "desc": "Beneficiary 3: name",
+   "custom": "Row Beneficiary3: all or nothing - required when any of Beneficiary3Name, Beneficiary3Account, Beneficiary3DateOfBirth, Beneficiary3Relationship, Beneficiary3SIN, Beneficiary3Percent, Beneficiary3Type is filled in"
+  },
+  "F23": {
+   "name": "Beneficiary3Account",
+   "kind": "entry",
+   "label": "",
+   "desc": "Beneficiary 3: account the designation is for",
+   "custom": "Row Beneficiary3: all or nothing - required when any of Beneficiary3Name, Beneficiary3Account, Beneficiary3DateOfBirth, Beneficiary3Relationship, Beneficiary3SIN, Beneficiary3Percent, Beneficiary3Type is filled in",
+   "format": {
+    "category": "number",
+    "decimals": 0,
+    "separator": "none",
+    "currency": "none",
+    "parentheses": false,
+    "redText": false
+   },
+   "maxlen": 12
+  },
+  "F24": {
+   "name": "Beneficiary3DateOfBirth",
+   "kind": "entry",
+   "label": "",
+   "desc": "Beneficiary 3: date of birth",
+   "custom": "Row Beneficiary3: all or nothing - required when any of Beneficiary3Name, Beneficiary3Account, Beneficiary3DateOfBirth, Beneficiary3Relationship, Beneficiary3SIN, Beneficiary3Percent, Beneficiary3Type is filled in"
+  },
+  "F25": {
+   "name": "Beneficiary3Relationship",
+   "kind": "entry",
+   "label": "",
+   "desc": "Beneficiary 3: relationship to the holder",
+   "custom": "Row Beneficiary3: all or nothing - required when any of Beneficiary3Name, Beneficiary3Account, Beneficiary3DateOfBirth, Beneficiary3Relationship, Beneficiary3SIN, Beneficiary3Percent, Beneficiary3Type is filled in"
+  },
+  "F26": {
+   "name": "Beneficiary3Type",
+   "kind": "entry",
+   "label": "",
+   "desc": "Beneficiary 3: designation: SH successor holder, P primary, A alternate",
+   "custom": "Row Beneficiary3: all or nothing - required when any of Beneficiary3Name, Beneficiary3Account, Beneficiary3DateOfBirth, Beneficiary3Relationship, Beneficiary3SIN, Beneficiary3Percent, Beneficiary3Type is filled in"
+  },
+  "F27": {
+   "name": "Beneficiary3SIN",
+   "kind": "entry",
+   "label": "",
+   "desc": "Beneficiary 3: SIN",
+   "custom": "Row Beneficiary3: all or nothing - required when any of Beneficiary3Name, Beneficiary3Account, Beneficiary3DateOfBirth, Beneficiary3Relationship, Beneficiary3SIN, Beneficiary3Percent, Beneficiary3Type is filled in"
+  },
+  "F28": {
+   "name": "Beneficiary3Percent",
+   "kind": "entry",
+   "label": "",
+   "desc": "Beneficiary 3: share, %",
+   "custom": "Row Beneficiary3: all or nothing - required when any of Beneficiary3Name, Beneficiary3Account, Beneficiary3DateOfBirth, Beneficiary3Relationship, Beneficiary3SIN, Beneficiary3Percent, Beneficiary3Type is filled in"
+  },
+  "F29": {
+   "name": "Minor1Name",
+   "kind": "entry",
+   "label": "Name of Minor",
+   "desc": "Beneficiary who is a minor, 1: name",
+   "custom": "Required when Minor1TrusteeName is filled in (a minor beneficiary has a trustee)"
+  },
+  "F30": {
+   "name": "Minor1TrusteeName",
+   "kind": "entry",
+   "label": "Name of Trustee for Minor",
+   "desc": "Minor 1's trustee: name",
+   "custom": "Required when Minor1Name is filled in"
+  },
+  "F31": {
+   "name": "Minor1TrusteeAddress",
+   "kind": "entry",
+   "label": "Address of Trustee",
+   "desc": "Minor 1's trustee: address",
+   "custom": "Required when Minor1Name is filled in"
+  },
+  "F32": {
+   "name": "Minor2Name",
+   "kind": "entry",
+   "label": "Name of Minor Name of Trustee for Minor Address",
+   "desc": "Beneficiary who is a minor, 2: name",
+   "custom": "Required when Minor2TrusteeName is filled in (a minor beneficiary has a trustee)"
+  },
+  "F33": {
+   "name": "Minor2TrusteeName",
+   "kind": "entry",
+   "label": "Name of Trustee for Minor",
+   "desc": "Minor 2's trustee: name",
+   "custom": "Required when Minor2Name is filled in"
+  },
+  "F34": {
+   "name": "Minor2TrusteeAddress",
+   "kind": "entry",
+   "label": "Address of Trustee",
+   "desc": "Minor 2's trustee: address",
+   "custom": "Required when Minor2Name is filled in"
+  },
+  "F35": {
+   "name": "SignedAtCity",
+   "kind": "entry",
+   "label": "Dated at",
+   "desc": "Dated at (place), Ontario",
+   "save": true
+  },
+  "F36": {
+   "name": "PRIMARY_SIGN_DATE",
+   "kind": "db",
+   "label": ", in the Province of Ontario, on",
+   "desc": "Date signed by the holder"
+  },
+  "F37": {
+   "name": "Member1Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "Signer 1"
+  },
+  "F38": {
+   "name": "Member1Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Signer 1"
+  },
+  "F39": {
+   "name": "Member1SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Signer 1"
+  },
+  "F40": {
+   "name": "Member2Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "Signer 2"
+  },
+  "F41": {
+   "name": "Member2Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Signer 2"
+  },
+  "F42": {
+   "name": "Member2SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Signer 2"
+  },
+  "F43": {
+   "name": "REQUESTUSER",
+   "kind": "db",
+   "label": "Authorizing Staff Member",
+   "desc": "Authorizing staff member (old field: Witness Name)"
+  },
+  "F44": {
+   "name": "PRIMARY_SIGN_DATE",
+   "kind": "db",
+   "label": "Date",
+   "desc": "Staff date"
+  }
+ },
+ "skip": {},
+ "drop": [],
+ "notes": [],
+ "reviewed copy": "field naming\\FHSA Designation of SH, Ben"
+}

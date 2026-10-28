@@ -1,0 +1,322 @@
+{
+ "as_is": true,
+ "items": {
+  "F1": {
+   "name": "PRIMARY_MEMBER_NUMBER",
+   "kind": "db",
+   "label": "Member",
+   "desc": "Member number"
+  },
+  "F2": {
+   "name": "PRIMARY_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "In consideration of advances made or to be made",
+   "desc": "Member's full legal name"
+  },
+  "F3": {
+   "name": "SIGNER1_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "and",
+   "desc": "Signer 1's full legal name"
+  },
+  "F4": {
+   "name": "SIGNER2_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "and",
+   "desc": "Signer 2's full legal name"
+  },
+  "F5": {
+   "name": "SIGNER3_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "and",
+   "desc": "Signer 3's full legal name"
+  },
+  "F6": {
+   "name": "Member1Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "Signer 1 - one dropdown across the Name line, in place of the first/middle/surname merge fields"
+  },
+  "F7": {
+   "name": "Member2Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "Signer 2 - one dropdown across the Name line, in place of the first/middle/surname merge fields"
+  },
+  "F8": {
+   "name": "Member3Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "Signer 3 - one dropdown across the Name line, in place of the first/middle/surname merge fields"
+  },
+  "F9": {
+   "name": "Member4Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "Signer 4 - one dropdown across the Name line, in place of the first/middle/surname merge fields"
+  },
+  "F10": {
+   "name": "REQUESTUSER",
+   "kind": "db",
+   "label": "Authorizing Staff Member",
+   "desc": "Authorizing staff member"
+  },
+  "F11": {
+   "name": "Member1Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Signer 1"
+  },
+  "F12": {
+   "name": "Member2Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Signer 2"
+  },
+  "F13": {
+   "name": "Member3Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Signer 3"
+  },
+  "F14": {
+   "name": "Member4Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Signer 4"
+  },
+  "F15": {
+   "name": "Member1SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Signer 1"
+  },
+  "F16": {
+   "name": "Member2SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Signer 2"
+  },
+  "F17": {
+   "name": "Member3SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Signer 3"
+  },
+  "F18": {
+   "name": "Member4SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Signer 4"
+  },
+  "F19": {
+   "name": "PRIMARY_SIGN_DATE",
+   "kind": "db",
+   "label": "Date",
+   "desc": "Staff date"
+  },
+  "F20": {
+   "name": "REQUESTUSER_POSITION",
+   "kind": "candidate",
+   "label": "Authorizing Staff Position",
+   "desc": "Staff member's position / title (Acknowledgement)"
+  },
+  "F21": {
+   "name": "REQUESTUSER",
+   "kind": "db",
+   "label": "Authorizing Staff Member",
+   "desc": "Authorizing staff member"
+  },
+  "F22": {
+   "name": "PRIMARY_SIGN_DATE",
+   "kind": "db",
+   "label": "Date",
+   "desc": "Staff date"
+  },
+  "F23": {
+   "name": "StocksCustodian",
+   "kind": "entry",
+   "label": "All stocks under custody of",
+   "desc": "Stocks: under custody of",
+   "save_on": [
+    "Hypothecation Agreement - Stocks"
+   ]
+  },
+  "F24": {
+   "name": "StocksAccountNumber",
+   "kind": "entry",
+   "label": "Account No.",
+   "desc": "Stocks: account no.",
+   "save_on": [
+    "Hypothecation Agreement - Stocks"
+   ]
+  },
+  "F25": {
+   "name": "StocksMaxValue",
+   "kind": "entry",
+   "label": "not exceed $",
+   "desc": "Stocks: total value shall not exceed $",
+   "save_on": [
+    "Hypothecation Agreement - Stocks"
+   ]
+  },
+  "F26": {
+   "name": "Member1Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "Signer 1 - one dropdown across the Name line, in place of the first/middle/surname merge fields",
+   "rect": [
+    50.0,
+    322.4,
+    232.3,
+    340.4
+   ]
+  },
+  "F29": {
+   "name": "Member3Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "Signer 3 - one dropdown across the Name line, in place of the first/middle/surname merge fields",
+   "rect": [
+    50.0,
+    406.4,
+    232.3,
+    424.4
+   ]
+  },
+  "F32": {
+   "name": "Member2Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "Signer 2 - one dropdown across the Name line, in place of the first/middle/surname merge fields",
+   "rect": [
+    50.0,
+    364.4,
+    232.3,
+    382.4
+   ]
+  },
+  "F35": {
+   "name": "Member4Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "Signer 4 - one dropdown across the Name line, in place of the first/middle/surname merge fields",
+   "rect": [
+    50.0,
+    448.4,
+    232.3,
+    466.4
+   ]
+  },
+  "F38": {
+   "name": "REQUESTUSER",
+   "kind": "db",
+   "label": "Authorizing Staff Member",
+   "desc": "Authorizing staff member"
+  },
+  "B2": {
+   "name": "Member1Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Signer 1"
+  },
+  "B3": {
+   "name": "Member1SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Signer 1"
+  },
+  "B4": {
+   "name": "Member2Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Signer 2"
+  },
+  "B5": {
+   "name": "Member2SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Signer 2"
+  },
+  "B6": {
+   "name": "Member3Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Signer 3"
+  },
+  "B7": {
+   "name": "Member3SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Signer 3"
+  },
+  "B8": {
+   "name": "Member4Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Signer 4"
+  },
+  "B9": {
+   "name": "Member4SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Signer 4"
+  },
+  "B10": {
+   "name": "PRIMARY_SIGN_DATE",
+   "kind": "db",
+   "label": "Date",
+   "desc": "Staff date"
+  }
+ },
+ "skip": {
+  "B1": "space above the Member Number line, not a blank"
+ },
+ "drop": [
+  "F27",
+  "F28",
+  "F33",
+  "F34",
+  "F30",
+  "F31",
+  "F36",
+  "F37"
+ ],
+ "notes": [
+  "The business's own version: one product per file, no corporation signing block. The individual block repeats Member1-4 on the agreement and on the Irrevocable Direction - the same signers, one value shown in each.",
+  "The Acknowledgement is signed by staff (Authorizing Staff Position / Member / Date); position is the REQUESTUSER_POSITION candidate."
+ ],
+ "reviewed copy": "field naming\\Hypothecation Agreement",
+ "add": [
+  {
+   "page": 2,
+   "rect": [
+    96.1,
+    461.2,
+    105.8,
+    470.9
+   ],
+   "name": "ReturnTo",
+   "kind": "entry",
+   "label": "London,",
+   "desc": "Acknowledgement: return to 217 York Street, London",
+   "option": "London",
+   "save": true
+  },
+  {
+   "page": 2,
+   "rect": [
+    246.6,
+    461.2,
+    256.3,
+    470.9
+   ],
+   "name": "ReturnTo",
+   "kind": "entry",
+   "label": "Essex,",
+   "desc": "Acknowledgement: return to 154 Talbot Street N., Essex",
+   "option": "Essex",
+   "save": true
+  }
+ ]
+}

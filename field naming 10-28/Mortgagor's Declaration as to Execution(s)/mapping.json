@@ -1,0 +1,106 @@
+{
+ "as_is": true,
+ "items": {
+  "F1": {
+   "name": "MortgageTo",
+   "kind": "entry",
+   "label": "Mortgage to:",
+   "desc": "RE: Mortgage to: (as the mortgage names it)",
+   "save": true
+  },
+  "F2": {
+   "name": "PropertyAddress",
+   "kind": "entry",
+   "label": "Property:",
+   "desc": "The mortgaged property",
+   "save": true
+  },
+  "F3": {
+   "name": "PRIMARY_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "I,",
+   "desc": "The mortgagor (I, ___ of the Province of Ontario)"
+  },
+  "F4": {
+   "name": "ExecutionPlaintiff",
+   "kind": "entry",
+   "label": "am advised that there is an execution in favour of",
+   "desc": "Execution in favour of (the plaintiff)",
+   "save": true
+  },
+  "F5": {
+   "name": "ExecutionPlaintiff2",
+   "kind": "entry",
+   "label": "wherein the said Plantiff was awarded",
+   "desc": "Plaintiff, continued"
+  },
+  "F6": {
+   "name": "ExecutionDefendant",
+   "kind": "entry",
+   "label": "as Plaintiff, against ,",
+   "desc": "Against (the defendant)",
+   "save": true
+  },
+  "F7": {
+   "name": "SignedAtCity",
+   "kind": "entry",
+   "label": "",
+   "desc": "Dated in the city of",
+   "save": true
+  },
+  "F8": {
+   "name": "SignedDay",
+   "kind": "entry",
+   "label": "",
+   "desc": "this ___ day",
+   "save": true
+  },
+  "F9": {
+   "name": "SignedMonthYear",
+   "kind": "entry",
+   "label": "DATED IN THE CITY OF",
+   "desc": "of ___ (month, year)",
+   "save": true
+  },
+  "F10": {
+   "name": "Member1Name",
+   "kind": "special"
+  },
+  "F11": {
+   "name": "Member1Signature",
+   "kind": "special",
+   "label": "_________________",
+   "desc": "Mortgagor's signature - declaration, its own signing kept"
+  },
+  "F12": {
+   "name": "Member1SignDate",
+   "kind": "special"
+  },
+  "F13": {
+   "name": "Member2Name",
+   "kind": "special"
+  },
+  "F14": {
+   "name": "Member2Signature",
+   "kind": "special"
+  },
+  "F15": {
+   "name": "Member2SignDate",
+   "kind": "special"
+  },
+  "F16": {
+   "name": "REQUESTUSER",
+   "kind": "db"
+  },
+  "F17": {
+   "name": "PRIMARY_SIGN_DATE",
+   "kind": "db"
+  }
+ },
+ "skip": {},
+ "drop": [],
+ "notes": [
+  "The business's version replaces the witness line with the standard block: two member rows and the staff row."
+ ],
+ "reviewed copy": "field naming\\Mortgagor's Declaration as to Execution(s)"
+}

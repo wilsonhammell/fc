@@ -1,0 +1,190 @@
+{
+ "items": {
+  "F1": {
+   "name": "REQUESTDATETIME",
+   "kind": "db",
+   "label": "Date:"
+  },
+  "F2": {
+   "name": "PRIMARY_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "Member Name (the Buyer):"
+  },
+  "F3": {
+   "name": "PRIMARY_BRANCH_NAME",
+   "kind": "db",
+   "label": "Branch:"
+  },
+  "F4": {
+   "name": "PRIMARY_MEMBER_NUMBER",
+   "kind": "db",
+   "label": "Account Number:"
+  },
+  "F5": {
+   "name": "PRIMARY_HOME_PHONE",
+   "kind": "db",
+   "label": "Home Phone Number:"
+  },
+  "F6": {
+   "name": "PRIMARY_WORK_PHONE",
+   "kind": "db",
+   "label": "Business Phone Number:"
+  },
+  "F7": {
+   "name": "JointMember1Name",
+   "kind": "special",
+   "label": "Joint Member Name (if applicable)"
+  },
+  "F8": {
+   "name": "JointMember1Number",
+   "kind": "special",
+   "label": "Joint Member Acct Number"
+  },
+  "F9": {
+   "name": "SharesSeries",
+   "kind": "entry",
+   "label": "Class I Investment Shares Series (eg. Series 1) to be transferred",
+   "desc": "Series to be transferred - one series per form",
+   "save": true
+  },
+  "F10": {
+   "name": "SharesToTransfer",
+   "kind": "entry",
+   "label": "Number of Class I Investment Shares to be transferred (the Transferred Shares): $",
+   "desc": "The Transferred Shares, $",
+   "save": true,
+   "format": {
+    "category": "number",
+    "decimals": 2,
+    "separator": "comma",
+    "currency": "none",
+    "parentheses": false,
+    "redText": false
+   }
+  },
+  "F11": {
+   "name": "DebitBranch",
+   "kind": "entry",
+   "label": "Debit from: Branch:",
+   "desc": "Branch of the account the price is debited from",
+   "save": true
+  },
+  "F12": {
+   "name": "DebitAccountNumber",
+   "kind": "entry",
+   "label": "Account #:",
+   "desc": "Libro account the price is debited from",
+   "save": true,
+   "format": {
+    "category": "number",
+    "decimals": 0,
+    "separator": "none",
+    "currency": "none",
+    "parentheses": false,
+    "redText": false
+   },
+   "maxlen": 12
+  },
+  "F13": {
+   "name": "DebitAccountType",
+   "kind": "entry",
+   "label": "Type (ex: Savings):",
+   "desc": "Type of the account debited (ex: Savings)",
+   "save": true
+  },
+  "F14": {
+   "name": "DebitAccountSub",
+   "kind": "entry",
+   "label": "Sub:",
+   "desc": "Sub-account of the account debited"
+  },
+  "F15": {
+   "name": "PRIMARY_EMAIL",
+   "kind": "db",
+   "label": "Send Investment Share Fact Sheet to email address:"
+  },
+  "F16": {
+   "name": "Member1Name",
+   "kind": "special"
+  },
+  "F17": {
+   "name": "Member1Signature",
+   "kind": "special"
+  },
+  "F18": {
+   "name": "Member1SignDate",
+   "kind": "special"
+  },
+  "F19": {
+   "name": "Member2Name",
+   "kind": "special"
+  },
+  "F20": {
+   "name": "Member2Signature",
+   "kind": "special"
+  },
+  "F21": {
+   "name": "Member2SignDate",
+   "kind": "special"
+  },
+  "F22": {
+   "name": "REQUESTUSER",
+   "kind": "db"
+  },
+  "F23": {
+   "name": "PRIMARY_SIGN_DATE",
+   "kind": "db"
+  }
+ },
+ "drop": [],
+ "skip": {},
+ "add": [
+  {
+   "page": 0,
+   "rect": [
+    289.2,
+    311.3,
+    298.2,
+    320.3
+   ],
+   "name": "SharesPlanType",
+   "kind": "entry",
+   "label": "Non-Reg",
+   "desc": "Type of Class I Investment Shares requested: Non-Reg",
+   "option": "NonReg",
+   "save": true
+  },
+  {
+   "page": 0,
+   "rect": [
+    361.5,
+    311.3,
+    370.5,
+    320.3
+   ],
+   "name": "SharesPlanType",
+   "kind": "entry",
+   "label": "RRSP",
+   "desc": "Type of Class I Investment Shares requested: RRSP",
+   "option": "RRSP",
+   "save": true
+  },
+  {
+   "page": 0,
+   "rect": [
+    427.5,
+    311.3,
+    436.5,
+    320.3
+   ],
+   "name": "SharesPlanType",
+   "kind": "entry",
+   "label": "TFSA (Series 5 & 6 only)",
+   "desc": "Type of Class I Investment Shares requested: TFSA (Series 5 & 6 only)",
+   "option": "TFSA",
+   "save": true
+  }
+ ],
+ "notes": [],
+ "as_is": true
+}

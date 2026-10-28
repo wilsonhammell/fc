@@ -1,0 +1,323 @@
+{
+ "items": {
+  "F1": {
+   "name": "PRIMARY_BRANCH_NAME",
+   "kind": "db",
+   "label": "Branch:"
+  },
+  "F2": {
+   "name": "PRIMARY_MEMBER_NUMBER",
+   "kind": "db",
+   "label": "Account Number:"
+  },
+  "F3": {
+   "name": "PRIMARY_HOME_PHONE",
+   "kind": "db",
+   "label": "Home Phone Number:"
+  },
+  "F4": {
+   "name": "PRIMARY_WORK_PHONE",
+   "kind": "db",
+   "label": "Business Phone Number:"
+  },
+  "F5": {
+   "name": "JointMember1Name",
+   "kind": "special",
+   "label": "Joint Member Name (if applicable)"
+  },
+  "F6": {
+   "name": "JointMember1Number",
+   "kind": "special",
+   "label": "Joint Member Acct Number"
+  },
+  "F7": {
+   "name": "SharesHeld",
+   "kind": "entry",
+   "label": "Number of Class I Investment Shares held in this Series: $",
+   "desc": "Shares held in this series, $",
+   "save": true,
+   "format": {
+    "category": "number",
+    "decimals": 2,
+    "separator": "comma",
+    "currency": "none",
+    "parentheses": false,
+    "redText": false
+   }
+  },
+  "F8": {
+   "name": "CreditAccountNumber",
+   "kind": "entry",
+   "label": "Credit to: Account #:",
+   "desc": "Libro account the price is credited to",
+   "save": true,
+   "format": {
+    "category": "number",
+    "decimals": 0,
+    "separator": "none",
+    "currency": "none",
+    "parentheses": false,
+    "redText": false
+   },
+   "maxlen": 12
+  },
+  "F9": {
+   "name": "CreditAccountType",
+   "kind": "entry",
+   "label": "Type (e.g. Savings/perschq):",
+   "desc": "Type of the account credited",
+   "save": true
+  },
+  "F10": {
+   "name": "CreditAccountSub",
+   "kind": "entry",
+   "label": "Sub:",
+   "desc": "Sub-account of the account credited"
+  },
+  "B1": {
+   "name": "REQUESTDATETIME",
+   "kind": "db",
+   "label": "Date:"
+  },
+  "B2": {
+   "name": "PRIMARY_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "Member(s) Name(s) (the Member(s))"
+  },
+  "B4": {
+   "name": "SharesToTransfer",
+   "kind": "entry",
+   "label": "Number of Class I Investment Shares to be transferred (the Transferred Shares): $",
+   "desc": "The Transferred Shares, $",
+   "save": true,
+   "format": {
+    "category": "number",
+    "decimals": 2,
+    "separator": "comma",
+    "currency": "none",
+    "parentheses": false,
+    "redText": false
+   },
+   "rect": [
+    440,
+    262,
+    558,
+    275
+   ]
+  },
+  "F11": {
+   "name": "Member1Name",
+   "kind": "special"
+  },
+  "F12": {
+   "name": "Member1Signature",
+   "kind": "special"
+  },
+  "F13": {
+   "name": "Member1SignDate",
+   "kind": "special"
+  },
+  "F14": {
+   "name": "Member2Name",
+   "kind": "special"
+  },
+  "F15": {
+   "name": "Member2Signature",
+   "kind": "special"
+  },
+  "F16": {
+   "name": "Member2SignDate",
+   "kind": "special"
+  },
+  "F17": {
+   "name": "REQUESTUSER",
+   "kind": "db"
+  },
+  "F18": {
+   "name": "PRIMARY_SIGN_DATE",
+   "kind": "db"
+  }
+ },
+ "drop": [],
+ "skip": {
+  "B3": "one line under 'Series # / Type: / Sub:' - three fields added in its place"
+ },
+ "add": [
+  {
+   "page": 0,
+   "rect": [
+    262,
+    226.3,
+    340,
+    239.4
+   ],
+   "name": "SharesSeries",
+   "kind": "entry",
+   "label": "Series #",
+   "desc": "Series of the Class I Investment Shares",
+   "save": true
+  },
+  {
+   "page": 0,
+   "rect": [
+    370,
+    226.3,
+    450,
+    239.4
+   ],
+   "name": "SharesType",
+   "kind": "entry",
+   "label": "Type:",
+   "desc": "Type of the shares' account",
+   "save": true
+  },
+  {
+   "page": 0,
+   "rect": [
+    476,
+    226.3,
+    557,
+    239.4
+   ],
+   "name": "SharesSub",
+   "kind": "entry",
+   "label": "Sub:",
+   "desc": "Sub-account of the shares' account"
+  },
+  {
+   "page": 0,
+   "rect": [
+    261.9,
+    341.3,
+    278.2,
+    357.1
+   ],
+   "name": "HeldInRRSP",
+   "kind": "entry",
+   "label": "NO",
+   "desc": "Are Transferred Shares held in an RRSP?: NO",
+   "option": "No",
+   "save": true
+  },
+  {
+   "page": 0,
+   "rect": [
+    312.6,
+    341.3,
+    328.4,
+    357.1
+   ],
+   "name": "HeldInRRSP",
+   "kind": "entry",
+   "label": "YES",
+   "desc": "Are Transferred Shares held in an RRSP?: YES",
+   "option": "Yes",
+   "save": true
+  },
+  {
+   "page": 0,
+   "rect": [
+    450.2,
+    341.3,
+    466.0,
+    357.1
+   ],
+   "name": "LockedInLIRA",
+   "kind": "entry",
+   "label": "NO",
+   "desc": "If held in an RRSP, Locked in (LIRA)?: NO",
+   "option": "No"
+  },
+  {
+   "page": 0,
+   "rect": [
+    485.1,
+    341.3,
+    500.9,
+    357.1
+   ],
+   "name": "LockedInLIRA",
+   "kind": "entry",
+   "label": "Yes",
+   "desc": "If held in an RRSP, Locked in (LIRA)?: Yes",
+   "option": "Yes"
+  },
+  {
+   "page": 0,
+   "rect": [
+    54.5,
+    405.7,
+    65.5,
+    416.7
+   ],
+   "name": "TransferTiming",
+   "kind": "entry",
+   "label": "The earliest possible date following the Board meeting",
+   "desc": "Transfer at (indicate which): The earliest possible date following the Board meeting",
+   "option": "AfterBoardMeeting",
+   "save": true
+  },
+  {
+   "page": 0,
+   "rect": [
+    54.5,
+    456.5,
+    65.5,
+    467.5
+   ],
+   "name": "TransferTiming",
+   "kind": "entry",
+   "label": "The earliest possible date following the end of the fiscal year",
+   "desc": "Transfer at (indicate which): The earliest possible date following the end of the fiscal year",
+   "option": "AfterFiscalYearEnd",
+   "save": true
+  },
+  {
+   "page": 0,
+   "rect": [
+    54.6,
+    664.0,
+    65.6,
+    675.0
+   ],
+   "name": "SellerWarrants.IssuedOverFiveYearsAgo",
+   "kind": "entry",
+   "type": "checkbox",
+   "label": "The Transferred Shares were issued more than five years before the date specified above",
+   "desc": "Represents and warrants (indicate which or both): issued more than five years ago"
+  },
+  {
+   "page": 0,
+   "rect": [
+    54.6,
+    680.4,
+    65.6,
+    691.4
+   ],
+   "name": "SellerWarrants.HolderDeceased",
+   "kind": "entry",
+   "type": "checkbox",
+   "label": "The registered holder(s) are deceased and the undersigned is the estate's lawful representative",
+   "desc": "Represents and warrants (indicate which or both): holder deceased, signing as the estate's representative"
+  },
+  {
+   "page": 0,
+   "rect": [
+    54.5,
+    709.3,
+    65.5,
+    720.3
+   ],
+   "name": "RedemptionAfter120Days",
+   "kind": "entry",
+   "type": "checkbox",
+   "save": true,
+   "label": "If no purchaser is found within 120 days the request proceeds as a redemption",
+   "desc": "Acknowledgement: unsold after 120 days, the request proceeds as a redemption"
+  }
+ ],
+ "notes": [
+  "The two 'represents and warrants' boxes say 'indicate which or both': at least one should be ticked - no single-field save rule says that, so neither is required on its own."
+ ],
+ "as_is": true
+}

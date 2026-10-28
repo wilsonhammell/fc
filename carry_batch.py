@@ -31,7 +31,12 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 NAMING = os.path.join(HERE, "field naming")
 AS_IS = os.path.join(HERE, "field naming as is")
 # the reviewed copy's folder where its name differs
-REVIEWED = {"Guaranteed Investment Certificate": "Guaranteed Investment Certificate Authorization"}
+REVIEWED = {"Guaranteed Investment Certificate": "Guaranteed Investment Certificate Authorization",
+            "Loan Conversion Agreement": "Ln Conversion Agremnt -Combined",
+            # one reviewed file served all three on the main set
+            "Hypothecation Agreement - Bonds": "Hypothecation Agreement",
+            "Hypothecation Agreement - Mutual Funds": "Hypothecation Agreement",
+            "Hypothecation Agreement - Stocks": "Hypothecation Agreement"}
 KEEP = ("name", "kind", "label", "desc", "save", "custom", "save_on", "option", "format",
         "facing", "editable", "load", "note", "maxlen", "type")
 
