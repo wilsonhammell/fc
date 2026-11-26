@@ -625,6 +625,40 @@ def add_default_fonts(doc):
     return added
 
 
+# markup that draws part of the form: the 2026-11-01 batch had the signature,
+# date and address rules a form lacked drawn on as Line annotations
+DRAWN = {fitz.PDF_ANNOT_LINE, fitz.PDF_ANNOT_SQUARE, fitz.PDF_ANNOT_CIRCLE, fitz.PDF_ANNOT_POLYGON,
+         fitz.PDF_ANNOT_POLY_LINE, fitz.PDF_ANNOT_INK}
+
+
+def bake_drawn_markup(doc):
+    """A form taken as is prints as its makers left it, markup they drew on
+    it included - but the designer's export strips every markup annotation
+    as a reviewer's comment, so a drawn rule would vanish from the coded form.
+    Drawn shapes go into the page itself; notes (sticky notes and the like)
+    come off, and what they say is returned to be confirmed, so nothing a
+    reviewer wrote is lost. Returns (shapes baked, [notes])."""
+    notes, gone, baked = [], [], 0
+    for page in doc:
+        for a in page.annots():
+            if a.type[0] in DRAWN:
+                baked += 1
+            elif a.type[0] != fitz.PDF_ANNOT_POPUP:
+                text = " ".join((a.info.get("content") or "").split())
+                if text:
+                    who = a.info.get("title") or "someone"
+                    notes.append(f"comment by {who}, page {page.number + 1}: {text}")
+                gone.append((page.number, a.xref))
+    for pno, xref in gone:
+        page = doc[pno]
+        annot = page.load_annot(xref)
+        if annot:
+            page.delete_annot(annot)
+    if baked:
+        doc.bake(annots=True, widgets=False)
+    return baked, notes
+
+
 def erase_text(doc, texts):
     """Printed text that is no part of the form, taken off it: the mapping's
     "erase" list, matched span by span. Breach Letter carried its author's
@@ -768,6 +802,10 @@ def apply(folder):
         # the restyle makes every radio button a check box, and a form taken
         # as is never went through it: the same, every box where it was
         restyle_pdf.radios_to_checkboxes(doc)
+        baked, comments = bake_drawn_markup(doc)
+        if baked:
+            print(f"   ({baked} rule(s) drawn on as markup made part of the page)")
+        notes = notes + comments
     erase = set(mapping.get("erase", []))
     if erase:
         missing = erase - set(erase_text(doc, erase))

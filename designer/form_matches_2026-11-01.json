@@ -1,0 +1,598 @@
+[
+ {
+  "production name": "Investment and Profit Shares - Class I and P RRSP Application",
+  "file": "Investment and Profit Shares - Class I and P RRSP Application",
+  "folder": "Investment and Profit Shares - Class I and P RRSP Application",
+  "root": "field naming 2026-11-01",
+  "match": "exact",
+  "score": 1.0,
+  "sheet": "Confirmed Forms(83)",
+  "row": 33,
+  "row name": "Investment and Profit Shares - Class I and P RRSP Application",
+  "closest": "",
+  "config": {
+   "formName": "Investment and Profit Shares - Class I and P RRSP Application",
+   "formId": "L_CLIRRSP",
+   "formDescription": "Class I and P RRSP Application",
+   "foCabinet": "Investments",
+   "formMenuGroups": "Shares",
+   "formType": "person",
+   "productCodes": "Member",
+   "postProcessing": false,
+   "adminQueue": false,
+   "supportServices": false
+  },
+  "buttons": {
+   "PhoneAuthButton": true,
+   "DigitalSignatureButton": true,
+   "RemoteESignButton": true
+  },
+  "notes": []
+ },
+ {
+  "production name": "Loan Payout Statement - Business",
+  "file": "Loan Payout Statement - Business",
+  "folder": "Loan Payout Statement - Business",
+  "root": "field naming 2026-11-01",
+  "match": "exact",
+  "score": 1.0,
+  "sheet": "Confirmed Forms(83)",
+  "row": 50,
+  "row name": "Loan Payout Statement - Business",
+  "closest": "",
+  "config": {
+   "formName": "Loan Payout Statement - Business",
+   "formId": "L_LPOB",
+   "formDescription": "Loan Payout Statement - Business",
+   "foCabinet": "Lending",
+   "formMenuGroups": "Business Lending",
+   "formType": "org",
+   "productCodes": "loan, mortgage",
+   "postProcessing": false,
+   "adminQueue": false,
+   "supportServices": false
+  },
+  "buttons": {
+   "PrintButton": true
+  },
+  "notes": []
+ },
+ {
+  "production name": "Loan Payout Statement - LOC - Business",
+  "file": "Loan Payout Statement - LOC - Business",
+  "folder": "Loan Payout Statement - LOC - Business",
+  "root": "field naming 2026-11-01",
+  "match": "exact",
+  "score": 1.0,
+  "sheet": "Confirmed Forms(83)",
+  "row": 51,
+  "row name": "Loan Payout Statement - LOC - Business",
+  "closest": "",
+  "config": {
+   "formName": "Loan Payout Statement - LOC - Business",
+   "formId": "L_LPOLOC",
+   "formDescription": "Loan Payout Statement - LOC - Business",
+   "foCabinet": "Lending",
+   "formMenuGroups": "Business Lending",
+   "formType": "org",
+   "productCodes": "LOC, curacct, special",
+   "postProcessing": false,
+   "adminQueue": false,
+   "supportServices": false
+  },
+  "buttons": {
+   "PrintButton": true
+  },
+  "notes": []
+ },
+ {
+  "production name": "Loan Renewal Agreement - Breaking Term",
+  "file": "Loan Renewal Agreement - Breaking Term",
+  "folder": "Loan Renewal Agreement - Breaking Term",
+  "root": "field naming 2026-11-01",
+  "match": "exact",
+  "score": 1.0,
+  "sheet": "Confirmed Forms(83)",
+  "row": 52,
+  "row name": "Loan Renewal Agreement - Breaking Term",
+  "closest": "",
+  "config": {
+   "formName": "Loan Renewal Agreement - Breaking Term",
+   "formId": "L_LRBT",
+   "formDescription": "Loan Renewal Agreement - Breaking Term",
+   "foCabinet": "Lending",
+   "formMenuGroups": "Business Lending",
+   "formType": "org",
+   "productCodes": "loan,mortgage",
+   "postProcessing": false,
+   "adminQueue": false,
+   "supportServices": false
+  },
+  "buttons": {
+   "PhoneAuthButton": true,
+   "DigitalSignatureButton": true,
+   "RemoteESignButton": true
+  },
+  "notes": []
+ },
+ {
+  "production name": "Masterline Takedown Facility Authorization",
+  "file": "Masterline Takedown Facility Authorization",
+  "folder": "Masterline Takedown Facility Authorization",
+  "root": "field naming 2026-11-01",
+  "match": "exact",
+  "score": 1.0,
+  "sheet": "Confirmed Forms(83)",
+  "row": 55,
+  "row name": "Masterline Takedown Facility Authorization",
+  "closest": "",
+  "config": {
+   "formName": "Masterline Takedown Facility Authorization",
+   "formId": "L_MTFA",
+   "formDescription": "Masterline Takedown Facility Authorization",
+   "foCabinet": "Lending",
+   "formMenuGroups": "Business Lending",
+   "formType": "org",
+   "productCodes": "Member",
+   "postProcessing": false,
+   "adminQueue": false,
+   "supportServices": false
+  },
+  "buttons": {
+   "PhoneAuthButton": true,
+   "DigitalSignatureButton": true,
+   "RemoteESignButton": true
+  },
+  "notes": []
+ },
+ {
+  "production name": "Pre-Authorized Credit Agreement (Credit to other FI)",
+  "file": "Pre-Authorized Credit Agreement (Credit to other FI)",
+  "folder": "Pre-Authorized Credit Agreement (Credit to other FI)",
+  "root": "field naming 2026-11-01",
+  "match": "exact",
+  "score": 1.0,
+  "sheet": "Confirmed Forms(83)",
+  "row": 57,
+  "row name": "Pre-Authorized Credit Agreement (Credit to other FI)",
+  "closest": "",
+  "config": {
+   "formName": "Pre-Authorized Credit Agreement (Credit to other FI)",
+   "formId": "L_PACA",
+   "formDescription": "Pre-Auth Credit Agreement (Credit to other FI)",
+   "foCabinet": "Member Records",
+   "formMenuGroups": "Member Servicing",
+   "formType": "combined",
+   "productCodes": "curacct, intrnal, pca, perschq, savings, special, usacct",
+   "postProcessing": false,
+   "adminQueue": false,
+   "supportServices": false
+  },
+  "buttons": {
+   "PhoneAuthButton": true,
+   "DigitalSignatureButton": true,
+   "RemoteESignButton": true
+  },
+  "notes": []
+ },
+ {
+  "production name": "Pre-Authorized Debit Agreement (Debit to other FI)",
+  "file": "Pre-Authorized Debit Agreement (Debit to other FI)",
+  "folder": "Pre-Authorized Debit Agreement (Debit to other FI)",
+  "root": "field naming 2026-11-01",
+  "match": "exact",
+  "score": 1.0,
+  "sheet": "Confirmed Forms(83)",
+  "row": 58,
+  "row name": "Pre-Authorized Debit Agreement (Debit to other FI)",
+  "closest": "",
+  "config": {
+   "formName": "Pre-Authorized Debit Agreement (Debit to other FI)",
+   "formId": "L_PADA",
+   "formDescription": "Pre-Auth Debit Agreement (Debit to other FI)",
+   "foCabinet": "Member Records",
+   "formMenuGroups": "Member Servicing",
+   "formType": "combined",
+   "productCodes": "curacct, intrnal, pca, perschq, savings, special, usacct",
+   "postProcessing": false,
+   "adminQueue": false,
+   "supportServices": false
+  },
+  "buttons": {
+   "PhoneAuthButton": true,
+   "DigitalSignatureButton": true,
+   "RemoteESignButton": true
+  },
+  "notes": []
+ },
+ {
+  "production name": "RRIF Application",
+  "file": "RRIF Application",
+  "folder": "RRIF Application",
+  "root": "field naming 2026-11-01",
+  "match": "exact",
+  "score": 1.0,
+  "sheet": "Confirmed Forms(83)",
+  "row": 61,
+  "row name": "RRIF Application",
+  "closest": "",
+  "config": {
+   "formName": "RRIF Application",
+   "formId": "L_RRIF",
+   "formDescription": "RRIF Application",
+   "foCabinet": "Investments",
+   "formMenuGroups": "RIF",
+   "formType": "person",
+   "productCodes": "rrifvar , RIF",
+   "postProcessing": false,
+   "adminQueue": false,
+   "supportServices": false
+  },
+  "buttons": {
+   "PhoneAuthButton": true,
+   "DigitalSignatureButton": true,
+   "RemoteESignButton": true
+  },
+  "notes": []
+ },
+ {
+  "production name": "RRIF Designation of Beneficiary",
+  "file": "RRIF Designation of Beneficiary",
+  "folder": "RRIF Designation of Beneficiary",
+  "root": "field naming 2026-11-01",
+  "match": "exact",
+  "score": 1.0,
+  "sheet": "Confirmed Forms(83)",
+  "row": 62,
+  "row name": "RRIF Designation of Beneficiary",
+  "closest": "",
+  "config": {
+   "formName": "RRIF Designation of Beneficiary",
+   "formId": "L_RRIFDB",
+   "formDescription": "RRIF Designation of Beneficiary",
+   "foCabinet": "Investments",
+   "formMenuGroups": "RIF",
+   "formType": "person",
+   "productCodes": "rrifvar , RIF",
+   "postProcessing": false,
+   "adminQueue": false,
+   "supportServices": false
+  },
+  "buttons": {
+   "PhoneAuthButton": true,
+   "DigitalSignatureButton": true,
+   "RemoteESignButton": true
+  },
+  "notes": []
+ },
+ {
+  "production name": "RRIF Payment Form",
+  "file": "RRIF Payment Form",
+  "folder": "RRIF Payment Form",
+  "root": "field naming 2026-11-01",
+  "match": "exact",
+  "score": 1.0,
+  "sheet": "Confirmed Forms(83)",
+  "row": 63,
+  "row name": "RRIF Payment Form",
+  "closest": "",
+  "config": {
+   "formName": "RRIF Payment Form",
+   "formId": "L_RRIFPF",
+   "formDescription": "RRIF Payment Form",
+   "foCabinet": "Investments",
+   "formMenuGroups": "RIF",
+   "formType": "person",
+   "productCodes": "rrifvar , RIF",
+   "postProcessing": false,
+   "adminQueue": false,
+   "supportServices": false
+  },
+  "buttons": {
+   "PhoneAuthButton": true,
+   "DigitalSignatureButton": true,
+   "RemoteESignButton": true
+  },
+  "notes": []
+ },
+ {
+  "production name": "RRIF Withdrawal Transfer",
+  "file": "RRIF Withdrawal Transfer",
+  "folder": "RRIF Withdrawal Transfer",
+  "root": "field naming 2026-11-01",
+  "match": "exact",
+  "score": 1.0,
+  "sheet": "Confirmed Forms(83)",
+  "row": 64,
+  "row name": "RRIF Withdrawal Transfer",
+  "closest": "",
+  "config": {
+   "formName": "RRIF Withdrawal Transfer",
+   "formId": "L_RRIFWT",
+   "formDescription": "RRIF Withdrawal Transfer",
+   "foCabinet": "Investments",
+   "formMenuGroups": "RIF",
+   "formType": "person",
+   "productCodes": "rrifvar , RIF",
+   "postProcessing": false,
+   "adminQueue": false,
+   "supportServices": false
+  },
+  "buttons": {
+   "PhoneAuthButton": true,
+   "DigitalSignatureButton": true,
+   "RemoteESignButton": true
+  },
+  "notes": []
+ },
+ {
+  "production name": "RRSP Application",
+  "file": "RRSP Application",
+  "folder": "RRSP Application",
+  "root": "field naming 2026-11-01",
+  "match": "exact",
+  "score": 1.0,
+  "sheet": "Confirmed Forms(83)",
+  "row": 65,
+  "row name": "RRSP Application",
+  "closest": "",
+  "config": {
+   "formName": "RRSP Application",
+   "formId": "L_RRSPA",
+   "formDescription": "RRSP Application",
+   "foCabinet": "Investments",
+   "formMenuGroups": "RRSP",
+   "formType": "person",
+   "productCodes": "rrspvar , RSP",
+   "postProcessing": false,
+   "adminQueue": false,
+   "supportServices": false
+  },
+  "buttons": {
+   "PhoneAuthButton": true,
+   "DigitalSignatureButton": true,
+   "RemoteESignButton": true
+  },
+  "notes": []
+ },
+ {
+  "production name": "RRSP Designation of Beneficiary",
+  "file": "RRSP Designation of Beneficiary",
+  "folder": "RRSP Designation of Beneficiary",
+  "root": "field naming 2026-11-01",
+  "match": "exact",
+  "score": 1.0,
+  "sheet": "Confirmed Forms(83)",
+  "row": 66,
+  "row name": "RRSP Designation of Beneficiary",
+  "closest": "",
+  "config": {
+   "formName": "RRSP Designation of Beneficiary",
+   "formId": "L_RRSPDB",
+   "formDescription": "RRSP Designation of Beneficiary",
+   "foCabinet": "Investments",
+   "formMenuGroups": "RRSP",
+   "formType": "person",
+   "productCodes": "rrspvar , RSP",
+   "postProcessing": false,
+   "adminQueue": false,
+   "supportServices": false
+  },
+  "buttons": {
+   "PhoneAuthButton": true,
+   "DigitalSignatureButton": true,
+   "RemoteESignButton": true
+  },
+  "notes": []
+ },
+ {
+  "production name": "RRSP Withdrawal",
+  "file": "RRSP Withdrawal",
+  "folder": "RRSP Withdrawal",
+  "root": "field naming 2026-11-01",
+  "match": "exact",
+  "score": 1.0,
+  "sheet": "Confirmed Forms(83)",
+  "row": 67,
+  "row name": "RRSP Withdrawal",
+  "closest": "",
+  "config": {
+   "formName": "RRSP Withdrawal",
+   "formId": "L_RRSPWD",
+   "formDescription": "RRSP Withdrawal",
+   "foCabinet": "Investments",
+   "formMenuGroups": "RRSP",
+   "formType": "person",
+   "productCodes": "rrspvar , RSP",
+   "postProcessing": false,
+   "adminQueue": false,
+   "supportServices": false
+  },
+  "buttons": {
+   "PhoneAuthButton": true,
+   "DigitalSignatureButton": true,
+   "RemoteESignButton": true
+  },
+  "notes": []
+ },
+ {
+  "production name": "Security Agreement - General",
+  "file": "Security Agreement - General",
+  "folder": "Security Agreement - General",
+  "root": "field naming 2026-11-01",
+  "match": "exact",
+  "score": 1.0,
+  "sheet": "Confirmed Forms(83)",
+  "row": 72,
+  "row name": "Security Agreement - General",
+  "closest": "",
+  "config": {
+   "formName": "Security Agreement - General",
+   "formId": "L_SAG",
+   "formDescription": "Security Agreement - General",
+   "foCabinet": "Lending",
+   "formMenuGroups": "Security",
+   "formType": "org",
+   "productCodes": "Member",
+   "postProcessing": false,
+   "adminQueue": false,
+   "supportServices": false
+  },
+  "buttons": {
+   "PhoneAuthButton": true,
+   "DigitalSignatureButton": true,
+   "RemoteESignButton": true
+  },
+  "notes": []
+ },
+ {
+  "production name": "Security Agreement - Specific Equipment",
+  "file": "Security Agreement - Specific Equip",
+  "folder": "Security Agreement - Specific Equip",
+  "root": "field naming 2026-11-01",
+  "match": "exact",
+  "score": 1.0,
+  "sheet": "Confirmed Forms(83)",
+  "row": 73,
+  "row name": "Security Agreement - Specific Equipment",
+  "closest": "",
+  "config": {
+   "formName": "Security Agreement - Specific Equipment",
+   "formId": "L_SASE",
+   "formDescription": "Security Agreement - Specific Equipment",
+   "foCabinet": "Lending",
+   "formMenuGroups": "Security",
+   "formType": "org",
+   "productCodes": "Member",
+   "postProcessing": false,
+   "adminQueue": false,
+   "supportServices": false
+  },
+  "buttons": {
+   "PhoneAuthButton": true,
+   "DigitalSignatureButton": true,
+   "RemoteESignButton": true
+  },
+  "notes": []
+ },
+ {
+  "production name": "Security Agreement - Specific Location",
+  "file": "Security Agreement - Specific Location",
+  "folder": "Security Agreement - Specific Location",
+  "root": "field naming 2026-11-01",
+  "match": "exact",
+  "score": 1.0,
+  "sheet": "Confirmed Forms(83)",
+  "row": 74,
+  "row name": "Security Agreement - Specific Location",
+  "closest": "",
+  "config": {
+   "formName": "Security Agreement - Specific Location",
+   "formId": "L_SASP",
+   "formDescription": "Security Agreement - Specific Location",
+   "foCabinet": "Lending",
+   "formMenuGroups": "Security",
+   "formType": "org",
+   "productCodes": "Member",
+   "postProcessing": false,
+   "adminQueue": false,
+   "supportServices": false
+  },
+  "buttons": {
+   "PhoneAuthButton": true,
+   "DigitalSignatureButton": true,
+   "RemoteESignButton": true
+  },
+  "notes": []
+ },
+ {
+  "production name": "TFSA Application",
+  "file": "TFSA Application",
+  "folder": "TFSA Application",
+  "root": "field naming 2026-11-01",
+  "match": "exact",
+  "score": 1.0,
+  "sheet": "Confirmed Forms(83)",
+  "row": 78,
+  "row name": "TFSA Application",
+  "closest": "",
+  "config": {
+   "formName": "TFSA Application",
+   "formId": "L_TFSA",
+   "formDescription": "TFSA Application",
+   "foCabinet": "Investments",
+   "formMenuGroups": "TFSA",
+   "formType": "person",
+   "productCodes": "tfsvar , TFS",
+   "postProcessing": false,
+   "adminQueue": false,
+   "supportServices": false
+  },
+  "buttons": {
+   "PhoneAuthButton": true,
+   "DigitalSignatureButton": true,
+   "RemoteESignButton": true
+  },
+  "notes": []
+ },
+ {
+  "production name": "TFSA Designation of Beneficiary",
+  "file": "TFSA Designation of Beneficiary",
+  "folder": "TFSA Designation of Beneficiary",
+  "root": "field naming 2026-11-01",
+  "match": "exact",
+  "score": 1.0,
+  "sheet": "Confirmed Forms(83)",
+  "row": 79,
+  "row name": "TFSA Designation of Beneficiary",
+  "closest": "",
+  "config": {
+   "formName": "TFSA Designation of Beneficiary",
+   "formId": "L_TFSADB",
+   "formDescription": "TFSA Designation of Beneficiary",
+   "foCabinet": "Investments",
+   "formMenuGroups": "TFSA",
+   "formType": "person",
+   "productCodes": "tfsvar , TFS",
+   "postProcessing": false,
+   "adminQueue": false,
+   "supportServices": false
+  },
+  "buttons": {
+   "PhoneAuthButton": true,
+   "DigitalSignatureButton": true,
+   "RemoteESignButton": true
+  },
+  "notes": []
+ },
+ {
+  "production name": "Waive Cert Appointment of Estate Trustee",
+  "file": "Waive Cert Appointment of Estate Trustee",
+  "folder": "Waive Cert Appointment of Estate Trustee",
+  "root": "field naming 2026-11-01",
+  "match": "exact",
+  "score": 1.0,
+  "sheet": "Confirmed Forms(83)",
+  "row": 81,
+  "row name": "Waive Cert Appointment of Estate Trustee",
+  "closest": "",
+  "config": {
+   "formName": "Waive Cert Appointment of Estate Trustee",
+   "formId": "L_WCAE",
+   "formDescription": "Est190-Request Waive Cert Appt of Estate Trustee",
+   "foCabinet": "Member Records",
+   "formMenuGroups": "Estates",
+   "formType": "person",
+   "productCodes": "Member",
+   "postProcessing": false,
+   "adminQueue": false,
+   "supportServices": false
+  },
+  "buttons": {
+   "PhoneAuthButton": true,
+   "DigitalSignatureButton": true,
+   "RemoteESignButton": true
+  },
+  "notes": []
+ }
+]

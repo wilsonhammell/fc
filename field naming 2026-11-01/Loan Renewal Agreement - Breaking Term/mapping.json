@@ -1,0 +1,341 @@
+{
+ "as_is": true,
+ "items": {
+  "F1": {
+   "name": "PRIMARY_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "(printed under signature line 1)",
+   "desc": "Member's full legal name",
+   "how": "carried"
+  },
+  "F2": {
+   "name": "PRIMARY_BRANCH",
+   "kind": "db",
+   "label": "Loan No.",
+   "desc": "Loan number part 1: branch number (old merge tag Branch_No)",
+   "how": "carried"
+  },
+  "F3": {
+   "name": "PRIMARY_MEMBER_NUMBER",
+   "kind": "db",
+   "label": "Loan No.",
+   "desc": "Loan number part 2: member number (old Customer_Number)",
+   "how": "carried"
+  },
+  "F4": {
+   "name": "LOAN_SUB",
+   "kind": "candidate",
+   "label": "Loan No.",
+   "desc": "Loan number part 3: the loan's sub number (old Sub)",
+   "save": true,
+   "how": "carried"
+  },
+  "F5": {
+   "name": "SIGNER1_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "Co-borrower name (address block)",
+   "desc": "Signer 1's full legal name",
+   "how": "carried"
+  },
+  "F6": {
+   "name": "PRIMARY_MAIL_ADDR_LINE1",
+   "kind": "candidate",
+   "label": "Address block",
+   "desc": "Mailing address line 1 (the DB list has only PRIMARY_MAIL_FULL_LINE, one line)",
+   "save": true,
+   "how": "carried"
+  },
+  "F7": {
+   "name": "PRIMARY_MAIL_ADDR_LINE2",
+   "kind": "candidate",
+   "label": "Address block",
+   "desc": "Mailing address line 2",
+   "how": "carried"
+  },
+  "F8": {
+   "name": "PRIMARY_MAIL_ADDR_LINE3",
+   "kind": "candidate",
+   "label": "Address block",
+   "desc": "Mailing address line 3",
+   "how": "carried"
+  },
+  "F9": {
+   "name": "LOAN_APPROVED_AMOUNT",
+   "kind": "candidate",
+   "label": "amount of $ (the Principal Amount)",
+   "desc": "Loan's approved (original) amount (old merge tag Loan_Approved_Amount)",
+   "save": true,
+   "how": "carried"
+  },
+  "F10": {
+   "name": "LOAN_PROJECTED_BALANCE",
+   "kind": "candidate",
+   "label": "Projected balance at maturity",
+   "desc": "Projected balance at maturity.",
+   "type": "text",
+   "how": "carried"
+  },
+  "F11": {
+   "name": "LOAN_INTEREST_RATE",
+   "kind": "candidate",
+   "label": "Interest rate",
+   "desc": "Current interest rate.",
+   "type": "text",
+   "how": "carried"
+  },
+  "F12": {
+   "name": "LOAN_ORIGINAL_AMORTIZATION",
+   "kind": "candidate",
+   "label": "Original Amortization",
+   "desc": "Original amortization, months.",
+   "type": "text",
+   "how": "carried"
+  },
+  "F13": {
+   "name": "LOAN_TERM_MONTHS",
+   "kind": "candidate",
+   "label": "Term (months)",
+   "desc": "Current term, months.",
+   "type": "text",
+   "how": "carried"
+  },
+  "F14": {
+   "name": "LOAN_TOTAL_PAYMENT",
+   "kind": "candidate",
+   "label": "Total Monthly Payment",
+   "desc": "Current total payment.",
+   "type": "text",
+   "how": "carried"
+  },
+  "F15": {
+   "name": "LOAN_REMAINING_AMORTIZATION",
+   "kind": "candidate",
+   "label": "Remaining Amortization",
+   "desc": "Remaining amortization, months.",
+   "type": "text",
+   "how": "carried"
+  },
+  "F16": {
+   "name": "PMT_FREQ_CURRENT",
+   "kind": "candidate",
+   "label": "Payment Frequency",
+   "desc": "Payment frequency.",
+   "type": "text",
+   "how": "carried"
+  },
+  "F17": {
+   "name": "PMT_FREQ_CURRENT",
+   "kind": "candidate",
+   "label": "YOUR OPTIONS FOR RENEWAL ARE AS FOLLOWS",
+   "desc": "Frequency the options are quoted at - the same value as Payment Frequency (one field shown twice).",
+   "type": "text",
+   "how": "carried"
+  },
+  "F18": {
+   "name": "RenewalOption",
+   "kind": "entry",
+   "label": "Mark (x) - 1 year closed",
+   "desc": "Pick one: the renewal option the member chooses - 1Year",
+   "save": true,
+   "option": "1Year",
+   "type": "checkbox",
+   "how": "carried"
+  },
+  "F19": {
+   "name": "RENEWAL_RATE_1YR",
+   "kind": "candidate",
+   "label": "Interest Rate - 1 year closed",
+   "desc": "Rate offered for the 1 year closed term",
+   "custom": "Required when RenewalOption is 1Year",
+   "type": "text",
+   "how": "carried"
+  },
+  "F20": {
+   "name": "RENEWAL_PAYMENT_1YR",
+   "kind": "candidate",
+   "label": "New Monthly Payment - 1 year closed",
+   "desc": "Payment at the 1 year closed rate.",
+   "custom": "Required when RenewalOption is 1Year",
+   "type": "text",
+   "how": "carried"
+  },
+  "F21": {
+   "name": "RenewalOption",
+   "kind": "entry",
+   "label": "Mark (x) - 2 year closed",
+   "desc": "Pick one: the renewal option the member chooses - 2Year",
+   "save": true,
+   "option": "2Year",
+   "type": "checkbox",
+   "how": "carried"
+  },
+  "F22": {
+   "name": "RENEWAL_RATE_2YR",
+   "kind": "candidate",
+   "label": "Interest Rate - 2 year closed",
+   "desc": "Rate offered for the 2 year closed term",
+   "custom": "Required when RenewalOption is 2Year",
+   "type": "text",
+   "how": "carried"
+  },
+  "F23": {
+   "name": "RENEWAL_PAYMENT_2YR",
+   "kind": "candidate",
+   "label": "New Monthly Payment - 2 year closed",
+   "desc": "Payment at the 2 year closed rate.",
+   "custom": "Required when RenewalOption is 2Year",
+   "type": "text",
+   "how": "carried"
+  },
+  "F24": {
+   "name": "RenewalOption",
+   "kind": "entry",
+   "label": "Mark (x) - 3 year closed",
+   "desc": "Pick one: the renewal option the member chooses - 3Year",
+   "save": true,
+   "option": "3Year",
+   "type": "checkbox",
+   "how": "carried"
+  },
+  "F25": {
+   "name": "RENEWAL_RATE_3YR",
+   "kind": "candidate",
+   "label": "Interest Rate - 3 year closed",
+   "desc": "Rate offered for the 3 year closed term",
+   "custom": "Required when RenewalOption is 3Year",
+   "type": "text",
+   "how": "carried"
+  },
+  "F26": {
+   "name": "RENEWAL_PAYMENT_3YR",
+   "kind": "candidate",
+   "label": "New Monthly Payment - 3 year closed",
+   "desc": "Payment at the 3 year closed rate.",
+   "custom": "Required when RenewalOption is 3Year",
+   "type": "text",
+   "how": "carried"
+  },
+  "F27": {
+   "name": "RenewalOption",
+   "kind": "entry",
+   "label": "Mark (x) - 4 year closed",
+   "desc": "Pick one: the renewal option the member chooses - 4Year",
+   "save": true,
+   "option": "4Year",
+   "type": "checkbox",
+   "how": "carried"
+  },
+  "F28": {
+   "name": "RENEWAL_RATE_4YR",
+   "kind": "candidate",
+   "label": "Interest Rate - 4 year closed",
+   "desc": "Rate offered for the 4 year closed term",
+   "custom": "Required when RenewalOption is 4Year",
+   "type": "text",
+   "how": "carried"
+  },
+  "F29": {
+   "name": "RENEWAL_PAYMENT_4YR",
+   "kind": "candidate",
+   "label": "New Monthly Payment - 4 year closed",
+   "desc": "Payment at the 4 year closed rate.",
+   "custom": "Required when RenewalOption is 4Year",
+   "type": "text",
+   "how": "carried"
+  },
+  "F30": {
+   "name": "RenewalOption",
+   "kind": "entry",
+   "label": "Mark (x) - 5 year closed",
+   "desc": "Pick one: the renewal option the member chooses - 5Year",
+   "save": true,
+   "option": "5Year",
+   "type": "checkbox",
+   "how": "carried"
+  },
+  "F31": {
+   "name": "RENEWAL_RATE_5YR",
+   "kind": "candidate",
+   "label": "Interest Rate - 5 year closed",
+   "desc": "Rate offered for the 5 year closed term",
+   "custom": "Required when RenewalOption is 5Year",
+   "type": "text",
+   "how": "carried"
+  },
+  "F32": {
+   "name": "RENEWAL_PAYMENT_5YR",
+   "kind": "candidate",
+   "label": "New Monthly Payment - 5 year closed",
+   "desc": "Payment at the 5 year closed rate.",
+   "custom": "Required when RenewalOption is 5Year",
+   "type": "text",
+   "how": "carried"
+  },
+  "F33": {
+   "name": "RenewalOption",
+   "kind": "entry",
+   "label": "Mark (x) - Variable",
+   "desc": "Pick one: the renewal option the member chooses - Variable",
+   "save": true,
+   "option": "Variable",
+   "type": "checkbox",
+   "how": "carried"
+  },
+  "F34": {
+   "name": "RENEWAL_RATE_VARIABLE",
+   "kind": "candidate",
+   "label": "Interest Rate - Variable",
+   "desc": "Variable rate offered (Libro Prime + n).",
+   "custom": "Required when RenewalOption is Variable",
+   "type": "text",
+   "how": "carried"
+  },
+  "F35": {
+   "name": "RENEWAL_PAYMENT_VARIABLE",
+   "kind": "candidate",
+   "label": "New Monthly Payment - Variable",
+   "desc": "Payment at the Variable rate.",
+   "custom": "Required when RenewalOption is Variable",
+   "type": "text",
+   "how": "carried"
+  },
+  "F36": {
+   "name": "PRIMARY_MEMBER_NUMBER",
+   "kind": "db",
+   "label": "continue automatic payment of your Loan out of your account",
+   "desc": "Account the payments come from - the old merge tag was Customer_Number, so the same value as Loan No. part 2 (one field shown twice)",
+   "how": "carried"
+  },
+  "F37": {
+   "name": "PRIMARY_BRANCH_PHONE",
+   "kind": "db",
+   "label": "contact your branch office at",
+   "desc": "Branch phone",
+   "how": "carried"
+  },
+  "F38": {
+   "name": "PRIMARY_MEMBER_NUMBER",
+   "kind": "db",
+   "label": "Owner Number",
+   "desc": "Member number, page 2 header",
+   "how": "carried"
+  },
+  "F39": {
+   "name": "LOAN_SUB",
+   "kind": "candidate",
+   "label": "Sub",
+   "desc": "Loan sub number, page 2 header",
+   "save": true,
+   "how": "carried"
+  }
+ },
+ "skip": {
+  "B1": "not a blank - space between fields (beside 'Please indicate option chosen')"
+ },
+ "drop": [],
+ "notes": [
+  "Three values the wording asks for have no room at all: the Renewal Date ('as of  (the Renewal Date)'), the prepayment penalty amount ('in the amount of $ and will be withdrawn'), and the date the penalty was calculated ('calculated as of and is valid'). Each needs a gap in the sentence before a field can go in: LOAN_RENEWAL_DATE, LOAN_PREPAYMENT_PENALTY, LOAN_PENALTY_CALC_DATE.",
+  "No MORT_ fields used: this is a commercial term loan, and the DB list has no loan group. If term loans live in the mortgage tables, the LOAN_ candidates map to MORT_ (MORT_ACCOUNT_ORIGINALAMOUNT, MORT_ACCOUNT_PAYMENT, MORT_ACCOUNT_PAYMENT_FREQ, MORT_ACCOUNT_MATURITY)."
+ ],
+ "reviewed copy": "field naming\\Ln Renewal Agrement - Term-Breaking Term - Combined"
+}

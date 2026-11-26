@@ -1,0 +1,199 @@
+{
+ "as_is": true,
+ "items": {
+  "F1": {
+   "name": "PRIMARY_BRANCH_NAME",
+   "kind": "db",
+   "label": "Branch",
+   "desc": "Branch. CHECK: name or number (PRIMARY_BRANCH)",
+   "how": "matched by hand"
+  },
+  "F3": {
+   "name": "PRIMARY_MEMBER_NUMBER",
+   "kind": "db",
+   "label": "Annuitant Number",
+   "desc": "Annuitant's member number",
+   "how": "matched by hand"
+  },
+  "F4": {
+   "name": "RSP_ACCOUNT_CONTRACT",
+   "kind": "db",
+   "label": "Contract Number",
+   "desc": "Plan's contract number",
+   "how": "matched by hand"
+  },
+  "F5": {
+   "name": "PRIMARY_SURNAME",
+   "kind": "db",
+   "label": "Annuitant's Last Name",
+   "desc": "Annuitant's surname",
+   "how": "matched by hand"
+  },
+  "F6": {
+   "name": "PRIMARY_NAME",
+   "kind": "db",
+   "label": "Annuitant's First Name",
+   "desc": "Annuitant's first name",
+   "how": "matched by hand"
+  },
+  "F11": {
+   "name": "PRIMARY_SIN",
+   "kind": "db",
+   "label": "Social Insurance Number",
+   "desc": "Annuitant's SIN",
+   "how": "matched by hand"
+  },
+  "F12": {
+   "name": "PRIMARY_DATE_OF_BIRTH",
+   "kind": "db",
+   "label": "Date of Birth",
+   "desc": "Annuitant's date of birth",
+   "how": "matched by hand"
+  },
+  "F21": {
+   "name": "SPOUSE_SIN",
+   "kind": "candidate",
+   "label": "Spouse's S.I.N.",
+   "desc": "Contributing spouse's SIN. Moved onto its label's row (it sat under it, on the section bar)",
+   "how": "matched by hand"
+  },
+  "F24": {
+   "name": "Member1Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Signer 1 - was a PDF signature field; the designer's is text",
+   "how": "matched by hand"
+  },
+  "B1": {
+   "name": "REQUESTUSER",
+   "kind": "db",
+   "label": "Authorizing Staff Member",
+   "desc": "Staff member",
+   "how": "matched by hand"
+  },
+  "F2": {
+   "name": "PRIMARY_BRANCH",
+   "kind": "db",
+   "label": "Branch #",
+   "desc": "Branch number",
+   "how": "named by hand"
+  },
+  "F7": {
+   "name": "PRIMARY_MAIL_ADDR_LINE1",
+   "kind": "candidate",
+   "label": "Address/Postal Code",
+   "desc": "Member's mailing address, line 1 - the form prints three boxes where the reviewed copy has one (PRIMARY_MAIL_FULL_LINE); named as the 10-22 batch's as-is forms name them",
+   "how": "named by hand"
+  },
+  "F8": {
+   "name": "PRIMARY_MAIL_ADDR_LINE2",
+   "kind": "candidate",
+   "label": "Address/Postal Code",
+   "desc": "Member's mailing address, line 2 - the form prints three boxes where the reviewed copy has one (PRIMARY_MAIL_FULL_LINE); named as the 10-22 batch's as-is forms name them",
+   "how": "named by hand"
+  },
+  "F9": {
+   "name": "PRIMARY_MAIL_ADDR_LINE3",
+   "kind": "candidate",
+   "label": "Address/Postal Code",
+   "desc": "Member's mailing address, line 3 - the form prints three boxes where the reviewed copy has one (PRIMARY_MAIL_FULL_LINE); named as the 10-22 batch's as-is forms name them",
+   "how": "named by hand"
+  },
+  "F10": {
+   "name": "PRIMARY_LEGAL_PST",
+   "kind": "db",
+   "label": "Postal code",
+   "desc": "CHECK: the DB list has a postal code only for the legal address (the address lines above are the mailing address)",
+   "how": "check"
+  },
+  "F13": {
+   "name": "PRIMARY_HOME_PHONE",
+   "kind": "db",
+   "label": "Telephone (residence)",
+   "desc": "Residence telephone",
+   "how": "named by hand"
+  },
+  "F14": {
+   "name": "PRIMARY_CELL_PHONE",
+   "kind": "db",
+   "label": "Telephone (alternate)",
+   "desc": "CHECK: alternate telephone - cell, or work (PRIMARY_WORK_PHONE)",
+   "how": "check"
+  },
+  "F16": {
+   "name": "CanadianResident",
+   "kind": "entry",
+   "label": "Are you a resident of Canada? Yes",
+   "desc": "Resident of Canada, tick",
+   "option": "Yes",
+   "save": true,
+   "how": "named by hand"
+  },
+  "F18": {
+   "name": "CanadianResident",
+   "kind": "entry",
+   "label": "No",
+   "desc": "Resident of Canada, tick",
+   "option": "No",
+   "save": true,
+   "how": "named by hand"
+  },
+  "F15": {
+   "name": "PensionLockIn",
+   "kind": "entry",
+   "label": "Pension Lock-in? Yes (attach agreement)",
+   "desc": "Pension lock-in, tick",
+   "option": "Yes",
+   "save": true,
+   "how": "named by hand"
+  },
+  "F17": {
+   "name": "PensionLockIn",
+   "kind": "entry",
+   "label": "No",
+   "desc": "Pension lock-in, tick",
+   "option": "No",
+   "save": true,
+   "how": "named by hand"
+  },
+  "F19": {
+   "name": "PensionJurisdiction",
+   "kind": "entry",
+   "label": "Pension Jurisdiction",
+   "desc": "Pension jurisdiction",
+   "custom": "Required when PensionLockIn is Yes",
+   "how": "named by hand"
+  },
+  "F20": {
+   "name": "SPOUSE_FULL_NAME",
+   "kind": "db",
+   "label": "Contributor: Last name, first name",
+   "desc": "Contributing spouse/common-law partner, as RRSP Application's Deposit by Spouse - complete only if the spouse is the contributor",
+   "how": "named by hand"
+  },
+  "F22": {
+   "name": "EmployerName",
+   "kind": "entry",
+   "label": "I hereby authorize ___, the employer",
+   "desc": "Employer acting as agent for payroll deduction (optional)",
+   "how": "named by hand"
+  },
+  "F23": {
+   "name": "PRIMARY_SIGN_DATE",
+   "kind": "db",
+   "label": "date",
+   "desc": "CHECK: the one date beside both the officer's and the annuitant's signatures - PRIMARY_SIGN_DATE, or Member1SignDate",
+   "how": "check"
+  }
+ },
+ "skip": {
+  "B2": "not a blank - space between fields (beside 'Yes (attach agreement)')"
+ },
+ "drop": [],
+ "notes": [
+  "No reviewed copy: Concentra Trust's own RRSP application (500-019), not Libro's RRSP Application. Names follow RRSP Application's.",
+  "The form prints no name line for the annuitant beside the signature, so there is no Member1Name.",
+  "The accepted-by (authorized officer) line has no field of its own: one is placed on it, REQUESTUSER, as RRSP Application's Authorizing Staff Member."
+ ],
+ "reviewed copy": "field naming\\RRSP Application"
+}

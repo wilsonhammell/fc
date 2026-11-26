@@ -613,6 +613,14 @@ def rows_with_fields(page, grids=()):
                 and (abs((a["rect"].y0 + a["rect"].y1) / 2 - r.y1) < 14
                      or (a["what"] == "field" and abs(a["rect"].y1 - r.y1) <= 3)))
 
+    rule_rects = [i["rect"] for i in items if i["what"] == "rule"]
+
+    def row_line(r):
+        mid = (r.y0 + r.y1) / 2
+        return any(o is not r and abs((o.y0 + o.y1) / 2 - mid) <= 1.0
+                   and (abs(o.x0 - r.x1) <= 2 or abs(r.x0 - o.x1) <= 2)
+                   for o in rule_rects)
+
     keep = []
     for item in items:
         if item["what"] == "rule":
@@ -650,6 +658,20 @@ def rows_with_fields(page, grids=()):
             # no line at all.
             unders = [t for t in texts
                       if sits_on(t, r, 0.5) and r.y1 >= t["base"] - 2]
+            # A rule that runs on, end to end, into more rules at its height is
+            # a row line drawn in pieces - a table's top edge, a signing row
+            # split into Signature | Title | Date - not an underline: Night
+            # Deposit's "x" took the signature line's first piece and its
+            # section headings the top of the table under them, and both came
+            # back underlined with the line itself gone.
+            if unders and row_line(r):
+                # the signing "x" printed at the start of the line still comes
+                # first on its row, before the line rather than after it
+                for t in unders:
+                    if len(t["text"].strip()) <= 2 and t["rect"].x0 - r.x0 <= 12:
+                        t["rect"] = fitz.Rect(min(t["rect"].x0, r.x0 - 0.5), t["rect"].y0,
+                                              t["rect"].x1, t["rect"].y1)
+                unders = []
             if unders:
                 # one rule under several things on a row ("Libro Credit Union
                 # Limited First Home Savings Account" and "FHSA 35220011") is
@@ -825,8 +847,10 @@ def rows_with_fields(page, grids=()):
             continue
         # and the other way: blanks typed a few points under the words they
         # follow ("Contributor Name: ____ SIN: ____") came out on a row of
-        # their own under the words
-        if (last and all(i["what"] == "rule" for i in row)
+        # their own under the words - or a field set on such a blank, which
+        # takes the blank's baseline (Night Deposit's "No. of Access Keys
+        # Issued:" box, 3pt under its label, went to a line of its own)
+        if (last and all(i["what"] in ("rule", "field") for i in row)
                 and any(i["what"] == "text" for i in last)
                 and 0 < min(i["base"] for i in row) - max(i["base"] for i in last) <= 5
                 and not any(a["rect"].x0 + 1 < b["rect"].x1
@@ -3497,7 +3521,18 @@ class KeepShape:
             # under a word is an underline the rebuild has already drawn with
             # the word itself, and carried as well it landed under the wrong
             # words once the paragraph re-wrapped (Est120's "timely delivery").
-            if any(touches(landed, w) for w in self.ink.get(page_no, ())):
+            hit = [w for w in self.ink.get(page_no, ()) if touches(landed, w)]
+            # A divider the form drew a hair into the top of the heading under
+            # it (Night Deposit's bar over "ACCESS KEYS AND DEPOSIT BAGS")
+            # follows that heading down and lands in its words: it goes just
+            # above them instead, as every other bar on the page sits.
+            if hit and r.height <= 3 and r.width >= 0.6 * page.rect.width:
+                lift = landed.y0 - (min(w.y0 for w in hit) - 2 - landed.height)
+                up = fitz.Rect(landed.x0, landed.y0 - lift, landed.x1, landed.y1 - lift)
+                if 0 < lift <= 6 and not any(touches(up, w) for w in self.ink.get(page_no, ())):
+                    top, landed, hit = top - lift, up, []
+                    move = fitz.Matrix(1, 0, 0, scale, sideways(r), top - r.y0 * scale)
+            if hit:
                 self.dropped.append(
                     f"page {page_no + 1}: rule at {r.x0:.0f},{r.y0:.0f} would "
                     f"have crossed the words now set there")
@@ -5489,7 +5524,16 @@ def main():
                     return max(d.values()) - was
                 whole, k = est(row), n + 1
                 bare = whole
-                while k < len(laid) and not is_heading(laid[k], bars, strong_only=True):
+                # A heading with nothing under it but the next heading - Night
+                # Deposit's "2. NIGHT DEPOSIT SERVICE" over "2.1 NIGHT DEPOSIT
+                # SERVICE -" - goes with that one's section: measured on its
+                # own it was one row, stayed at the foot of a sheet, and the
+                # section it heads moved on without it.
+                heads_ = 0
+                while k < len(laid) and (not is_heading(laid[k], bars, strong_only=True)
+                                         or (k == n + 1 + heads_ and heads_ < 2)):
+                    if is_heading(laid[k], bars, strong_only=True):
+                        heads_ += 1
                     whole += grows(k, est(laid[k]) + gap_before(k), 0)
                     bare += grows(k, est(laid[k]), 1)
                     if whole > usable:

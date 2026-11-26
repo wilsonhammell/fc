@@ -10,10 +10,15 @@ check nobody knows works.
     python tests/test_ligature.py restyle_pdf.py
     python tests/test_fields.py restyle_pdf.py
     python tests/test_finish.py apply_fields.py
+    python tests/test_markup.py apply_fields.py
     python tests/test_looks.py
 
 `test_census.py` runs each case through the baseline script as well, to show
 what the census used to miss: of the six, the original caught one.
+
+`test_markup.py` draws a rule on a form as a Line annotation, the way the
+2026-11-01 batch had its signature lines, and checks it still prints once the
+designer's export strips markup, with a sticky note's text kept for review.
 
 `test_line_art.py` rubs out a ruled line and draws a box that wasn't there,
 and checks both are reported. It is the check that has to hold before
