@@ -1,0 +1,178 @@
+{
+ "as_is": true,
+ "items": {
+  "F1": {
+   "name": "PRIMARY_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "I/WE",
+   "desc": "Member's full legal name",
+   "how": "carried"
+  },
+  "F2": {
+   "name": "SIGNER1_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "and",
+   "desc": "Signer 1's full legal name",
+   "how": "carried"
+  },
+  "F3": {
+   "name": "SIGNER2_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "and",
+   "desc": "Signer 2's full legal name",
+   "how": "carried"
+  },
+  "F4": {
+   "name": "SIGNER3_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "and",
+   "desc": "Signer 3's full legal name",
+   "how": "carried"
+  },
+  "F5": {
+   "name": "PRIMARY_MEMBER_NUMBER",
+   "kind": "db",
+   "label": "Member Number:",
+   "desc": "Member number",
+   "how": "carried"
+  },
+  "F6": {
+   "name": "PropertyLegalDescription",
+   "kind": "entry",
+   "label": "3.09 Real Estate Real property, legally described",
+   "desc": "Legal description, page 2 (shared with page 1) - CHECK the order: page 2 reads description then PIN",
+   "save": true,
+   "how": "carried"
+  },
+  "F7": {
+   "name": "PropertyPIN",
+   "kind": "entry",
+   "label": "being all of PIN",
+   "desc": "The property's PIN",
+   "save": true,
+   "how": "carried"
+  },
+  "F8": {
+   "name": "PropertyPIN",
+   "kind": "entry",
+   "label": "being all of PIN",
+   "desc": "The property's PIN",
+   "save": true,
+   "how": "carried"
+  },
+  "F9": {
+   "name": "PropertyLegalDescription",
+   "kind": "entry",
+   "label": "3.09 Real Estate Real property, legally described",
+   "desc": "Legal description, page 2 (shared with page 1) - CHECK the order: page 2 reads description then PIN",
+   "save": true,
+   "how": "carried"
+  },
+  "F10": {
+   "name": "Member1Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "Signer 1 - one dropdown across the Name line",
+   "how": "carried"
+  },
+  "F11": {
+   "name": "Member1Signature",
+   "kind": "special",
+   "label": "Authorized Signature Date",
+   "desc": "Signer 1",
+   "how": "carried"
+  },
+  "F12": {
+   "name": "Member1SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Signer 1",
+   "how": "carried"
+  },
+  "F13": {
+   "name": "Member2Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "Signer 2",
+   "how": "carried"
+  },
+  "F14": {
+   "name": "Member2Signature",
+   "kind": "special",
+   "label": "Authorized Signature Date",
+   "desc": "Signer 2",
+   "how": "carried"
+  },
+  "F15": {
+   "name": "Member2SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Signer 2",
+   "how": "carried"
+  },
+  "F16": {
+   "name": "Member3Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "Signer 3",
+   "how": "carried"
+  },
+  "F17": {
+   "name": "Member3Signature",
+   "kind": "special",
+   "label": "Authorized Signature Date",
+   "desc": "Signer 3",
+   "how": "carried"
+  },
+  "F18": {
+   "name": "Member3SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Signer 3",
+   "how": "carried"
+  },
+  "F19": {
+   "name": "Member4Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "Signer 4",
+   "how": "carried"
+  },
+  "F20": {
+   "name": "Member4Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Signer 4",
+   "how": "carried"
+  },
+  "F21": {
+   "name": "Member4SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Signer 4",
+   "how": "carried"
+  },
+  "F22": {
+   "name": "REQUESTUSER",
+   "kind": "db",
+   "label": "Authorizing Staff Member",
+   "desc": "Authorizing staff member",
+   "how": "carried"
+  },
+  "F23": {
+   "name": "PRIMARY_SIGN_DATE",
+   "kind": "db",
+   "label": "Date",
+   "desc": "Staff date",
+   "how": "carried"
+  }
+ },
+ "skip": {
+  "B1": "not a blank - space between fields"
+ },
+ "drop": [],
+ "notes": [
+  "The signing rows held first/middle/surname merge boxes (row 3 held two people's); each row is now one Member{i}Name dropdown."
+ ],
+ "reviewed copy": "field naming\\Security Agreement - Specific Location"
+}

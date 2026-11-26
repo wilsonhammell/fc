@@ -1,0 +1,509 @@
+{
+ "as_is": true,
+ "items": {
+  "F1": {
+   "name": "PlanType",
+   "kind": "entry",
+   "label": "RIF",
+   "desc": "Tick: RIF",
+   "save": true,
+   "option": "RIF",
+   "how": "matched by hand"
+  },
+  "F2": {
+   "name": "PlanType",
+   "kind": "entry",
+   "label": "LIF (ON)",
+   "desc": "Tick: LIF (Ontario)",
+   "save": true,
+   "option": "LIF",
+   "how": "matched by hand"
+  },
+  "F3": {
+   "name": "PlanType",
+   "kind": "entry",
+   "label": "RLIF (FED)",
+   "desc": "Tick: RLIF (federal)",
+   "save": true,
+   "option": "RLIF",
+   "how": "matched by hand"
+  },
+  "F4": {
+   "name": "PRIMARY_BRANCH_NAME",
+   "kind": "db",
+   "label": "Branch",
+   "desc": "Member's branch. CHECK: name or number (PRIMARY_BRANCH)",
+   "how": "matched by hand"
+  },
+  "F5": {
+   "name": "PRIMARY_MEMBER_NUMBER",
+   "kind": "db",
+   "label": "Member Number",
+   "desc": "Member number",
+   "how": "matched by hand"
+  },
+  "F6": {
+   "name": "RSP_ACCOUNT_OPENED",
+   "kind": "db",
+   "label": "Contract Date",
+   "desc": "Contract date. CHECK: is this plan in the RSP_ tables",
+   "how": "matched by hand"
+  },
+  "F7": {
+   "name": "RSP_ACCOUNT_CONTRACT",
+   "kind": "db",
+   "label": "Contract Number",
+   "desc": "Contract number. CHECK: is this plan in the RSP_ tables",
+   "how": "matched by hand"
+  },
+  "F8": {
+   "name": "PRIMARY_SURNAME",
+   "kind": "db",
+   "label": "Annuitant’s Last Name",
+   "desc": "Member's surname",
+   "how": "matched by hand"
+  },
+  "F9": {
+   "name": "PRIMARY_NAME",
+   "kind": "db",
+   "label": "Annuitant’s First Name",
+   "desc": "Member's first name",
+   "how": "matched by hand"
+  },
+  "F10": {
+   "name": "PRIMARY_SIN",
+   "kind": "db",
+   "label": "Social Insurance Number",
+   "desc": "Member's SIN",
+   "how": "matched by hand"
+  },
+  "F11": {
+   "name": "PRIMARY_DATE_OF_BIRTH",
+   "kind": "db",
+   "label": "Date of Birth",
+   "desc": "Member's date of birth",
+   "how": "matched by hand"
+  },
+  "F36": {
+   "name": "Spousal",
+   "kind": "entry",
+   "label": "SPOUSAL",
+   "desc": "N: no funds came from an RRSP the spouse contributed to",
+   "save": true,
+   "option": "No",
+   "how": "matched by hand"
+  },
+  "F37": {
+   "name": "Spousal",
+   "kind": "entry",
+   "label": "",
+   "desc": "Y: funds came from an RRSP the spouse contributed to",
+   "save": true,
+   "option": "Yes",
+   "how": "matched by hand"
+  },
+  "F12": {
+   "name": "SPOUSE_MEMBER_NUMBER",
+   "kind": "candidate",
+   "label": "Spouse/Common-law Partner Account #",
+   "desc": "Spouse / common-law partner's account #",
+   "custom": "Required when Spousal is Yes",
+   "how": "matched by hand"
+  },
+  "F13": {
+   "name": "SPOUSE_FULL_NAME",
+   "kind": "db",
+   "label": "Spouse/Common-law Partner Name:",
+   "desc": "Spouse / common-law partner's name",
+   "how": "matched by hand"
+  },
+  "F14": {
+   "name": "SPOUSE_SIN",
+   "kind": "candidate",
+   "label": "Spouse/Common-law Partner S.I.N.:",
+   "desc": "Spouse / common-law partner's SIN - the DB list has no spouse SIN",
+   "custom": "Required when Spousal is Yes",
+   "how": "matched by hand"
+  },
+  "F38": {
+   "name": "Designation",
+   "kind": "entry",
+   "label": "DESIGNATION",
+   "desc": "S/CLP: designation of successor annuitant",
+   "save": true,
+   "option": "Successor",
+   "how": "matched by hand"
+  },
+  "F39": {
+   "name": "Designation",
+   "kind": "entry",
+   "label": "",
+   "desc": "B: designation of beneficiary only",
+   "save": true,
+   "option": "Beneficiary",
+   "how": "matched by hand"
+  },
+  "F40": {
+   "name": "Designation",
+   "kind": "entry",
+   "label": "",
+   "desc": "N: no beneficiary designated",
+   "save": true,
+   "option": "None",
+   "how": "matched by hand"
+  },
+  "F41": {
+   "name": "PayDue",
+   "kind": "entry",
+   "label": "15th",
+   "desc": "Pay due on the 15th",
+   "save": true,
+   "option": "Day15",
+   "how": "matched by hand"
+  },
+  "F45": {
+   "name": "PayDue",
+   "kind": "entry",
+   "label": "28th",
+   "desc": "Pay due on the 28th",
+   "save": true,
+   "option": "Day28",
+   "how": "matched by hand"
+  },
+  "F15": {
+   "name": "PaymentStartDate",
+   "kind": "entry",
+   "label": "Start Date:",
+   "desc": "Payment start date",
+   "save": true,
+   "how": "matched by hand"
+  },
+  "F42": {
+   "name": "PaymentOption",
+   "kind": "entry",
+   "label": "Specified $",
+   "desc": "Payment: specified amount",
+   "save": true,
+   "option": "Specified",
+   "how": "matched by hand"
+  },
+  "F16": {
+   "name": "PaymentSpecifiedAmount",
+   "kind": "entry",
+   "label": "Specified $",
+   "desc": "Specified amount $",
+   "custom": "Required when PaymentOption is Specified",
+   "how": "matched by hand"
+  },
+  "F43": {
+   "name": "PaymentOption",
+   "kind": "entry",
+   "label": "Minimum",
+   "desc": "Payment: minimum",
+   "save": true,
+   "option": "Minimum",
+   "how": "matched by hand"
+  },
+  "F51": {
+   "name": "PaymentOption",
+   "kind": "entry",
+   "label": "Gross",
+   "desc": "Maximum (LIF/RLIF only)",
+   "save": true,
+   "option": "Maximum",
+   "how": "matched by hand"
+  },
+  "F46": {
+   "name": "MinimumTax",
+   "kind": "entry",
+   "label": "$",
+   "desc": "No tax on minimum",
+   "custom": "Required when PaymentOption is Minimum",
+   "option": "No",
+   "how": "matched by hand"
+  },
+  "F49": {
+   "name": "MinimumTax",
+   "kind": "entry",
+   "label": "Yes – Tax on Minimum",
+   "desc": "Yes, tax on minimum",
+   "custom": "Required when PaymentOption is Minimum",
+   "option": "Yes",
+   "how": "matched by hand"
+  },
+  "F48": {
+   "name": "PaymentBasis",
+   "kind": "entry",
+   "label": "Net (after tax)",
+   "desc": "Net (after tax)",
+   "custom": "Required when PaymentOption is Specified",
+   "option": "Net",
+   "how": "matched by hand"
+  },
+  "F50": {
+   "name": "PaymentBasis",
+   "kind": "entry",
+   "label": "Minimum",
+   "desc": "Gross (before tax)",
+   "custom": "Required when PaymentOption is Specified",
+   "option": "Gross",
+   "how": "matched by hand"
+  },
+  "F44": {
+   "name": "ExtraTax",
+   "kind": "entry",
+   "label": "No",
+   "desc": "Withhold extra taxes: no",
+   "save": true,
+   "option": "No",
+   "how": "matched by hand"
+  },
+  "F47": {
+   "name": "ExtraTax",
+   "kind": "entry",
+   "label": "Yes (if Yes)",
+   "desc": "Withhold extra taxes: yes",
+   "save": true,
+   "option": "Yes",
+   "how": "matched by hand"
+  },
+  "F17": {
+   "name": "ExtraTaxAmount",
+   "kind": "entry",
+   "label": "Percentage or Amount",
+   "desc": "Extra tax: percentage or amount",
+   "custom": "Required when ExtraTax is Yes",
+   "how": "matched by hand"
+  },
+  "F52": {
+   "name": "PayFrequency",
+   "kind": "entry",
+   "label": "Monthly",
+   "desc": "Pay frequency: monthly",
+   "save": true,
+   "option": "Monthly",
+   "how": "matched by hand"
+  },
+  "F53": {
+   "name": "PayFrequency",
+   "kind": "entry",
+   "label": "Quarterly",
+   "desc": "quarterly",
+   "save": true,
+   "option": "Quarterly",
+   "how": "matched by hand"
+  },
+  "F54": {
+   "name": "PayFrequency",
+   "kind": "entry",
+   "label": "Semi-Annually",
+   "desc": "semi-annually",
+   "save": true,
+   "option": "SemiAnnual",
+   "how": "matched by hand"
+  },
+  "F55": {
+   "name": "PayFrequency",
+   "kind": "entry",
+   "label": "Annual",
+   "desc": "annual",
+   "save": true,
+   "option": "Annual",
+   "how": "matched by hand"
+  },
+  "F56": {
+   "name": "ContinuePayment",
+   "kind": "entry",
+   "label": "Yes",
+   "desc": "Continue same payment next year: yes",
+   "save": true,
+   "option": "Yes",
+   "how": "matched by hand"
+  },
+  "F57": {
+   "name": "ContinuePayment",
+   "kind": "entry",
+   "label": "No",
+   "desc": "no",
+   "save": true,
+   "option": "No",
+   "how": "matched by hand"
+  },
+  "F58": {
+   "name": "AgeBase",
+   "kind": "entry",
+   "label": "AGE",
+   "desc": "A: age of annuitant",
+   "save": true,
+   "option": "Annuitant",
+   "how": "matched by hand"
+  },
+  "F59": {
+   "name": "AgeBase",
+   "kind": "entry",
+   "label": "",
+   "desc": "S/CLP: spouse's age",
+   "save": true,
+   "option": "Spouse",
+   "how": "matched by hand"
+  },
+  "F18": {
+   "name": "SpouseBirthDay",
+   "kind": "entry",
+   "label": "DD MM",
+   "desc": "Spouse's birthdate, DD (SPOUSE_DATE_OF_BIRTH would load it whole)",
+   "custom": "Required when AgeBase is Spouse (with SpouseBirthMonth and SpouseBirthYear)",
+   "how": "matched by hand"
+  },
+  "F19": {
+   "name": "SpouseBirthMonth",
+   "kind": "entry",
+   "label": "MM YY",
+   "desc": "Spouse's birthdate, MM",
+   "how": "matched by hand"
+  },
+  "F20": {
+   "name": "SpouseBirthYear",
+   "kind": "entry",
+   "label": "YY",
+   "desc": "Spouse's birthdate, YY",
+   "how": "matched by hand"
+  },
+  "F60": {
+   "name": "DepositToAccount",
+   "kind": "entry",
+   "label": "PAYMENT",
+   "desc": "Payment method: deposit to account",
+   "save": true,
+   "how": "matched by hand"
+  },
+  "F21": {
+   "name": "PayFromType",
+   "kind": "entry",
+   "label": "Type:",
+   "desc": "Select from: type",
+   "save": true,
+   "how": "matched by hand"
+  },
+  "F22": {
+   "name": "PayFromSub",
+   "kind": "entry",
+   "label": "Sub:",
+   "desc": "Select from: sub",
+   "save": true,
+   "how": "matched by hand"
+  },
+  "F23": {
+   "name": "PayToType",
+   "kind": "entry",
+   "label": "Type:",
+   "desc": "Select to: type",
+   "custom": "Required when DepositToAccount is ticked",
+   "how": "matched by hand"
+  },
+  "F24": {
+   "name": "PayToSub",
+   "kind": "entry",
+   "label": "",
+   "desc": "Select to: sub",
+   "custom": "Required when DepositToAccount is ticked",
+   "how": "matched by hand"
+  },
+  "F25": {
+   "name": "PayToAccount",
+   "kind": "entry",
+   "label": "Acct:",
+   "desc": "Select to: account",
+   "custom": "Required when DepositToAccount is ticked",
+   "how": "matched by hand"
+  },
+  "F27": {
+   "name": "InvestmentInstructions1",
+   "kind": "entry",
+   "label": "INVESTMENT INSTRUCTIONS FOR FUNDS",
+   "desc": "Investment instructions for funds, line 1",
+   "save": true,
+   "how": "matched by hand"
+  },
+  "F28": {
+   "name": "InvestmentInstructions2",
+   "kind": "entry",
+   "label": "",
+   "desc": "line 2",
+   "how": "matched by hand"
+  },
+  "F29": {
+   "name": "InvestmentInstructions3",
+   "kind": "entry",
+   "label": "",
+   "desc": "line 3",
+   "how": "matched by hand"
+  },
+  "F30": {
+   "name": "InvestmentInstructions4",
+   "kind": "entry",
+   "label": "",
+   "desc": "line 4",
+   "how": "matched by hand"
+  },
+  "F31": {
+   "name": "Member1SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Signer 1",
+   "how": "matched by hand"
+  },
+  "F32": {
+   "name": "Member1Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Signer 1",
+   "how": "matched by hand"
+  },
+  "B6": {
+   "name": "REQUESTUSER",
+   "kind": "db",
+   "label": "Authorizing Staff Member",
+   "desc": "Authorizing staff member",
+   "how": "matched by hand"
+  },
+  "F33": {
+   "name": "PRIMARY_MAIL_ADDR_LINE1",
+   "kind": "candidate",
+   "label": "Address/Postal Code",
+   "desc": "Member's mailing address, line 1 - the form prints three boxes where the reviewed copy has one (PRIMARY_MAIL_FULL_LINE); named as the 10-22 batch's as-is forms name them",
+   "how": "named by hand"
+  },
+  "F34": {
+   "name": "PRIMARY_MAIL_ADDR_LINE2",
+   "kind": "candidate",
+   "label": "Address/Postal Code",
+   "desc": "Member's mailing address, line 2 - the form prints three boxes where the reviewed copy has one (PRIMARY_MAIL_FULL_LINE); named as the 10-22 batch's as-is forms name them",
+   "how": "named by hand"
+  },
+  "F35": {
+   "name": "PRIMARY_MAIL_ADDR_LINE3",
+   "kind": "candidate",
+   "label": "Address/Postal Code",
+   "desc": "Member's mailing address, line 3 - the form prints three boxes where the reviewed copy has one (PRIMARY_MAIL_FULL_LINE); named as the 10-22 batch's as-is forms name them",
+   "how": "named by hand"
+  }
+ },
+ "skip": {
+  "B1": "a rule of the form's tables, not a blank",
+  "B2": "a rule of the form's tables, not a blank",
+  "B3": "a rule of the form's tables, not a blank",
+  "B4": "a rule",
+  "B5": "a rule",
+  "B7": "the arrow printed before 'Percentage or Amount', not a tick box",
+  "B8": "not a blank - space between fields"
+ },
+ "drop": [
+  "F26"
+ ],
+ "notes": [
+  "An old wide 'Select to' box under the type/sub/account boxes was dropped, as the reviewed copy dropped it.",
+  "The Authorized Officer, as Agent line has no field of its own: one is placed on it, REQUESTUSER, as the reviewed copy's Authorizing Staff Member does."
+ ],
+ "reviewed copy": "field naming\\RRIF Application"
+}

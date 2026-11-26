@@ -1,0 +1,261 @@
+{
+ "as_is": true,
+ "items": {
+  "F1": {
+   "name": "PRIMARY_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "Of:",
+   "desc": "Member's full name",
+   "how": "carried"
+  },
+  "F2": {
+   "name": "PRIMARY_SIN",
+   "kind": "db",
+   "label": "SIN:",
+   "desc": "Member's SIN",
+   "how": "carried"
+  },
+  "F3": {
+   "name": "PRIMARY_MAIL_FULL_LINE",
+   "kind": "db",
+   "label": "Late of:",
+   "desc": "Member's mailing address, in full on one line (the form prints one box for it)",
+   "how": "carried"
+  },
+  "F4": {
+   "name": "PRIMARY_BRANCH_NAME",
+   "kind": "db",
+   "label": "The above named Member, whose Branch and Account number are",
+   "desc": "Member's branch. CHECK: name or number (PRIMARY_BRANCH)",
+   "how": "carried"
+  },
+  "F5": {
+   "name": "PRIMARY_MEMBER_NUMBER",
+   "kind": "db",
+   "label": "The above named Member, whose Branch and Account number are",
+   "desc": "The deceased member's account number",
+   "how": "carried"
+  },
+  "F6": {
+   "name": "PRIMARY_DEATH_DAY",
+   "kind": "candidate",
+   "label": "whose Branch and Account number are ___________________, died on the",
+   "desc": "Day of the member's death",
+   "save": true,
+   "how": "carried"
+  },
+  "F7": {
+   "name": "PRIMARY_DEATH_MONTH",
+   "kind": "candidate",
+   "label": "day of",
+   "desc": "Month of the member's death",
+   "save": true,
+   "how": "carried"
+  },
+  "F8": {
+   "name": "PRIMARY_DEATH_YEAR",
+   "kind": "candidate",
+   "label": "day of ____________,",
+   "desc": "Year of the member's death",
+   "save": true,
+   "how": "carried"
+  },
+  "F9": {
+   "name": "WillDatedDay",
+   "kind": "entry",
+   "label": "day of ____________, _________, leaving a Will dated the",
+   "desc": "Will dated: day",
+   "save": true,
+   "how": "carried"
+  },
+  "F10": {
+   "name": "WillDatedMonth",
+   "kind": "entry",
+   "label": "____________, _________, leaving a Will dated the __________ day of",
+   "desc": "month",
+   "save": true,
+   "how": "carried"
+  },
+  "F11": {
+   "name": "WillDatedYear",
+   "kind": "entry",
+   "label": "_________, leaving a Will dated the __________ day of __________,",
+   "desc": "year",
+   "save": true,
+   "how": "carried"
+  },
+  "F12": {
+   "name": "EstateAccount",
+   "kind": "entry",
+   "label": "Notarized",
+   "desc": "Tick: an estate account is not going to be operated",
+   "save": true,
+   "option": "NotOperated",
+   "how": "carried"
+  },
+  "F13": {
+   "name": "EstateAccount",
+   "kind": "entry",
+   "label": "An Estate account IS expected to be operated with Libro",
+   "desc": "Tick: an estate account IS expected to be operated",
+   "save": true,
+   "option": "Operated",
+   "how": "carried"
+  },
+  "F14": {
+   "name": "RequestReason",
+   "kind": "entry",
+   "label": "The",
+   "desc": "Tick: reason in detail for the request",
+   "save": true,
+   "type": "checkbox",
+   "how": "carried"
+  },
+  "F15": {
+   "name": "EstateValueRange",
+   "kind": "entry",
+   "label": "",
+   "desc": "Pick one: total estate value range",
+   "save": true,
+   "option": "Upto700K",
+   "how": "carried"
+  },
+  "F16": {
+   "name": "EstateValueRange",
+   "kind": "entry",
+   "label": "Total Estate Valued $700,000.01+",
+   "desc": "Total Estate Valued $700,000.01+",
+   "save": true,
+   "option": "Over700K",
+   "how": "carried"
+  },
+  "F17": {
+   "name": "Member1Name",
+   "kind": "special",
+   "label": "Estate Trustee Name (printed)",
+   "desc": "Estate trustee 1: name (printed)",
+   "how": "carried"
+  },
+  "F18": {
+   "name": "Member1Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Estate trustee 1: authorized signature",
+   "how": "carried"
+  },
+  "F19": {
+   "name": "Member2Name",
+   "kind": "special",
+   "label": "",
+   "desc": "Estate trustee 2: name (printed)",
+   "how": "carried"
+  },
+  "F20": {
+   "name": "Member2Signature",
+   "kind": "special",
+   "label": "",
+   "desc": "Estate trustee 2: authorized signature",
+   "how": "carried"
+  },
+  "F21": {
+   "name": "Member3Name",
+   "kind": "special",
+   "label": "",
+   "desc": "Estate trustee 3: name (printed)",
+   "how": "carried"
+  },
+  "F22": {
+   "name": "Member3Signature",
+   "kind": "special",
+   "label": "",
+   "desc": "Estate trustee 3: authorized signature",
+   "how": "carried"
+  },
+  "F23": {
+   "name": "Member4Name",
+   "kind": "special",
+   "label": "",
+   "desc": "Estate trustee 4: name (printed)",
+   "how": "carried"
+  },
+  "F24": {
+   "name": "Member4Signature",
+   "kind": "special",
+   "label": "",
+   "desc": "Estate trustee 4: authorized signature",
+   "how": "carried"
+  },
+  "F25": {
+   "name": "ReviewerName",
+   "kind": "entry",
+   "label": "Name of Branch Manager or Estate Specialist",
+   "desc": "Request reviewed by: name of branch manager or estate representative",
+   "save": true,
+   "how": "carried"
+  },
+  "F26": {
+   "name": "ReviewerSignature",
+   "kind": "entry",
+   "label": "Signature of Branch Manager or Estate Specialist",
+   "desc": "Request reviewed by: signature",
+   "save": true,
+   "how": "carried"
+  },
+  "F27": {
+   "name": "ApprovalGranted",
+   "kind": "entry",
+   "label": "Approval Granted*:",
+   "desc": "Pick one: approval granted? Yes / No",
+   "save": true,
+   "option": "Yes",
+   "how": "carried"
+  },
+  "F28": {
+   "name": "ApprovalGranted",
+   "kind": "entry",
+   "label": "Yes",
+   "desc": "Yes",
+   "save": true,
+   "option": "No",
+   "how": "carried"
+  },
+  "F29": {
+   "name": "ApproverSupervisorName",
+   "kind": "entry",
+   "label": "Name of Estate & Trust Supervisor (printed)",
+   "desc": "Estate & trust supervisor: name",
+   "custom": "Required when ApprovalGranted is Yes",
+   "how": "carried"
+  },
+  "F30": {
+   "name": "ApproverSupervisorSignature",
+   "kind": "entry",
+   "label": "Signature of Estate & Trust Supervisor",
+   "desc": "Estate & trust supervisor: signature",
+   "custom": "Required when ApprovalGranted is Yes",
+   "how": "carried"
+  },
+  "F31": {
+   "name": "ApproverDirectorName",
+   "kind": "entry",
+   "label": "Name of Director, Centralized Services (printed)",
+   "desc": "Director, centralized services: name",
+   "custom": "Required when ApprovalGranted is Yes and EstateValueRange is Over700K (two signatures)",
+   "how": "carried"
+  },
+  "F32": {
+   "name": "ApproverDirectorSignature",
+   "kind": "entry",
+   "label": "Signature of Director, Centralized Services",
+   "desc": "Director, centralized services: signature",
+   "custom": "Required when ApprovalGranted is Yes and EstateValueRange is Over700K (two signatures)",
+   "how": "carried"
+  }
+ },
+ "skip": {},
+ "drop": [],
+ "notes": [
+  "The estate trustees sign as Member1-4; CHECK the trustees are in DNA's signer list for the estate account."
+ ],
+ "reviewed copy": "field naming\\Waive Cert Appointment of Estate Trustee"
+}
