@@ -3465,6 +3465,14 @@ class KeepShape:
                         return now_x0 - was_x0
             return 0.0
 
+        words_cache = []
+
+        def old_words():
+            """The page's words where the form printed them, read once."""
+            if not words_cache:
+                words_cache.append(R.printed(page).get_text("words"))
+            return words_cache[0]
+
         drawn = 0
         for d in R.printed(page).get_drawings():
             r = fitz.Rect(d["rect"])
@@ -3526,7 +3534,13 @@ class KeepShape:
             # it (Night Deposit's bar over "ACCESS KEYS AND DEPOSIT BAGS")
             # follows that heading down and lands in its words: it goes just
             # above them instead, as every other bar on the page sits.
-            if hit and r.height <= 3 and r.width >= 0.6 * page.rect.width:
+            # Only a bar the form itself drew into the top of some words: LIRA
+            # ON's bar under its "Address of Annuitant:" block, clear of every
+            # word, followed the rows down into item (f) on page 8 and was
+            # lifted there, a line struck between (f) and (g).
+            if (hit and r.height <= 3 and r.width >= 0.6 * page.rect.width
+                    and any(w[0] < r.x1 and w[2] > r.x0 and r.y0 - 1.5 <= w[1] <= r.y1 + 1.5
+                            for w in old_words())):
                 lift = landed.y0 - (min(w.y0 for w in hit) - 2 - landed.height)
                 up = fitz.Rect(landed.x0, landed.y0 - lift, landed.x1, landed.y1 - lift)
                 if 0 < lift <= 6 and not any(touches(up, w) for w in self.ink.get(page_no, ())):
