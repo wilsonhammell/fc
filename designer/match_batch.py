@@ -25,7 +25,7 @@ import re
 import sys
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-CONFIRMED, FO = "Confirmed Forms(74)", "FO Data Line"
+FO = "FO Data Line"
 
 
 def norm(text):
@@ -36,6 +36,10 @@ def main():
     batch, table_path = sys.argv[1], sys.argv[2]
     tag = os.path.basename(os.path.normpath(batch)).replace(" batch", "")
     table = json.load(open(table_path, encoding="utf-8"))
+    # the sheet's name carries its row count ("Confirmed Forms(74)", "(83)"),
+    # so it changes with every workbook
+    global CONFIRMED
+    CONFIRMED = next(s for s in dict.fromkeys(r["sheet"] for r in table["rows"]) if s.startswith("Confirmed Forms"))
     rows = {}
     for r in table["rows"]:
         rows.setdefault((r["sheet"], norm(r["formName"])), r)

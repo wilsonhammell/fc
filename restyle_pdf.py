@@ -823,6 +823,12 @@ def split_tabs(spans, exact, gap):
     return out
 
 
+# Text left exactly as printed, by page number, for the file being restyled:
+# every pass reads lines through collect_lines, so leaving a line out here
+# keeps it from being re-wrapped, resized or redrawn by any of them.
+KEEP_TEXT = {}
+
+
 def collect_lines(page, skip_conforming, target_font_substr, target_size, size_tol):
     """Gather every horizontal text line with its spans. Returns (lines, notes).
 
@@ -985,6 +991,9 @@ def collect_lines(page, skip_conforming, target_font_substr, target_size, size_t
     for ch, n in sorted(shown.items()):
         notes.append(("ligature_spelt_out",
                       f"{ch!r} set as {unicode_ligature(ch)!r} in {n} place(s)"))
+    kept_here = KEEP_TEXT.get(page.number)
+    if kept_here:
+        lines = [ln for ln in lines if not any(ln["bbox"].intersects(k) for k in kept_here)]
     return lines, notes
 
 
@@ -1579,7 +1588,7 @@ def recover_orphans(page, known_rects):
 def restyle_page(page, fonts, size, pad, centre_tol, min_indent, keep_size_ratio,
                  skip_conforming, target_font_substr, size_tol, dry_run, gap_tol=3.0,
                  recover=True, reflow=None, rules=None, fine=None, relabel=None, drop=None,
-                 squeeze=None, push=None):
+                 squeeze=None, push=None, keep=None):
     """Restyle one page. Returns (issues, expected): a list of (issue, detail)
     tuples, and the glyph-count changes made on purpose, keyed by (baseline y,
     character), for the census. From plan_reflow: `reflow` maps line_key ->
@@ -1587,7 +1596,9 @@ def restyle_page(page, fonts, size, pad, centre_tol, min_indent, keep_size_ratio
     place, and `rules` gives fill-in rules a new start and end. `fine` maps
     line_key -> the smaller size for footers and fine print, and `relabel`
     line_key -> the house wording from plan_relabels. `drop` holds lines to
-    erase with the rest but not redraw - the old title --header replaces."""
+    erase with the rest but not redraw - the old title --header replaces.
+    `keep` holds lines left exactly as printed, neither erased nor redrawn -
+    the letterhead title of a form that keeps its own letterhead."""
     reflow, rules, fine, relabel = reflow or {}, rules or [], fine or {}, relabel or {}
     drop = drop or []
     squeeze = squeeze or {}
@@ -1720,7 +1731,8 @@ def restyle_page(page, fonts, size, pad, centre_tol, min_indent, keep_size_ratio
     if dry_run:
         return issues, Counter()
 
-    orphans = recover_orphans(content, [ln["bbox"] for ln in lines]) if recover else []
+    # (kept text is known too: it stays where it is, not recovered and redrawn)
+    orphans = recover_orphans(content, [ln["bbox"] for ln in lines] + list(keep or ())) if recover else []
     if orphans:
         issues.append(("recovered_hidden_text",
                        f"{len(orphans)} run(s) invisible to the text extractor, redrawn"))
@@ -1755,7 +1767,7 @@ def restyle_page(page, fonts, size, pad, centre_tol, min_indent, keep_size_ratio
                                                f"their own font: {shown[:80]}"))
 
     # --- erase all original text in one pass ------------------------------
-    keeps = [fitz.Rect(sp["bbox"]) for ln in lines for sp in ln["spans"] if kept(sp)]
+    keeps = [fitz.Rect(sp["bbox"]) for ln in lines for sp in ln["spans"] if kept(sp)] + list(keep or ())
     rects = [piece for o in orphans for piece in clip_out(o["rect"], keeps)]
     for ln in lines:
         if any(kept(sp) for sp in ln["spans"]):
@@ -4465,8 +4477,14 @@ def find_paragraphs(page, lines, limit, args):
                 break
             j = below[0]
             nb = lines[j]["bbox"]
+            # a blank line ends a paragraph: once its own line spacing is
+            # known, a gap well past it is the space before the next heading
+            # or label (Lease Agreement's "ACCESS TO BOX" and Surrender's
+            # "Date:" were run into the paragraph above them)
+            pitch = base(group[-1]) - base(group[-2]) if len(group) > 1 else None
             if (j in used or not per_line[j]
                     or base(j) - base(group[-1]) > 3 * size(group[-1])
+                    or (pitch and base(j) - base(group[-1]) > 1.5 * pitch)
                     or abs(size(j) - size(i)) > 0.6
                     # a hanging indent or a first-line indent, up to 60pt either way
                     or not first.x0 - 60 <= nb.x0 <= first.x0 + 60
@@ -4793,7 +4811,10 @@ def line_room(page, lines, static, right, args):
         hard = stop - max(least, min(3.0, stop - b.x1)) if stop < right else right
         # Whatever the stops say, a line may keep the room it already used:
         # where a form overlaps its own labels, that's the form's doing and no
-        # reason to drive the whole document smaller.
+        # reason to drive the whole document smaller. Where the form's own
+        # overlap ends is kept as "clear", for a line shrunk on its own (a
+        # footer), which can clear it without touching the document's size.
+        clear = hard
         hard = max(hard, ends[i])
         blank = None
         if mine:
@@ -4805,7 +4826,7 @@ def line_room(page, lines, static, right, args):
                                  args.centre_tol, args.min_indent)
                    and alone_on_row(ln, lines)
                    and not in_left_block(ln, lines))
-        out.append({"hard": hard, "blank": blank, "left_stop": left_stop, "ink_end": ends[i],
+        out.append({"hard": hard, "clear": clear, "blank": blank, "left_stop": left_stop, "ink_end": ends[i],
                     "label": label if inline else ln["spans"], "centred": centred,
                     "right": not centred and not inline and flush[i]})
     return out
@@ -5267,25 +5288,38 @@ def fit_fine_print(doc, fonts, args, size, fine, plans):
                 was = size
             else:
                 continue
-            at = was
-            while at > args.fine_floor:
-                if rm["right"]:
-                    # anchored on its right edge, so it grows into what's to
-                    # its left: that's the end that has to clear
-                    start = rm["ink_end"] - line_width(rm["label"], fonts, at)
-                    if start >= rm["left_stop"] + 2:
+            def step_down(limit):
+                at = was
+                while at > args.fine_floor:
+                    if rm["right"]:
+                        # anchored on its right edge, so it grows into what's to
+                        # its left: that's the end that has to clear
+                        start = rm["ink_end"] - line_width(rm["label"], fonts, at)
+                        if start >= rm["left_stop"] + 2:
+                            break
+                        at = round(at - 0.5, 2)
+                        continue
+                    end = (page.rect.width / 2 + line_width(rm["label"], fonts, at) / 2
+                           if rm["centred"] else
+                           redrawn_end(rm["label"], fonts, at, args.gap_tolerance))
+                    stop = limit
+                    if rm["blank"] is not None:
+                        stop = min(stop, rm["blank"]["x0"] - rm["blank"]["gap"])
+                    if end is None or end <= stop + 0.01:
                         break
                     at = round(at - 0.5, 2)
-                    continue
-                end = (page.rect.width / 2 + line_width(rm["label"], fonts, at) / 2
-                       if rm["centred"] else
-                       redrawn_end(rm["label"], fonts, at, args.gap_tolerance))
-                stop = rm["hard"]
-                if rm["blank"] is not None:
-                    stop = min(stop, rm["blank"]["x0"] - rm["blank"]["gap"])
-                if end is None or end <= stop + 0.01:
-                    break
-                at = round(at - 0.5, 2)
+                return at
+
+            at = step_down(rm["hard"])
+            # A footer the form printed running into the words beside it -
+            # Content List's "...a division of Libro Credit Union Limited"
+            # over "COPY 1 - SAFEKEEPING RECORDS" - is set clear of them when
+            # a step or two more does it, short of the floor. Only for a line
+            # the form set small itself: one at body size keeps its room.
+            if (fine_print or own < body - 0.05) and rm["clear"] < rm["hard"]:
+                apart = step_down(rm["clear"])
+                if apart > args.fine_floor:
+                    at = apart
             if at < was:
                 small[key] = at
                 text = "".join(sp["text"] for sp in ln["spans"]).strip()
@@ -5662,6 +5696,35 @@ def content_extent(page, skip=()):
         return None
     return fitz.Rect(min(r.x0 for r in rects), min(r.y0 for r in rects),
                      max(r.x1 for r in rects), max(r.y1 for r in rects))
+
+
+def letterhead_lines(page, zone, min_title_size):
+    """A letterhead's title and the lines set under it as part of it: the
+    title find_old_header finds, then each line straight below that ends at
+    the same right edge, or is centred on the same middle, within the top
+    `zone` - Content List's 11pt "Safe Deposit Box Opened by Financial
+    Institution" under its 14pt title. Returns [{bbox, text}]."""
+    titles, _ = find_old_header(page, zone, min_title_size)
+    if not titles:
+        return []
+    found = [{"bbox": fitz.Rect(t["bbox"]),
+              "text": " ".join(s["text"].strip() for s in t["spans"])} for t in titles]
+    others = []
+    for block in read_once(page, "dict", lambda: page.get_text("dict"))["blocks"]:
+        for line in block.get("lines", []):
+            spans = [s for s in line["spans"] if s["text"].strip()]
+            r = fitz.Rect(line["bbox"])
+            if spans and r.y0 <= zone and not any(abs(r.y0 - f["bbox"].y0) < 0.5
+                                                  and abs(r.x0 - f["bbox"].x0) < 0.5 for f in found):
+                others.append({"bbox": r, "text": " ".join(s["text"].strip() for s in spans),
+                               "size": max(s["size"] for s in spans)})
+    for ln in sorted(others, key=lambda o: o["bbox"].y0):
+        last = found[-1]["bbox"]
+        r = ln["bbox"]
+        if 0 <= r.y0 - last.y0 and r.y0 - last.y1 <= 0.8 * ln["size"] and (
+                abs(r.x1 - last.x1) <= 5 or abs((r.x0 + r.x1) / 2 - (last.x0 + last.x1) / 2) <= 5):
+            found.append(ln)
+    return found
 
 
 def find_old_header(page, zone, min_title_size):
@@ -6343,6 +6406,23 @@ def process_file(src, dst, fonts, args, speller=None, relabels=None):
         if header:
             dys[0] = header["dy"]
 
+    # A form that keeps its own letterhead - someone else's, or one with no
+    # room for ours - keeps its title as printed too: it's part of the
+    # letterhead, not body text, and set at 10pt it came out shrunk and out of
+    # line with the lines under it (Safe Deposit Box Content List's 14pt
+    # "Safe Deposit Box Contents List" over its 11pt second line).
+    # (on every page that repeats it: Night Deposit's terms page carries the
+    # letterhead again, titled "Terms and Conditions")
+    KEEP_TEXT.clear()
+    if args.header and doc.page_count and not header:
+        for pi, page in enumerate(doc):
+            heads = letterhead_lines(printed(page), args.old_header_zone, args.old_title_min_size)
+            if heads:
+                KEEP_TEXT[pi] = [ln["bbox"] + (-1, -1, 1, 1) for ln in heads]
+                rows.append([name, pi + 1, "letterhead_title_kept",
+                             "; ".join(repr(ln["text"][:50]) for ln in heads)
+                             + " - the form keeps its own letterhead, so its title stays as printed"])
+
     # Census every page before anything is touched. It's checked against the
     # saved file, not the page in memory: after redaction the in-memory page
     # stops drawing form-field appearances, so a field label redrawn on top of
@@ -6435,7 +6515,7 @@ def process_file(src, dst, fonts, args, speller=None, relabels=None):
                 args.size_tolerance, args.dry_run, args.gap_tolerance,
                 not args.no_recover, plans[pno - 1].get("reflow"), plans[pno - 1].get("rules"),
                 fine[pno - 1], relabel[pno - 1], drop if pno == 1 else None,
-                plans[pno - 1].get("squeeze"), shove)
+                plans[pno - 1].get("squeeze"), shove, KEEP_TEXT.get(pno - 1))
         expected[pno - 1].update(allowed)      # update, not +=: allowances can be negative
         for issue, detail in issues:
             rows.append([name, pno, issue, detail])

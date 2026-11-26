@@ -25,16 +25,7 @@ on their pages was moved or restyled: every page prints exactly as given
 (checked pixel for pixel), and every field the business drew is where and as
 big as they drew it. They were only named and coded:
 
-  - every field named by the same rules as the main handover. Where the main
-    handover has the same form, each field takes the name, validation and
-    rules that form's review settled; where the layout differs, by reading
-    the page around each field;
-  - a field placed on each printed blank that had none (a ruled line, a
-    table cell, a tick box): Account Declaration Agreement, Bond of Indemnity
-    and Designated Beneficiary Declaration came with no fields at all;
-  - Acrobat's auto-detected leftovers that cover printed text or a whole
-    table were taken off, and per-cell fields put in their place;
-  - load and save validation, formats, character limits;
+{specifics}  - load and save validation, formats, character limits;
   - the designer's buttons, Config and requirements, from the Combined Form
     Requirements workbook that came with the batch (its doc_sys column gives
     the product codes; where a Confirmed Forms row is shifted a column, its
@@ -54,6 +45,38 @@ Kinds: db = pulled from the DB list; candidate = a value the DB should supply
 but does not yet (listed in missing from DB); special = a signer or staff
 field the designer handles; entry = typed in by the member or staff.
 """
+
+# what was done to each batch's forms beyond the common steps
+SPECIFICS = {
+    "2026-10-22": """\
+  - every field named by the same rules as the main handover. Where the main
+    handover has the same form, each field takes the name, validation and
+    rules that form's review settled; where the layout differs, by reading
+    the page around each field;
+  - a field placed on each printed blank that had none (a ruled line, a
+    table cell, a tick box): Account Declaration Agreement, Bond of Indemnity
+    and Designated Beneficiary Declaration came with no fields at all;
+  - Acrobat's auto-detected leftovers that cover printed text or a whole
+    table were taken off, and per-cell fields put in their place;
+""",
+    "2026-11-01": """\
+  - 16 forms were built from the main handover and kept every field's name,
+    validation and rules as that form's review settled them;
+  - 4 came from the business's older originals, with old merge-tag names:
+    RRSP Application, RRSP Designation of Beneficiary and RRIF Application
+    were named field by field against the main handover's reviewed copies;
+    Investment and Profit Shares - Class I and P RRSP Application is
+    Concentra's own application, with no reviewed copy, and follows RRSP
+    Application's names (its CHECKs are in to confirm.csv);
+  - a field placed on the authorized-officer line of RRIF Application and of
+    the Concentra application (REQUESTUSER); every other blank already had
+    its field, or is a table rule or a gap (decisions.txt says which);
+  - the signature, date and address lines the business drew on 7 forms as
+    markup are made part of the page, so the designer's export (which strips
+    markup as review comments) keeps them; the reviewer notes left on Loan
+    Renewal Agreement are listed in to confirm.csv;
+""",
+}
 
 
 def main():
@@ -143,7 +166,10 @@ def main():
 
     with open(os.path.join(out, "README.txt"), "w", encoding="utf-8") as fh:
         title = f"Libro forms - {batch} batch"
-        fh.write(README.format(batch=batch, rule="=" * len(title), count=len(matches)))
+        fh.write(README.format(batch=batch, rule="=" * len(title), count=len(matches),
+                               specifics=SPECIFICS.get(batch, "")))
+    if batch not in SPECIFICS:
+        missing.append(f"README: what was done to the {batch} forms (SPECIFICS)")
 
     zpath = f"{out}.zip"
     if os.path.exists(zpath):

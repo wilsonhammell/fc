@@ -83,6 +83,7 @@ BUTTON_ORDER = ["PhoneAuthButton", "DigitalSignatureButton", "PrintButton",
                 "SubmitForProcessingButton", "RemoteESignButton"]
 BUTTON_W = {"SubmitForProcessingButton": 112}
 BUTTON_LEFT, BUTTON_GAP, BUTTON_TOP, BUTTON_H = 151.0, 5.0, 3.0, 18.0
+SLIVER = 2.5
 ESIGN_RUN = 93 + 86          # eSignLBL and eSign_Code, flush to its right
 
 
@@ -268,8 +269,12 @@ def button_rects(buttons, page):
     things += [(r, "an image") for d in page.get_images(full=True) for r in page.get_image_rects(d[0])]
 
     def in_the_way(left):
+        # a word's box carries its font's line height above the ink, and an
+        # image's box its margins: one that reaches only a sliver into the
+        # strip (RRIF Application's legal-size logo and title) is not in the way
         strip = fitz.Rect(left, BUTTON_TOP, left + width, BUTTON_TOP + BUTTON_H)
-        return [(r, what) for r, what in things if r.intersects(strip)]
+        return [(r, what) for r, what in things
+                if r.intersects(strip) and min(r.y1, strip.y1) - max(r.y0, strip.y0) > SLIVER]
 
     # where the cleaned form keeps the strip clear, the business's own spot;
     # a form taken as is with its logo there gets them along the same line,
