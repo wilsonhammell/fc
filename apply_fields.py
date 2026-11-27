@@ -25,7 +25,9 @@ the most characters the field takes (12 for a Libro account number).
 
 Every form then gets the same finish: a text field on a printed line is
 stretched along it, Tab follows reading order, the form opens at 100%, and
-default fonts no field uses are dropped.
+default fonts no field uses are dropped. Every text and dropdown field - on
+a form taken as is too - is made at least 0.22in tall where the printing
+leaves room; one that cannot be is a NOTE in fields.csv.
 
 kind is one of
     db         a name in dbFields.json - the filler loads it
@@ -55,6 +57,8 @@ import sys
 
 import fitz
 
+import name_lines
+import respace_signing
 import restyle_pdf
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -229,7 +233,13 @@ def add_field(page, rect, name, kind_of, choices=(), scripts=None):
         w.choice_values = [c for c in choices if c] or [" "]
     for k, v in (scripts or {}).items():
         setattr(w, k, v)
-    w.border_color, w.border_width = (0.6, 0.6, 0.6), 0.5
+    if kind_of == "checkbox":
+        # a check box's border is often the tick box itself
+        w.border_color, w.border_width = (0.6, 0.6, 0.6), 0.5
+    else:
+        # text and dropdown fields show no border (client, 2026-11-27); the
+        # designer keeps a width for Acrobat's red required outline
+        w.border_color, w.border_width = None, 0
     page.add_widget(w)
 
 
@@ -778,6 +788,115 @@ def clip_to_cells(doc):
     return clipped
 
 
+# the client's least height for a text or dropdown field: 0.22in (2026-11-27,
+# Lost Item Affidavit's WitnessDate was 9pt). A convenience, not a rule the
+# designer holds: a BA may still make one smaller there.
+MIN_FIELD_HEIGHT = 0.22 * 72
+
+
+def designer_own_fields():
+    """The names the designer places and sizes itself, which the minimum
+    leaves alone: its system fields that are not also a DB value a form shows
+    (PRIMARY_FULL_LEGAL_NAME is both), and the Remote eSign label and code
+    box. Read from the designer's list where it sits beside this folder; the
+    copy below for when it does not (field naming runs without it)."""
+    names = {"VALID_ID", "PACK", "SAVE_FORM_LINE", "FORM_SAVE_FLAG", "FLOW_ID", "ERROR_CODE",
+             "FORM_NAME", "FORM_ID", "PACK_TYPE", "FO_DATA_LINE", "SUBMITTED_TO_FO",
+             "ERRORS_FOUND", "NAMES_MDAS", "PROD_CODE", "ENVIRONMENT", "FORM_MESSAGE", "DNA_REQ",
+             "SIGNER1_ACCTROLE", "SIGNER2_ACCTROLE", "SIGNER3_ACCTROLE", "SIGNER4_ACCTROLE",
+             "SIGNER5_ACCTROLE"}
+    listed = os.path.join(os.path.dirname(HERE), "form_requirements", "public", "systemFields.json")
+    if os.path.exists(listed):
+        names |= {e["identifier"] for e in json.load(open(listed, encoding="utf-8"))
+                  if e["identifier"] not in DB}
+    return names | {"eSignLBL", "eSign_Code"}
+
+
+DESIGNERS_OWN = designer_own_fields()
+
+
+def ceilings_and_floors(shown):
+    """Every horizontal edge on the printed page a field may not grow past:
+    rules, the tops and bottoms of stroked boxes, and words (without their
+    runs of typed underscores, which are a blank to write on)."""
+    edges = [(y, x0, x1) for y, x0, x1, *_ in restyle_pdf.flat_rules(shown)]
+    for d in shown.get_drawings():
+        # an outline nobody sees is no edge: Testacy frames its "Of" and
+        # "Late of" rows in a box stroked at opacity 0
+        if d["type"] not in ("s", "fs") or not d.get("color") or min(d["color"]) > 0.95 \
+                or d.get("stroke_opacity") == 0:
+            continue
+        for item in d["items"]:
+            if item[0] == "re":
+                r = fitz.Rect(item[1])
+                if r.height > 1.5 and r.width >= 4:
+                    edges += [(r.y0, r.x0, r.x1), (r.y1, r.x0, r.x1)]
+            elif item[0] == "qu":
+                r = item[1].rect
+                if r.height > 1.5 and r.width >= 4:
+                    edges += [(r.y0, r.x0, r.x1), (r.y1, r.x0, r.x1)]
+    boxes = [fitz.Rect(b) for b in map(text_part, shown.get_text("words")) if b]
+    return edges, boxes
+
+
+def grow_to_min_height(doc, minimum=MIN_FIELD_HEIGHT):
+    """A visible text or dropdown field shorter than the minimum grows to it.
+    Its bottom stays on its line and it grows upward, as far as the nearest
+    word, rule, box edge or other field above. One still short then grows
+    downward into whatever room is left below - which the line under it
+    usually stops at once, so a label printed under the line is never
+    covered. The designer's own fields (DESIGNERS_OWN) are left as sized.
+    Returns (how many grew, [(page, name, height) still short])."""
+    kinds =(fitz.PDF_WIDGET_TYPE_TEXT, fitz.PDF_WIDGET_TYPE_COMBOBOX)
+    grew, short = 0, []
+    for page in doc:
+        ws = [w for w in page.widgets() if not hidden(doc, w)]
+        todo = [w for w in ws if w.field_type in kinds and w.rect.height < minimum - 0.05
+                and w.field_name not in DESIGNERS_OWN]
+        if not todo:
+            continue
+        edges, words = ceilings_and_floors(restyle_pdf.printed(page))
+        rects = {w.xref: fitz.Rect(w.rect) for w in ws}
+
+        def across(x0, x1, r):
+            return min(x1, r.x1) - max(x0, r.x0) > 1
+
+        def others(w):
+            return [o for x, o in rects.items() if x != w.xref]
+
+        for up in (True, False):
+            for w in sorted(todo, key=lambda w: (w.rect.y0, w.rect.x0)):
+                r = rects[w.xref]
+                need = minimum - r.height
+                if need <= 0.05:
+                    continue
+                if up:
+                    # what lies above the field (a word or box it already
+                    # overlaps is no ceiling: it is in it, not over it)
+                    tops = [y for y, x0, x1 in edges if y <= r.y0 + 0.5 and across(x0, x1, r)]
+                    tops += [b.y1 for b in words + others(w) if b.y1 <= r.y0 + 1 and across(b.x0, b.x1, r)]
+                    room = r.y0 - (max(tops) + 0.75) if tops else r.y0
+                    step = max(0.0, min(need, room))
+                    new = fitz.Rect(r.x0, r.y0 - step, r.x1, r.y1)
+                else:
+                    bottoms = [y for y, x0, x1 in edges if y >= r.y1 - 0.5 and across(x0, x1, r)]
+                    bottoms += [b.y0 for b in words + others(w) if b.y0 >= r.y1 - 1 and across(b.x0, b.x1, r)]
+                    room = (min(bottoms) - 0.75 if bottoms else page.rect.height) - r.y1
+                    step = max(0.0, min(need, room))
+                    new = fitz.Rect(r.x0, r.y0, r.x1, r.y1 + step)
+                if step > 0.05:
+                    rects[w.xref] = new
+        for w in todo:
+            r = rects[w.xref]
+            if r != w.rect:
+                w.rect = r
+                w.update()
+                grew += 1
+            if r.height < minimum - 0.05:
+                short.append((page.number + 1, w.field_name, round(r.height, 1)))
+    return grew, short
+
+
 def set_lengths(doc, lengths):
     """A field's longest value, {name: characters} from the mapping's
     "maxlen" - a Libro account number is 12 digits, as on the business's
@@ -969,6 +1088,25 @@ def apply(folder):
         grown = fit_to_lines(doc)
         if grown:
             print(f"   ({grown} field(s) stretched along their printed line)")
+    # every form, one taken as is too: the client asked for it on Lost Item
+    taller, short = grow_to_min_height(doc)
+    if taller:
+        print(f"   ({taller} field(s) made at least {MIN_FIELD_HEIGHT / 72:.2f}in tall)")
+    # a field filling a table row a point short of the minimum is as tall as
+    # the row lets it be: only one well short is worth a look
+    for pg, name, h in short:
+        if h >= MIN_FIELD_HEIGHT - 1.5:
+            continue
+        notes = notes + [f"{name} (page {pg}) is {h}pt tall, under the {MIN_FIELD_HEIGHT:.1f}pt "
+                         f"minimum - no more room between the printing round it"]
+    # Two client requests (2026-11-27) on every form but an issuer's own
+    # pages: the first of several name lines runs the full width (business
+    # names were cut off), and signing rows are spread apart where the paper
+    # round them allows ("signature fields too close together")
+    marks, issuers = restyle_pdf.house_marks(restyle_pdf.HOUSE_MARKS), restyle_pdf.load_issuers(restyle_pdf.ISSUERS)
+    theirs = {pg.number for pg in doc if restyle_pdf.third_party(pg, 100.0, marks, issuers)[0]}
+    for line in name_lines.widen_doc(doc, theirs) + respace_signing.respace_doc(doc, skip=theirs):
+        print(f"   ({line})")
     if mapping.get("erase_under_fields"):
         gone = erase_under_fields(doc)
         if gone:
@@ -1010,7 +1148,9 @@ def apply(folder):
                                          or where.get(r["id"]) or [0, 0])[1]))
     with open(os.path.join(folder, "fields.csv"), "w", newline="", encoding="utf-8-sig") as fh:
         # every column any row has (the export value is on pick-one boxes only)
-        wr = csv.DictWriter(fh, fieldnames=list(dict.fromkeys(k for r in rows for k in r)) or ["id"])
+        # (and the NOTE and CHECK rows' columns, on a form with no rows)
+        wr = csv.DictWriter(fh, fieldnames=list(dict.fromkeys(
+            [k for r in rows for k in r] or ["id", "name", "what goes there"])))
         wr.writeheader()
         wr.writerows(rows)
         for n in notes:

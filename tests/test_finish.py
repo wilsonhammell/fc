@@ -15,6 +15,9 @@ it says and no more.
     the AcroForm in the catalog and as an object of its own
   - a length limit on a name placed twice ends up on the field, not the
     widgets
+  - a text field grows to 0.22in, upward off its line, stopping at words,
+    rules and box edges (not invisible ones); the designer's own fields are
+    left alone; the ones still short are reported
 """
 import importlib.util
 import os
@@ -202,6 +205,38 @@ check("a repeated name's length limit is on the field",
       and all(doc.xref_get_key(k, "MaxLen")[0] == "null" for k in kids))
 doc.close()
 os.remove(path)
+
+# -- the client's 0.22in least height
+MIN = A.MIN_FIELD_HEIGHT
+doc = fitz.open()
+page = doc.new_page()
+page.draw_line((72, 112), (300, 112), width=0.5)
+field(page, "Open", (72, 103, 300, 112))                # room above: grows up, bottom kept
+page.insert_text((72, 140), "words right above the field", fontsize=10)
+page.draw_line((72, 156), (300, 156), width=0.5)
+field(page, "UnderWords", (72, 144, 300, 156))          # the line of words is the ceiling
+page.draw_rect(fitz.Rect(72, 190, 300, 203), width=0.5)
+field(page, "InCell", (72, 190.5, 300, 202.5))          # boxed in both ways: stays
+page.draw_rect(fitz.Rect(72, 230, 300, 260), color=(0, 0, 0), stroke_opacity=0, width=0.5)
+field(page, "Unseen", (72, 245, 300, 258))              # an invisible frame is no edge
+field(page, "eSignLBL", (400, 100, 493, 114))           # the designer's own
+field(page, "FORM_ID", (400, 130, 493, 140))
+field(page, "PRIMARY_FULL_LEGAL_NAME", (400, 300, 550, 312))  # system AND a DB value shown
+grew, short = A.grow_to_min_height(doc)
+o, u, c = rect_of(doc, "Open"), rect_of(doc, "UnderWords"), rect_of(doc, "InCell")
+check(f"a field with room grows up to the minimum, bottom on its line ({o.y0:.1f}-{o.y1:.1f})",
+      abs(o.height - MIN) < 0.1 and abs(o.y1 - 112) < 0.1)
+words_bottom = max(b[3] for b in page.get_text("words") if b[3] < 145)
+check(f"one under words stops short of them ({u.y0:.1f} > {words_bottom:.1f})",
+      u.y0 > words_bottom and u.height < MIN)
+check(f"one boxed in a cell stays inside it ({c.y0:.1f}-{c.y1:.1f})", c.y0 >= 190 and c.y1 <= 203)
+check("an invisible frame stops nothing", abs(rect_of(doc, "Unseen").height - MIN) < 0.1)
+check("the eSign label and a system field are left as the designer sized them",
+      rect_of(doc, "eSignLBL").height == 14 and rect_of(doc, "FORM_ID").height == 10)
+check("a system name that is also a DB value on show still grows",
+      abs(rect_of(doc, "PRIMARY_FULL_LEGAL_NAME").height - MIN) < 0.1)
+check(f"those still short are reported: {sorted(n for _, n, _ in short)}",
+      sorted(n for _, n, _ in short) == ["InCell", "UnderWords"])
 
 print("the finish behaves" if ok else "THE FINISH IS WRONG")
 sys.exit(0 if ok else 1)

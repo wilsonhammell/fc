@@ -351,6 +351,99 @@ def tick_boxes(page):
             if w.field_type in TICKS]
 
 
+FIELD_SIZE = 10                       # when a form has no text to go by
+TYPED = (fitz.PDF_WIDGET_TYPE_TEXT, fitz.PDF_WIDGET_TYPE_COMBOBOX,
+         fitz.PDF_WIDGET_TYPE_LISTBOX)
+DA_SIZE = re.compile(r"(/[^\s/\[\]()<>]+\s+)([0-9.]+)(\s+Tf)")
+
+
+def _size_of(da):
+    m = DA_SIZE.search(da or "")
+    return float(m.group(2)) if m else None
+
+
+def _da_chain(doc, xref):
+    """The widget, then each field it hangs from, with the /DA each carries
+    (None where it has none)."""
+    chain = []
+    x = xref
+    for _ in range(16):
+        da = doc.xref_get_key(x, "DA")
+        chain.append((x, da[1] if da[0] == "string" else None))
+        par = doc.xref_get_key(x, "Parent")
+        if par[0] != "xref":
+            break
+        x = int(par[1].split()[0])
+    return chain
+
+
+def field_size(doc, xref):
+    """The size a text field's typing comes out at: its own /DA, else the
+    nearest parent's, else the form's. 0 is Acrobat's auto, None no size at
+    all (which viewers treat as auto too)."""
+    for _x, da in _da_chain(doc, xref):
+        if da is not None:
+            return _size_of(da)
+    acro = doc.xref_get_key(doc.pdf_catalog(), "AcroForm/DA")
+    return _size_of(acro[1]) if acro[0] == "string" else None
+
+
+def body_size(doc):
+    """The size most of the form's printed text is set in, to the half
+    point - 10 on a restyled form, less on one that stayed stubborn."""
+    sizes = Counter()
+    for page in doc:
+        for b in page.get_text("dict")["blocks"]:
+            for ln in b.get("lines", ()):
+                for sp in ln["spans"]:
+                    sizes[round(sp["size"] * 2) / 2] += len(sp["text"].strip())
+    sizes.pop(0.0, None)
+    return sizes.most_common(1)[0][0] if sizes else FIELD_SIZE
+
+
+def fields_off_auto(doc, size=None):
+    """Give every text field, dropdown and list left at auto (or with no
+    size) the form's own text size. Auto shrinks the typing to fit its box,
+    so it never matched the page; a field the form gave a size keeps it,
+    since the requirements designer is where sizes are chosen. Only the
+    number before Tf changes, so colour and font stay as they were. Tick
+    boxes are left at auto: that is how a tick is drawn.
+    Returns (size used, widgets changed)."""
+    size = size or body_size(doc)
+    changed = 0
+    for page in doc:
+        redo = []
+        for w in page.widgets():
+            if w.field_type not in TYPED or field_size(doc, w.xref):
+                continue
+            # the /DA it goes by - its own, or the nearest parent's
+            owner = next(((x, da) for x, da in _da_chain(doc, w.xref) if da is not None), None)
+            if owner and DA_SIZE.search(owner[1]):
+                x, base = owner
+            else:
+                # it went by the form's /DA, or had none: it gets its own
+                acro = doc.xref_get_key(doc.pdf_catalog(), "AcroForm/DA")
+                x = w.xref
+                base = acro[1] if acro[0] == "string" and DA_SIZE.search(acro[1])                     else "0 g /Helv 0 Tf"
+            doc.xref_set_key(x, "DA", fitz.get_pdf_str(
+                DA_SIZE.sub(lambda m: f"{m.group(1)}{size:g}{m.group(3)}", base, 1)))
+            changed += 1
+            if w.field_value:
+                redo.append(w.xref)
+        # a field with something already typed in it is redrawn, or it shows
+        # the old size until someone clicks it
+        for w in page.widgets():
+            if w.xref in redo:
+                w.update()
+    return size, changed
+
+
+def fields_at_auto(doc):
+    """Text fields still at auto - the check after fields_off_auto."""
+    return [(page.number + 1, w.field_name) for page in doc for w in page.widgets()
+            if w.field_type in TYPED and not field_size(doc, w.xref)]
+
+
 def list_all_fields(doc):
     """Make the form's field list name every field its pages carry, and say
     how many it had to put back. A field missing from the list is a box on
@@ -3448,11 +3541,22 @@ def standard_signing(page, area, fonts, size, margin=36.0):
     # the caption of the row above still clear of the field's top
     tallest = max([fitz.Rect(w.rect).height for w in page.widgets()
                    if fitz.Rect(w.rect).intersects(box)] + [0.0])
+    # Rows wanted with clear air between a caption and the next row's field
+    # (0.8 of a line); the old tightest - 3pt of air - is the last resort.
+    # At the tightest, the client's Assignment of Life Insurance Policy had
+    # its signature fields touching the captions of the row above, and they
+    # asked for "more separation (line spacing)".
     least = max(size * 2.6, tallest + size * 1.5)
-    pitch = max(least, min(size * 4.2, (floor - box.y0 - lead) / rows))
+    comfy = max(least, tallest + lead + size * 0.8)
+    room = (floor - box.y0 - lead) / rows
+    pitch = max(comfy, min(max(size * 4.2, comfy), room))
     need = pitch * rows + lead
     if box.y0 + need > floor and box.y0 + need <= ground - 4:
         floor = ground - 4                  # the air is a nicety; the block is not
+    if box.y0 + need > floor:
+        # only now the tight rows, where nothing else fits
+        pitch = max(least, min(comfy, (floor - box.y0 - lead) / rows))
+        need = pitch * rows + lead
     if box.y0 + need > floor:
         return None, (f"needs {need:.0f}pt for {member_rows(area)} member row(s) and "
                       f"the staff row, and has {floor - box.y0:.0f}pt")
@@ -6757,6 +6861,16 @@ def process_file(src, dst, fonts, args, speller=None, relabels=None):
     if not args.dry_run:
         rows += [[name, "", issue, detail] for issue, detail in fix_tounicode(doc, fonts)]
         rows += [[name, "", "radio_to_checkbox", d] for d in radios_to_checkboxes(doc)]
+        size, sized = fields_off_auto(doc)
+        if sized:
+            rows.append([name, "", "field_size_set",
+                         f"{sized} text field(s) at auto set to {size:g}pt, "
+                         f"the form's own text size"])
+        left = fields_at_auto(doc)
+        if left:
+            rows.append([name, "", "FIELD_AUTO_LEFT",
+                         f"{len(left)} text field(s) still at auto: "
+                         + ", ".join(f"p{p} {n}" for p, n in left[:6])])
         unlisted = list_all_fields(doc)
         if unlisted:
             rows.append([name, "", "FIELDS_UNLISTED",
