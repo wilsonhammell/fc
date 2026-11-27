@@ -55,6 +55,11 @@ def main():
             continue
         m = json.load(open(mp, encoding="utf-8"))
         said = changed_after(m)
+        # and what the naming step reworked: signing rows spread, the first
+        # name line run the full width (client requests, 2026-11-27)
+        side = os.path.join(NAMING, form, "changed after the restyle.json")
+        if os.path.exists(side):
+            said += json.load(open(side, encoding="utf-8"))
         if not said:
             continue
         ctx = json.load(open(os.path.join(NAMING, form, "context.json"), encoding="utf-8"))

@@ -1105,8 +1105,16 @@ def apply(folder):
     # round them allows ("signature fields too close together")
     marks, issuers = restyle_pdf.house_marks(restyle_pdf.HOUSE_MARKS), restyle_pdf.load_issuers(restyle_pdf.ISSUERS)
     theirs = {pg.number for pg in doc if restyle_pdf.third_party(pg, 100.0, marks, issuers)[0]}
-    for line in name_lines.widen_doc(doc, theirs) + respace_signing.respace_doc(doc, skip=theirs):
+    reworked = name_lines.widen_doc(doc, theirs) + respace_signing.respace_doc(doc, skip=theirs)
+    for line in reworked:
         print(f"   ({line})")
+    # what they changed on the printed page, for final_proofs.py to show
+    changed = [ln for ln in reworked if "left" not in ln]
+    side = os.path.join(folder, "changed after the restyle.json")
+    if changed:
+        json.dump(changed, open(side, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
+    elif os.path.exists(side):
+        os.remove(side)
     if mapping.get("erase_under_fields"):
         gone = erase_under_fields(doc)
         if gone:
