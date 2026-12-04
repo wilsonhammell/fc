@@ -1,0 +1,212 @@
+{
+ "as_is": true,
+ "items": {
+  "F1": {
+   "name": "BreachYearEnd1",
+   "kind": "entry",
+   "label": "Year-end",
+   "desc": "Year-end of the breached covenant, row 1 - moved into the table cell (it hung outside it)",
+   "save": true
+  },
+  "F2": {
+   "name": "BreachCovenant1",
+   "kind": "entry",
+   "label": "Financial/Reporting Covenant(s)",
+   "desc": "Covenant not complied with, row 1",
+   "save": true,
+   "type": "text"
+  },
+  "F3": {
+   "name": "BreachYearEnd2",
+   "kind": "entry",
+   "label": "",
+   "desc": "Member's full legal name"
+  },
+  "F4": {
+   "name": "BreachCovenant2",
+   "kind": "entry",
+   "label": "",
+   "desc": "Member's full legal name"
+  },
+  "F5": {
+   "name": "PRIMARY_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "",
+   "desc": "Member's full legal name"
+  },
+  "F6": {
+   "name": "PRIMARY_MAIL_ADDR_LINE1",
+   "kind": "candidate",
+   "label": "",
+   "desc": "Member's full legal name"
+  },
+  "F7": {
+   "name": "PRIMARY_MAIL_ADDR_LINE2",
+   "kind": "candidate",
+   "label": "",
+   "desc": "Member's full legal name"
+  },
+  "F8": {
+   "name": "PRIMARY_MAIL_ADDR_LINE3",
+   "kind": "candidate",
+   "label": "",
+   "desc": "Member's full legal name"
+  },
+  "F9": {
+   "name": "PRIMARY_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "Libro Credit Union (“Libro” or “we” or “our”) loan(s) to",
+   "desc": "Member's full name"
+  },
+  "F10": {
+   "name": "AcknowledgeByDate",
+   "kind": "entry",
+   "label": "Please sign ... and return to Libro by",
+   "desc": "Date to return the acknowledgment by: 14 days from today (the red note on the form)",
+   "custom": "Required; the form asks for the date 14 days from today, so it can default to that",
+   "type": "text"
+  },
+  "F11": {
+   "name": "ACCTMGR_FULL_NAME",
+   "kind": "db",
+   "label": "NAME:",
+   "desc": "Relationship manager's signature for Libro",
+   "save": true
+  },
+  "F12": {
+   "name": "ACCTMGR_POSITION",
+   "kind": "db",
+   "label": "NAME:",
+   "desc": "Relationship manager's signature for Libro",
+   "save": true
+  },
+  "F13": {
+   "name": "JointMember1Name",
+   "kind": "special",
+   "label": "",
+   "desc": "Member's full legal name"
+  },
+  "F14": {
+   "name": "AcknowledgedDate",
+   "kind": "entry",
+   "label": "",
+   "desc": "Member's full legal name"
+  },
+  "F15": {
+   "name": "Member1Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "signer 1 name"
+  },
+  "F16": {
+   "name": "Member1Signature",
+   "kind": "special",
+   "label": "Signature",
+   "desc": "signer 1 signature"
+  },
+  "F17": {
+   "name": "Member1SignDate",
+   "kind": "special",
+   "label": "SignDate",
+   "desc": "signer 1 signdate"
+  },
+  "F18": {
+   "name": "Member2Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "signer 2 name"
+  },
+  "F19": {
+   "name": "Member2Signature",
+   "kind": "special",
+   "label": "Signature",
+   "desc": "signer 2 signature"
+  },
+  "F20": {
+   "name": "Member2SignDate",
+   "kind": "special",
+   "label": "SignDate",
+   "desc": "signer 2 signdate"
+  },
+  "F21": {
+   "name": "Member3Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "signer 3 name"
+  },
+  "F22": {
+   "name": "Member3Signature",
+   "kind": "special",
+   "label": "Signature",
+   "desc": "signer 3 signature"
+  },
+  "F23": {
+   "name": "Member3SignDate",
+   "kind": "special",
+   "label": "SignDate",
+   "desc": "signer 3 signdate"
+  },
+  "F24": {
+   "name": "Member4Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "signer 4 name"
+  },
+  "F25": {
+   "name": "Member4Signature",
+   "kind": "special",
+   "label": "Signature",
+   "desc": "signer 4 signature"
+  },
+  "F26": {
+   "name": "Member4SignDate",
+   "kind": "special",
+   "label": "SignDate",
+   "desc": "signer 4 signdate"
+  },
+  "F27": {
+   "name": "REQUESTUSER",
+   "kind": "db",
+   "label": "Authorizing Staff Member",
+   "desc": "staff member"
+  },
+  "F28": {
+   "name": "GuarantorPersonalSignature",
+   "kind": "entry",
+   "label": "",
+   "desc": "Witness as to the signature"
+  },
+  "B3": {
+   "name": "PRIMARY_SIGN_DATE",
+   "kind": "db",
+   "label": "Date",
+   "desc": "staff sign date"
+  }
+ },
+ "skip": {},
+ "drop": [
+  "B1",
+  "B2",
+  "F29"
+ ],
+ "notes": [
+  "Staff block under LIBRO CREDIT UNION named ACCTMGR_FULL_NAME / ACCTMGR_POSITION (the relationship manager signing the letter), as on the earlier copies; the business labelled them Authorizing Staff Member / Position Title"
+ ],
+ "reviewed copy": "field naming\\Breach Letter",
+ "add": [
+  {
+   "page": 0,
+   "rect": [
+    121,
+    190,
+    380,
+    204
+   ],
+   "name": "Attention",
+   "kind": "entry",
+   "label": "Attention:",
+   "desc": "The person the letter is addressed to",
+   "type": "text"
+  }
+ ]
+}

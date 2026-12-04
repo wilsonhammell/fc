@@ -1,0 +1,129 @@
+{
+ "as_is": true,
+ "items": {
+  "F1": {
+   "name": "LOAN_FUND_DATE",
+   "kind": "candidate",
+   "label": "",
+   "desc": "Date the loan was funded",
+   "save": true
+  },
+  "F2": {
+   "name": "JointMember1Name",
+   "kind": "special",
+   "label": "",
+   "desc": "Joint owner 1, full name - the starter code fills it from SIGNER1"
+  },
+  "F3": {
+   "name": "PRIMARY_MAIL_ADDR_LINE1",
+   "kind": "candidate",
+   "label": "",
+   "desc": "Member's mailing address, line 1 (the merge's address lines; the DB list has PRIMARY_MAIL_FULL_LINE as one line, or legal street/city/province/postal)",
+   "save": true
+  },
+  "F4": {
+   "name": "PRIMARY_MAIL_ADDR_LINE2",
+   "kind": "candidate",
+   "label": "",
+   "desc": "Member's mailing address, line 2"
+  },
+  "F5": {
+   "name": "PRIMARY_MAIL_ADDR_LINE3",
+   "kind": "candidate",
+   "label": "",
+   "desc": "Member's mailing address, line 3"
+  },
+  "F6": {
+   "name": "LOAN_SUB",
+   "kind": "candidate",
+   "label": "Sub:",
+   "desc": "The loan's sub number",
+   "save": true
+  },
+  "F7": {
+   "name": "LOAN_APPROVED_AMOUNT",
+   "kind": "candidate",
+   "label": "Principal Amount Borrowed:",
+   "desc": "Loan's approved (original) amount",
+   "save": true
+  },
+  "F8": {
+   "name": "LOAN_RATE_INCREMENT",
+   "kind": "candidate",
+   "label": "%",
+   "desc": "Rate over prime",
+   "save": true
+  },
+  "F9": {
+   "name": "LOAN_TERM_YEARS",
+   "kind": "candidate",
+   "label": "Term:",
+   "desc": "Loan term, years",
+   "save": true
+  },
+  "F10": {
+   "name": "LOAN_AMORTIZATION_YEARS",
+   "kind": "candidate",
+   "label": "Amortization:",
+   "desc": "Loan amortization, years",
+   "save": true
+  },
+  "F11": {
+   "name": "LOAN_MATURITY_DATE",
+   "kind": "candidate",
+   "label": "Maturity Date:",
+   "desc": "Loan's maturity date",
+   "save": true
+  },
+  "F12": {
+   "name": "PMT_FREQ_CURRENT",
+   "kind": "candidate",
+   "label": "Payment Frequency:",
+   "desc": "Loan payment frequency",
+   "save": true
+  },
+  "F13": {
+   "name": "PMT_AMOUNT",
+   "kind": "candidate",
+   "label": "Payment Amount:",
+   "desc": "Payment amount (principal and interest; old field PI_Amount)",
+   "save": true
+  },
+  "F14": {
+   "name": "PMT_FIRST_DATE",
+   "kind": "candidate",
+   "label": "First Payment Date:",
+   "desc": "Loan's next payment date",
+   "save": true
+  },
+  "F15": {
+   "name": "ACCTMGR_FULL_NAME",
+   "kind": "db",
+   "label": "Thank you for your business!",
+   "desc": "FSR signing the letter. CHECK: is the FSR the account manager"
+  },
+  "F16": {
+   "name": "ACCTMGR_TITLE",
+   "kind": "candidate",
+   "label": "",
+   "desc": "The FSR's position / title",
+   "save": true
+  },
+  "F17": {
+   "name": "PRIMARY_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "",
+   "desc": "Member's full name"
+  },
+  "F18": {
+   "name": "PRIMARY_MEMBER_NUMBER",
+   "kind": "db",
+   "label": "RE: Owner Number:",
+   "desc": "Member number"
+  }
+ },
+ "skip": {},
+ "drop": [],
+ "notes": [],
+ "reviewed copy": "field naming\\Disclosure letter - Business"
+}

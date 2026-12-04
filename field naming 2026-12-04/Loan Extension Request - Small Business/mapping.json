@@ -1,0 +1,693 @@
+{
+ "as_is": true,
+ "items": {
+  "B1": {
+   "name": "PRIMARY_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "Name:",
+   "desc": "Member's full legal name"
+  },
+  "B2": {
+   "name": "PRIMARY_MEMBER_NUMBER",
+   "kind": "db",
+   "label": "Member Number:",
+   "desc": "Member number"
+  },
+  "B3": {
+   "name": "PRIMARY_BRANCH_NAME",
+   "kind": "db",
+   "label": "Branch:",
+   "desc": "Member's branch. CHECK: name or number (PRIMARY_BRANCH)"
+  },
+  "B4": {
+   "name": "SIGNER1_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "Joint Owner:",
+   "desc": "Signer 1's full legal name"
+  },
+  "B5": {
+   "name": "JointMember1Number",
+   "kind": "entry",
+   "label": "Joint Owner Number:",
+   "desc": "Joint owner 1, member number"
+  },
+  "B6": {
+   "name": "SIGNER2_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "Joint Owner:",
+   "desc": "Signer 2's full legal name"
+  },
+  "B7": {
+   "name": "JointMember2Number",
+   "kind": "entry",
+   "label": "Joint Owner Number:",
+   "desc": "Joint owner 2, member number"
+  },
+  "B8": {
+   "name": "SIGNER3_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "Joint Owner:",
+   "desc": "Signer 3's full legal name"
+  },
+  "B9": {
+   "name": "JointMember3Number",
+   "kind": "entry",
+   "label": "Joint Owner Number:",
+   "desc": "Joint owner 3, member number"
+  },
+  "B10": {
+   "name": "LOAN_SUB",
+   "kind": "candidate",
+   "label": "Sub:",
+   "desc": "The loan's sub number",
+   "save": true
+  },
+  "B11": {
+   "name": "LOAN_PRODUCT",
+   "kind": "candidate",
+   "label": "Loan Type:",
+   "desc": "Loan product"
+  },
+  "B12": {
+   "name": "PMT_FREQ_CURRENT",
+   "kind": "candidate",
+   "label": "Payment Frequency:",
+   "desc": "Loan payment frequency"
+  },
+  "B13": {
+   "name": "LOAN_TOTAL_PAYMENT",
+   "kind": "candidate",
+   "label": "Payment Amount:",
+   "desc": "Loan's total payment"
+  },
+  "B14": {
+   "name": "LOAN_APPROVED_AMOUNT",
+   "kind": "candidate",
+   "label": "Original Amount:",
+   "desc": "Loan's approved (original) amount"
+  },
+  "B15": {
+   "name": "LOAN_BALANCE",
+   "kind": "candidate",
+   "label": "Balance Outstanding:",
+   "desc": "Loan's current balance",
+   "save": true
+  },
+  "B16": {
+   "name": "LOAN_APPROVAL_COMMITTEE",
+   "kind": "candidate",
+   "label": "Loan originally approved by:",
+   "desc": "Committee that approved the loan"
+  },
+  "B17": {
+   "name": "LOAN_MATURITY_DATE",
+   "kind": "candidate",
+   "label": "Maturity Date:",
+   "desc": "Loan's maturity date",
+   "save": true
+  },
+  "B18": {
+   "name": "SecurityDocumentDate",
+   "kind": "entry",
+   "label": "dated",
+   "desc": "Security: dated",
+   "save": true
+  },
+  "B19": {
+   "name": "ExtensionInterestOnlyStart",
+   "kind": "entry",
+   "label": "Convert the current payment to an “interest only” payment beginning",
+   "desc": "Interest only beginning (date)",
+   "custom": "Required when ExtensionType.InterestOnly is ticked"
+  },
+  "B20": {
+   "name": "ExtensionInterestOnlyResume",
+   "kind": "entry",
+   "label": "to blended payments resuming",
+   "desc": "Blended payments resuming (date)",
+   "custom": "Required when ExtensionType.InterestOnly is ticked"
+  },
+  "B21": {
+   "name": "ExtensionDeferDates",
+   "kind": "entry",
+   "label": "payment (enter the dates of the payment(s) to be deferred)",
+   "desc": "Dates of the payment(s) to be deferred",
+   "custom": "Required when ExtensionType.Defer is ticked"
+  },
+  "B22": {
+   "name": "ExtensionReduceAmount",
+   "kind": "entry",
+   "label": "Reduce the current payment to $",
+   "desc": "Reduce the payment to $",
+   "custom": "Required when ExtensionType.Reduce is ticked"
+  },
+  "B23": {
+   "name": "ExtensionReduceStart",
+   "kind": "entry",
+   "label": "beginning",
+   "desc": "Reduced payment beginning (date)",
+   "custom": "Required when ExtensionType.Reduce is ticked"
+  },
+  "B24": {
+   "name": "ExtensionReduceResume",
+   "kind": "entry",
+   "label": "and returning to full blended payments resuming",
+   "desc": "Full blended payments resuming (date)",
+   "custom": "Required when ExtensionType.Reduce is ticked"
+  },
+  "B25": {
+   "name": "ExtensionNewMaturityDate",
+   "kind": "entry",
+   "label": "Set new maturity to",
+   "desc": "New maturity date",
+   "custom": "Required when ExtensionType.NewMaturity is ticked"
+  },
+  "B39": {
+   "name": "REQUESTUSER",
+   "kind": "db",
+   "label": "Authorizing Staff Member",
+   "desc": "Authorizing staff member"
+  },
+  "B40": {
+   "name": "PRIMARY_SIGN_DATE",
+   "kind": "db",
+   "label": "Date",
+   "desc": "Staff date"
+  },
+  "B68": {
+   "name": "REQUESTUSER",
+   "kind": "db",
+   "label": "Authorizing Staff Member",
+   "desc": "Authorizing staff member"
+  },
+  "B69": {
+   "name": "PRIMARY_SIGN_DATE",
+   "kind": "db",
+   "label": "Date",
+   "desc": "Staff date"
+  },
+  "B82": {
+   "name": "OfficeEntryDate",
+   "kind": "entry",
+   "label": "Transfer Updated:",
+   "desc": "Office use: date"
+  },
+  "B83": {
+   "name": "OfficeEnteredBy",
+   "kind": "entry",
+   "label": "",
+   "desc": "Office use: entered by"
+  },
+  "B27": {
+   "name": "Member1Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "Owner signer 1"
+  },
+  "B28": {
+   "name": "Member1Signature",
+   "kind": "special",
+   "label": "Authorized Signature Date",
+   "desc": "Owner signer 1"
+  },
+  "B29": {
+   "name": "Member1SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Owner signer 1"
+  },
+  "B30": {
+   "name": "Member2Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "Owner signer 2"
+  },
+  "B31": {
+   "name": "Member2Signature",
+   "kind": "special",
+   "label": "Authorized Signature Date",
+   "desc": "Owner signer 2"
+  },
+  "B32": {
+   "name": "Member2SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Owner signer 2"
+  },
+  "B33": {
+   "name": "Member3Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "Owner signer 3"
+  },
+  "B34": {
+   "name": "Member3Signature",
+   "kind": "special",
+   "label": "Authorized Signature Date",
+   "desc": "Owner signer 3"
+  },
+  "B35": {
+   "name": "Member3SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Owner signer 3"
+  },
+  "B36": {
+   "name": "Member4Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "Owner signer 4"
+  },
+  "B37": {
+   "name": "Member4Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Owner signer 4"
+  },
+  "B38": {
+   "name": "Member4SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Owner signer 4"
+  },
+  "B41": {
+   "name": "GuarantorCorp1Name",
+   "kind": "entry",
+   "label": "Name",
+   "desc": "Corporate guarantor signer 1: name",
+   "custom": "Row GuarantorCorp1 (an officer signing for the corporate guarantor): all or nothing - required when any of GuarantorCorp1Name, GuarantorCorp1Signature, GuarantorCorp1Date is filled in"
+  },
+  "B42": {
+   "name": "GuarantorCorp1Signature",
+   "kind": "entry",
+   "label": "Authorized Signature",
+   "desc": "Corporate guarantor signer 1: signature",
+   "custom": "Row GuarantorCorp1 (an officer signing for the corporate guarantor): all or nothing - required when any of GuarantorCorp1Name, GuarantorCorp1Signature, GuarantorCorp1Date is filled in"
+  },
+  "B43": {
+   "name": "GuarantorCorp1Date",
+   "kind": "entry",
+   "label": "Date",
+   "desc": "Corporate guarantor signer 1: date",
+   "custom": "Row GuarantorCorp1 (an officer signing for the corporate guarantor): all or nothing - required when any of GuarantorCorp1Name, GuarantorCorp1Signature, GuarantorCorp1Date is filled in"
+  },
+  "B44": {
+   "name": "GuarantorCorp2Name",
+   "kind": "entry",
+   "label": "Name",
+   "desc": "Corporate guarantor signer 2: name",
+   "custom": "Row GuarantorCorp2 (an officer signing for the corporate guarantor): all or nothing - required when any of GuarantorCorp2Name, GuarantorCorp2Signature, GuarantorCorp2Date is filled in"
+  },
+  "B45": {
+   "name": "GuarantorCorp2Signature",
+   "kind": "entry",
+   "label": "Authorized Signature",
+   "desc": "Corporate guarantor signer 2: signature",
+   "custom": "Row GuarantorCorp2 (an officer signing for the corporate guarantor): all or nothing - required when any of GuarantorCorp2Name, GuarantorCorp2Signature, GuarantorCorp2Date is filled in"
+  },
+  "B46": {
+   "name": "GuarantorCorp2Date",
+   "kind": "entry",
+   "label": "Date",
+   "desc": "Corporate guarantor signer 2: date",
+   "custom": "Row GuarantorCorp2 (an officer signing for the corporate guarantor): all or nothing - required when any of GuarantorCorp2Name, GuarantorCorp2Signature, GuarantorCorp2Date is filled in"
+  },
+  "B47": {
+   "name": "GuarantorCorp3Name",
+   "kind": "entry",
+   "label": "Name",
+   "desc": "Corporate guarantor signer 3: name",
+   "custom": "Row GuarantorCorp3 (an officer signing for the corporate guarantor): all or nothing - required when any of GuarantorCorp3Name, GuarantorCorp3Signature, GuarantorCorp3Date is filled in"
+  },
+  "B48": {
+   "name": "GuarantorCorp3Signature",
+   "kind": "entry",
+   "label": "Authorized Signature",
+   "desc": "Corporate guarantor signer 3: signature",
+   "custom": "Row GuarantorCorp3 (an officer signing for the corporate guarantor): all or nothing - required when any of GuarantorCorp3Name, GuarantorCorp3Signature, GuarantorCorp3Date is filled in"
+  },
+  "B49": {
+   "name": "GuarantorCorp3Date",
+   "kind": "entry",
+   "label": "Date",
+   "desc": "Corporate guarantor signer 3: date",
+   "custom": "Row GuarantorCorp3 (an officer signing for the corporate guarantor): all or nothing - required when any of GuarantorCorp3Name, GuarantorCorp3Signature, GuarantorCorp3Date is filled in"
+  },
+  "B50": {
+   "name": "GuarantorCorp4Name",
+   "kind": "entry",
+   "label": "Name",
+   "desc": "Corporate guarantor signer 4: name",
+   "custom": "Row GuarantorCorp4 (an officer signing for the corporate guarantor): all or nothing - required when any of GuarantorCorp4Name, GuarantorCorp4Signature, GuarantorCorp4Date is filled in"
+  },
+  "B51": {
+   "name": "GuarantorCorp4Signature",
+   "kind": "entry",
+   "label": "Authorized Signature",
+   "desc": "Corporate guarantor signer 4: signature",
+   "custom": "Row GuarantorCorp4 (an officer signing for the corporate guarantor): all or nothing - required when any of GuarantorCorp4Name, GuarantorCorp4Signature, GuarantorCorp4Date is filled in"
+  },
+  "B52": {
+   "name": "GuarantorCorp4Date",
+   "kind": "entry",
+   "label": "Date",
+   "desc": "Corporate guarantor signer 4: date",
+   "custom": "Row GuarantorCorp4 (an officer signing for the corporate guarantor): all or nothing - required when any of GuarantorCorp4Name, GuarantorCorp4Signature, GuarantorCorp4Date is filled in"
+  },
+  "B53": {
+   "name": "GuarantorCorp5Name",
+   "kind": "entry",
+   "label": "Name",
+   "desc": "Corporate guarantor signer 5: name",
+   "custom": "Row GuarantorCorp5 (an officer signing for the corporate guarantor): all or nothing - required when any of GuarantorCorp5Name, GuarantorCorp5Signature, GuarantorCorp5Date is filled in"
+  },
+  "B54": {
+   "name": "GuarantorCorp5Signature",
+   "kind": "entry",
+   "label": "Authorized Signature",
+   "desc": "Corporate guarantor signer 5: signature",
+   "custom": "Row GuarantorCorp5 (an officer signing for the corporate guarantor): all or nothing - required when any of GuarantorCorp5Name, GuarantorCorp5Signature, GuarantorCorp5Date is filled in"
+  },
+  "B55": {
+   "name": "GuarantorCorp5Date",
+   "kind": "entry",
+   "label": "Date",
+   "desc": "Corporate guarantor signer 5: date",
+   "custom": "Row GuarantorCorp5 (an officer signing for the corporate guarantor): all or nothing - required when any of GuarantorCorp5Name, GuarantorCorp5Signature, GuarantorCorp5Date is filled in"
+  },
+  "B56": {
+   "name": "GuarantorCorp6Name",
+   "kind": "entry",
+   "label": "Name",
+   "desc": "Corporate guarantor signer 6: name",
+   "custom": "Row GuarantorCorp6 (an officer signing for the corporate guarantor): all or nothing - required when any of GuarantorCorp6Name, GuarantorCorp6Signature, GuarantorCorp6Date is filled in"
+  },
+  "B57": {
+   "name": "GuarantorCorp6Signature",
+   "kind": "entry",
+   "label": "Authorized Signature",
+   "desc": "Corporate guarantor signer 6: signature",
+   "custom": "Row GuarantorCorp6 (an officer signing for the corporate guarantor): all or nothing - required when any of GuarantorCorp6Name, GuarantorCorp6Signature, GuarantorCorp6Date is filled in"
+  },
+  "B58": {
+   "name": "GuarantorCorp6Date",
+   "kind": "entry",
+   "label": "Date",
+   "desc": "Corporate guarantor signer 6: date",
+   "custom": "Row GuarantorCorp6 (an officer signing for the corporate guarantor): all or nothing - required when any of GuarantorCorp6Name, GuarantorCorp6Signature, GuarantorCorp6Date is filled in"
+  },
+  "B59": {
+   "name": "GuarantorCorp7Name",
+   "kind": "entry",
+   "label": "Name",
+   "desc": "Corporate guarantor signer 7: name",
+   "custom": "Row GuarantorCorp7 (an officer signing for the corporate guarantor): all or nothing - required when any of GuarantorCorp7Name, GuarantorCorp7Signature, GuarantorCorp7Date is filled in"
+  },
+  "B60": {
+   "name": "GuarantorCorp7Signature",
+   "kind": "entry",
+   "label": "Authorized Signature",
+   "desc": "Corporate guarantor signer 7: signature",
+   "custom": "Row GuarantorCorp7 (an officer signing for the corporate guarantor): all or nothing - required when any of GuarantorCorp7Name, GuarantorCorp7Signature, GuarantorCorp7Date is filled in"
+  },
+  "B61": {
+   "name": "GuarantorCorp7Date",
+   "kind": "entry",
+   "label": "Date",
+   "desc": "Corporate guarantor signer 7: date",
+   "custom": "Row GuarantorCorp7 (an officer signing for the corporate guarantor): all or nothing - required when any of GuarantorCorp7Name, GuarantorCorp7Signature, GuarantorCorp7Date is filled in"
+  },
+  "B62": {
+   "name": "GuarantorCorp8Name",
+   "kind": "entry",
+   "label": "Name",
+   "desc": "Corporate guarantor signer 8: name",
+   "custom": "Row GuarantorCorp8 (an officer signing for the corporate guarantor): all or nothing - required when any of GuarantorCorp8Name, GuarantorCorp8Signature, GuarantorCorp8Date is filled in"
+  },
+  "B63": {
+   "name": "GuarantorCorp8Signature",
+   "kind": "entry",
+   "label": "Authorized Signature",
+   "desc": "Corporate guarantor signer 8: signature",
+   "custom": "Row GuarantorCorp8 (an officer signing for the corporate guarantor): all or nothing - required when any of GuarantorCorp8Name, GuarantorCorp8Signature, GuarantorCorp8Date is filled in"
+  },
+  "B64": {
+   "name": "GuarantorCorp8Date",
+   "kind": "entry",
+   "label": "Date",
+   "desc": "Corporate guarantor signer 8: date",
+   "custom": "Row GuarantorCorp8 (an officer signing for the corporate guarantor): all or nothing - required when any of GuarantorCorp8Name, GuarantorCorp8Signature, GuarantorCorp8Date is filled in"
+  },
+  "B65": {
+   "name": "GuarantorCorp9Name",
+   "kind": "entry",
+   "label": "Name",
+   "desc": "Corporate guarantor signer 9: name",
+   "custom": "Row GuarantorCorp9 (an officer signing for the corporate guarantor): all or nothing - required when any of GuarantorCorp9Name, GuarantorCorp9Signature, GuarantorCorp9Date is filled in"
+  },
+  "B66": {
+   "name": "GuarantorCorp9Signature",
+   "kind": "entry",
+   "label": "Authorized Signature",
+   "desc": "Corporate guarantor signer 9: signature",
+   "custom": "Row GuarantorCorp9 (an officer signing for the corporate guarantor): all or nothing - required when any of GuarantorCorp9Name, GuarantorCorp9Signature, GuarantorCorp9Date is filled in"
+  },
+  "B67": {
+   "name": "GuarantorCorp9Date",
+   "kind": "entry",
+   "label": "Date",
+   "desc": "Corporate guarantor signer 9: date",
+   "custom": "Row GuarantorCorp9 (an officer signing for the corporate guarantor): all or nothing - required when any of GuarantorCorp9Name, GuarantorCorp9Signature, GuarantorCorp9Date is filled in"
+  },
+  "B70": {
+   "name": "Guarantor1Name",
+   "kind": "entry",
+   "label": "Name",
+   "desc": "Individual guarantor 1: name",
+   "custom": "Row Guarantor1: all or nothing - required when any of Guarantor1Name, Guarantor1Signature, Guarantor1Date is filled in"
+  },
+  "B71": {
+   "name": "Guarantor1Signature",
+   "kind": "entry",
+   "label": "",
+   "desc": "Individual guarantor 1: signature (the line has no caption)",
+   "custom": "Row Guarantor1: all or nothing - required when any of Guarantor1Name, Guarantor1Signature, Guarantor1Date is filled in"
+  },
+  "B72": {
+   "name": "Guarantor1Date",
+   "kind": "entry",
+   "label": "Date",
+   "desc": "Individual guarantor 1: date",
+   "custom": "Row Guarantor1: all or nothing - required when any of Guarantor1Name, Guarantor1Signature, Guarantor1Date is filled in"
+  },
+  "B73": {
+   "name": "Guarantor2Name",
+   "kind": "entry",
+   "label": "Name",
+   "desc": "Individual guarantor 2: name",
+   "custom": "Row Guarantor2: all or nothing - required when any of Guarantor2Name, Guarantor2Signature, Guarantor2Date is filled in"
+  },
+  "B74": {
+   "name": "Guarantor2Signature",
+   "kind": "entry",
+   "label": "",
+   "desc": "Individual guarantor 2: signature (the line has no caption)",
+   "custom": "Row Guarantor2: all or nothing - required when any of Guarantor2Name, Guarantor2Signature, Guarantor2Date is filled in"
+  },
+  "B75": {
+   "name": "Guarantor2Date",
+   "kind": "entry",
+   "label": "Date",
+   "desc": "Individual guarantor 2: date",
+   "custom": "Row Guarantor2: all or nothing - required when any of Guarantor2Name, Guarantor2Signature, Guarantor2Date is filled in"
+  },
+  "B76": {
+   "name": "Guarantor3Name",
+   "kind": "entry",
+   "label": "Name",
+   "desc": "Individual guarantor 3: name",
+   "custom": "Row Guarantor3: all or nothing - required when any of Guarantor3Name, Guarantor3Signature, Guarantor3Date is filled in"
+  },
+  "B77": {
+   "name": "Guarantor3Signature",
+   "kind": "entry",
+   "label": "",
+   "desc": "Individual guarantor 3: signature (the line has no caption)",
+   "custom": "Row Guarantor3: all or nothing - required when any of Guarantor3Name, Guarantor3Signature, Guarantor3Date is filled in"
+  },
+  "B78": {
+   "name": "Guarantor3Date",
+   "kind": "entry",
+   "label": "Date",
+   "desc": "Individual guarantor 3: date",
+   "custom": "Row Guarantor3: all or nothing - required when any of Guarantor3Name, Guarantor3Signature, Guarantor3Date is filled in"
+  },
+  "B79": {
+   "name": "Guarantor4Name",
+   "kind": "entry",
+   "label": "Name",
+   "desc": "Individual guarantor 4: name",
+   "custom": "Row Guarantor4: all or nothing - required when any of Guarantor4Name, Guarantor4Signature, Guarantor4Date is filled in"
+  },
+  "B80": {
+   "name": "Guarantor4Signature",
+   "kind": "entry",
+   "label": "",
+   "desc": "Individual guarantor 4: signature (the line has no caption)",
+   "custom": "Row Guarantor4: all or nothing - required when any of Guarantor4Name, Guarantor4Signature, Guarantor4Date is filled in"
+  },
+  "B81": {
+   "name": "Guarantor4Date",
+   "kind": "entry",
+   "label": "Date",
+   "desc": "Individual guarantor 4: date",
+   "custom": "Row Guarantor4: all or nothing - required when any of Guarantor4Name, Guarantor4Signature, Guarantor4Date is filled in"
+  },
+  "B84": {
+   "name": "OfficeTransferUpdated",
+   "kind": "entry",
+   "label": "Transfer Updated:",
+   "desc": "Office use: transfer updated",
+   "type": "text"
+  }
+ },
+ "skip": {},
+ "drop": [
+  "B26"
+ ],
+ "notes": [
+  "This copy came with no fields at all: every field placed back where the reviewed copy had it, under the same name and rules (page 1 lines up exactly; the signing pages by row).",
+  "The corporate guarantor's name line is gone from this version (GuarantorCorpName not placed). 'Transfer Updated' is now a printed line, so a text field instead of a tick box.",
+  "The security dropdown was printed flat as \"Choose one from list\": a dropdown put back over it with the reviewed choices."
+ ],
+ "reviewed copy": "field naming\\Loan Extension Request - Small Business",
+ "add": [
+  {
+   "name": "SecurityDocumentType",
+   "kind": "entry",
+   "label": "but not limited to, the security set out in the",
+   "desc": "Security: the security document (dropdown)",
+   "save": true,
+   "type": "dropdown",
+   "choices": [
+    "Choose one from list",
+    "Commitment Letter",
+    "Loan Application"
+   ],
+   "page": 0,
+   "rect": [
+    369.7,
+    270.5,
+    475.2,
+    286.4
+   ]
+  },
+  {
+   "name": "FirstExtension",
+   "kind": "entry",
+   "label": "Yes",
+   "desc": "First extension request: Yes",
+   "option": "Yes",
+   "save": true,
+   "type": "checkbox",
+   "page": 0,
+   "rect": [
+    505.6,
+    318.7,
+    514.6,
+    327.7
+   ]
+  },
+  {
+   "name": "FirstExtension",
+   "kind": "entry",
+   "label": "Yes",
+   "desc": "First extension request: Yes",
+   "option": "No",
+   "save": true,
+   "type": "checkbox",
+   "page": 0,
+   "rect": [
+    546.8,
+    318.7,
+    555.8,
+    327.7
+   ]
+  },
+  {
+   "name": "ExtensionType.InterestOnly",
+   "kind": "entry",
+   "label": "Convert the current payment to an “interest only” payment beginning",
+   "desc": "Tick: convert the payment to interest only",
+   "save": true,
+   "type": "checkbox",
+   "page": 0,
+   "rect": [
+    32.9,
+    343.3,
+    41.9,
+    352.3
+   ]
+  },
+  {
+   "name": "ExtensionType.Defer",
+   "kind": "entry",
+   "label": "Defer the current payment (enter the dates of the payment(s)",
+   "desc": "Tick: defer the current payment",
+   "save": true,
+   "type": "checkbox",
+   "page": 0,
+   "rect": [
+    32.9,
+    387.8,
+    41.9,
+    396.8
+   ]
+  },
+  {
+   "name": "ExtensionType.Reduce",
+   "kind": "entry",
+   "label": "Reduce the current payment to $",
+   "desc": "Tick: reduce the current payment",
+   "save": true,
+   "type": "checkbox",
+   "page": 0,
+   "rect": [
+    32.9,
+    412.3,
+    41.9,
+    421.3
+   ]
+  },
+  {
+   "name": "ExtensionType.NewMaturity",
+   "kind": "entry",
+   "label": "Reason(s)",
+   "desc": "Tick: set a new maturity date",
+   "save": true,
+   "type": "checkbox",
+   "page": 0,
+   "rect": [
+    32.9,
+    462.9,
+    41.9,
+    471.9
+   ]
+  },
+  {
+   "name": "ExtensionReasons",
+   "kind": "entry",
+   "label": "Loan Extension Fee: $ 250.00",
+   "desc": "Reason(s) for extension",
+   "save": true,
+   "type": "text",
+   "page": 0,
+   "rect": [
+    31,
+    509,
+    573,
+    568
+   ]
+  }
+ ]
+}

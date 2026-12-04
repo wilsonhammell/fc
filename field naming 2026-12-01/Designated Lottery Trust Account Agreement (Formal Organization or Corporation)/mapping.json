@@ -1,0 +1,260 @@
+{
+ "items": {
+  "B1": {
+   "name": "DMD_ACCOUNT_NUMBER",
+   "kind": "db",
+   "label": "Account Number:",
+   "desc": "Account Number:"
+  },
+  "B2": {
+   "name": "PRIMARY_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "Name of Licensee Holding Account in Trust",
+   "desc": "Name of Licensee Holding Account in Trust"
+  },
+  "B3": {
+   "name": "LicenseeAddress",
+   "kind": "entry",
+   "label": "Address:",
+   "desc": "Address:"
+  },
+  "B4": {
+   "name": "LicenseePhone",
+   "kind": "entry",
+   "label": "Phone:",
+   "desc": "Phone:"
+  },
+  "B5": {
+   "name": "LicenseeEmail",
+   "kind": "entry",
+   "label": "Email:",
+   "desc": "Email:"
+  },
+  "B6": {
+   "name": "SigningOfficersAsOfMonth",
+   "kind": "entry",
+   "label": "day of",
+   "desc": "day of"
+  },
+  "B7": {
+   "name": "SigningOfficer1Name",
+   "kind": "entry",
+   "label": "",
+   "desc": "(no label found)"
+  },
+  "B8": {
+   "name": "SigningOfficer1Position",
+   "kind": "entry",
+   "label": "",
+   "desc": "(no label found)"
+  },
+  "B9": {
+   "name": "SigningOfficer2Name",
+   "kind": "entry",
+   "label": "",
+   "desc": "(no label found)"
+  },
+  "B10": {
+   "name": "SigningOfficer2Position",
+   "kind": "entry",
+   "label": "",
+   "desc": "(no label found)"
+  },
+  "B11": {
+   "name": "SigningOfficer3Name",
+   "kind": "entry",
+   "label": "",
+   "desc": "(no label found)"
+  },
+  "B12": {
+   "name": "SigningOfficer3Position",
+   "kind": "entry",
+   "label": "",
+   "desc": "(no label found)"
+  },
+  "B13": {
+   "name": "SigningOfficer4Name",
+   "kind": "entry",
+   "label": "",
+   "desc": "(no label found)"
+  },
+  "B14": {
+   "name": "SigningOfficer4Position",
+   "kind": "entry",
+   "label": "",
+   "desc": "(no label found)"
+  },
+  "B15": {
+   "name": "SigningOfficer5Name",
+   "kind": "entry",
+   "label": "",
+   "desc": "(no label found)"
+  },
+  "B16": {
+   "name": "SigningOfficer5Position",
+   "kind": "entry",
+   "label": "",
+   "desc": "(no label found)"
+  },
+  "B18": {
+   "name": "SignedDay",
+   "kind": "entry",
+   "label": "This agreement is being signed on the",
+   "desc": "This agreement is being signed on the"
+  },
+  "B19": {
+   "name": "SignedMonth",
+   "kind": "entry",
+   "label": "day of",
+   "desc": "day of"
+  },
+  "B20": {
+   "name": "SignedYear",
+   "kind": "entry",
+   "label": ",",
+   "desc": ","
+  },
+  "B21": {
+   "name": "SignedAtCity",
+   "kind": "entry",
+   "label": "city/town/village of",
+   "desc": "city/town/village of"
+  },
+  "B22": {
+   "name": "SignedAtProvince",
+   "kind": "entry",
+   "label": ",",
+   "desc": ","
+  },
+  "B23": {
+   "name": "Member1Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "signer 1 name"
+  },
+  "B24": {
+   "name": "Member1Signature",
+   "kind": "special",
+   "label": "Signature",
+   "desc": "signer 1 signature"
+  },
+  "B25": {
+   "name": "Member1SignDate",
+   "kind": "special",
+   "label": "SignDate",
+   "desc": "signer 1 signdate"
+  },
+  "B26": {
+   "name": "Member2Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "signer 2 name"
+  },
+  "B27": {
+   "name": "Member2Signature",
+   "kind": "special",
+   "label": "Signature",
+   "desc": "signer 2 signature"
+  },
+  "B28": {
+   "name": "Member2SignDate",
+   "kind": "special",
+   "label": "SignDate",
+   "desc": "signer 2 signdate"
+  },
+  "B29": {
+   "name": "Member3Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "signer 3 name"
+  },
+  "B30": {
+   "name": "Member3Signature",
+   "kind": "special",
+   "label": "Signature",
+   "desc": "signer 3 signature"
+  },
+  "B31": {
+   "name": "Member3SignDate",
+   "kind": "special",
+   "label": "SignDate",
+   "desc": "signer 3 signdate"
+  },
+  "B32": {
+   "name": "REQUESTUSER",
+   "kind": "db",
+   "label": "Authorizing Staff Member",
+   "desc": "staff member"
+  },
+  "B33": {
+   "name": "PRIMARY_SIGN_DATE",
+   "kind": "db",
+   "label": "Date",
+   "desc": "staff sign date"
+  }
+ },
+ "drop": [
+  "B17"
+ ],
+ "skip": {},
+ "add": [
+  {
+   "page": 0,
+   "rect": [
+    246.5,
+    368,
+    265.4,
+    379.5
+   ],
+   "name": "SigningOfficersAsOfDay",
+   "kind": "entry",
+   "label": "being the",
+   "desc": "Day of the signing officers clause",
+   "type": "text"
+  },
+  {
+   "page": 0,
+   "rect": [
+    362,
+    368,
+    384.8,
+    379.5
+   ],
+   "name": "SigningOfficersAsOfYear",
+   "kind": "entry",
+   "label": ",",
+   "desc": "Year of the signing officers clause",
+   "type": "text"
+  },
+  {
+   "page": 0,
+   "rect": [
+    197.5,
+    168.5,
+    210.5,
+    181.5
+   ],
+   "name": "AccountCurrency",
+   "kind": "entry",
+   "label": "CAD",
+   "desc": "Cdn Dollar Chequing Account",
+   "type": "text"
+  },
+  {
+   "page": 0,
+   "rect": [
+    377.5,
+    168.5,
+    390.5,
+    181.5
+   ],
+   "name": "AccountCurrency",
+   "kind": "entry",
+   "label": "USD",
+   "desc": "U.S. Dollar Chequing Account",
+   "type": "text"
+  }
+ ],
+ "notes": [],
+ "as_is": true
+}

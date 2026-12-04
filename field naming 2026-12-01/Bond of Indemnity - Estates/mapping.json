@@ -1,0 +1,295 @@
+{
+ "as_is": true,
+ "items": {
+  "F1": {
+   "name": "NoCertificateOfAppointment",
+   "kind": "entry",
+   "label": "A Certificate of Appointment was not obtained due to the",
+   "desc": "Tick: a Certificate of Appointment was not obtained",
+   "custom": "One declaration in full, not a mix: either all three trustee boxes (NoCertificateOfAppointment, NotarizedWillAttached, ProofOfDeathAttached) or all three spouse boxes (LegallyMarriedToDeceased, DiedIntestate, ProofOfDeathAttached2)",
+   "type": "checkbox"
+  },
+  "F2": {
+   "name": "NotarizedWillAttached",
+   "kind": "entry",
+   "label": "A notarized copy of the Deceased’s Will is attached; and",
+   "desc": "Tick: notarized copy of the deceased's will attached",
+   "custom": "Part of the trustee declaration - see NoCertificateOfAppointment",
+   "type": "checkbox"
+  },
+  "F3": {
+   "name": "ProofOfDeathAttached",
+   "kind": "entry",
+   "label": "A copy of the Proof of Death Certificate is attached.",
+   "desc": "Tick: proof of death certificate attached",
+   "custom": "Part of the trustee declaration - see NoCertificateOfAppointment",
+   "type": "checkbox"
+  },
+  "F4": {
+   "name": "LegallyMarriedToDeceased",
+   "kind": "entry",
+   "label": "The Deceased and I were legally married at the Deceased’s",
+   "desc": "Tick: the deceased and I were legally married",
+   "custom": "Part of the spouse declaration - see NoCertificateOfAppointment",
+   "type": "checkbox"
+  },
+  "F5": {
+   "name": "DiedIntestate",
+   "kind": "entry",
+   "label": "The Deceased died intestate, and the estate is equal to",
+   "desc": "Tick: the deceased died intestate",
+   "custom": "Part of the spouse declaration - see NoCertificateOfAppointment",
+   "type": "checkbox"
+  },
+  "F6": {
+   "name": "ProofOfDeathAttached2",
+   "kind": "entry",
+   "label": "A copy of the Proof of Death Certificate is attached.",
+   "desc": "Tick: proof of death certificate attached (intestate case)",
+   "custom": "Part of the spouse declaration - see NoCertificateOfAppointment",
+   "type": "checkbox"
+  },
+  "F7": {
+   "name": "EstateAsset1Account",
+   "kind": "entry",
+   "label": "Account Number",
+   "desc": "Deceased's asset 1: account number",
+   "save": true,
+   "format": {
+    "category": "number",
+    "decimals": 0,
+    "separator": "none",
+    "currency": "none",
+    "parentheses": false,
+    "redText": false
+   },
+   "maxlen": 12
+  },
+  "F8": {
+   "name": "EstateAsset1Amount",
+   "kind": "entry",
+   "label": "Amount",
+   "desc": "Asset 1: amount",
+   "save": true
+  },
+  "F9": {
+   "name": "EstateAsset2Account",
+   "kind": "entry",
+   "label": "",
+   "desc": "Asset 2: account number",
+   "custom": "Required when EstateAsset2Amount is filled in",
+   "format": {
+    "category": "number",
+    "decimals": 0,
+    "separator": "none",
+    "currency": "none",
+    "parentheses": false,
+    "redText": false
+   },
+   "maxlen": 12
+  },
+  "F10": {
+   "name": "EstateAsset2Amount",
+   "kind": "entry",
+   "label": "",
+   "desc": "Asset 2: amount",
+   "custom": "Required when EstateAsset2Account is filled in"
+  },
+  "F11": {
+   "name": "EstateAsset3Account",
+   "kind": "entry",
+   "label": "",
+   "desc": "Asset 3: account number",
+   "custom": "Required when EstateAsset3Amount is filled in",
+   "format": {
+    "category": "number",
+    "decimals": 0,
+    "separator": "none",
+    "currency": "none",
+    "parentheses": false,
+    "redText": false
+   },
+   "maxlen": 12
+  },
+  "F12": {
+   "name": "EstateAsset3Amount",
+   "kind": "entry",
+   "label": "",
+   "desc": "Asset 3: amount",
+   "custom": "Required when EstateAsset3Account is filled in"
+  },
+  "F13": {
+   "name": "AssetTransferOption",
+   "kind": "entry",
+   "label": "Option #1",
+   "desc": "Pick one: Option #1 - Transfer the assets to the estate trustees",
+   "save": true,
+   "option": "Option1",
+   "type": "checkbox"
+  },
+  "F14": {
+   "name": "AssetTransferOption",
+   "kind": "entry",
+   "label": "Option #1",
+   "desc": "Pick one: Option #1 - Transfer the assets to the estate trustees",
+   "save": true,
+   "option": "Option2",
+   "type": "checkbox"
+  },
+  "F15": {
+   "name": "EstateTransferAccount",
+   "kind": "entry",
+   "label": "",
+   "desc": "Option #2: estate account # the assets go to",
+   "custom": "Required when AssetTransferOption is Option2",
+   "format": {
+    "category": "number",
+    "decimals": 0,
+    "separator": "none",
+    "currency": "none",
+    "parentheses": false,
+    "redText": false
+   },
+   "maxlen": 12
+  },
+  "F16": {
+   "name": "AssetTransferOption",
+   "kind": "entry",
+   "label": "Option #1",
+   "desc": "Pick one: Option #1 - Transfer the assets to the estate trustees",
+   "save": true,
+   "option": "Option3",
+   "type": "checkbox"
+  },
+  "F17": {
+   "name": "AssetTransferOption",
+   "kind": "entry",
+   "label": "Option #2",
+   "desc": "Pick one: Option #2 - Transfer the assets to estate account #",
+   "save": true,
+   "option": "Option4",
+   "type": "checkbox"
+  },
+  "F18": {
+   "name": "SpouseTransferAccount",
+   "kind": "entry",
+   "label": "",
+   "desc": "Option #4: surviving spouse's account #",
+   "custom": "Required when AssetTransferOption is Option4",
+   "format": {
+    "category": "number",
+    "decimals": 0,
+    "separator": "none",
+    "currency": "none",
+    "parentheses": false,
+    "redText": false
+   },
+   "maxlen": 12
+  },
+  "F19": {
+   "name": "PRIMARY_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "Of:",
+   "desc": "The deceased's name (estate of)"
+  },
+  "F20": {
+   "name": "PRIMARY_MEMBER_NUMBER",
+   "kind": "db",
+   "label": "Account Number",
+   "desc": "The deceased's account (member) number"
+  },
+  "F21": {
+   "name": "DeclaredAtCity",
+   "kind": "entry",
+   "label": "___________, this _______ day",
+   "desc": "Declared before me in the city of",
+   "save": true
+  },
+  "F22": {
+   "name": "DeclaredDay",
+   "kind": "entry",
+   "label": "___________, this",
+   "desc": "Declared this ___ day",
+   "save": true
+  },
+  "F23": {
+   "name": "DeclaredMonth",
+   "kind": "entry",
+   "label": "___________, this _______ day of",
+   "desc": "of ___ (month)",
+   "save": true
+  },
+  "F24": {
+   "name": "DeclaredYear",
+   "kind": "entry",
+   "label": "A.D.",
+   "desc": "A.D. 20__",
+   "save": true
+  },
+  "F25": {
+   "name": "DeclarantAddress1",
+   "kind": "entry",
+   "label": "Declarant Address:",
+   "desc": "Declarant's address line 1",
+   "save": true
+  },
+  "F26": {
+   "name": "DeclarantAddress2",
+   "kind": "entry",
+   "label": "",
+   "desc": "line 2",
+   "save": true
+  },
+  "F27": {
+   "name": "DeclarantAddress3",
+   "kind": "entry",
+   "label": "",
+   "desc": "line 3"
+  },
+  "F28": {
+   "name": "DeclarantAddress4",
+   "kind": "entry",
+   "label": "",
+   "desc": "line 2",
+   "save": true
+  },
+  "F29": {
+   "name": "DeclarantName",
+   "kind": "entry",
+   "label": "Declarant Name:",
+   "desc": "Declarant's name",
+   "save": true
+  },
+  "F30": {
+   "name": "DeclarantSignature",
+   "kind": "entry",
+   "label": "Declarant Signature",
+   "desc": "Declarant's signature - the declarant is not necessarily a signer on the deceased's account",
+   "save": true
+  },
+  "F31": {
+   "name": "DeclarantSignDate",
+   "kind": "entry",
+   "label": "",
+   "desc": "line 2",
+   "save": true
+  },
+  "F32": {
+   "name": "REQUESTUSER",
+   "kind": "db",
+   "label": "Credit Union Witness Name",
+   "desc": "Credit union witness (staff member) name"
+  },
+  "F33": {
+   "name": "PRIMARY_SIGN_DATE",
+   "kind": "db",
+   "label": "",
+   "desc": "line 2",
+   "save": true
+  }
+ },
+ "skip": {},
+ "drop": [],
+ "notes": [],
+ "reviewed copy": "field naming\\Bond of Indemnity - Estates"
+}

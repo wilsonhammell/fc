@@ -1,0 +1,212 @@
+{
+ "as_is": true,
+ "items": {
+  "F1": {
+   "name": "PRIMARY_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "of:",
+   "desc": "Member's full name"
+  },
+  "F2": {
+   "name": "PRIMARY_SIN",
+   "kind": "db",
+   "label": "SIN:",
+   "desc": "Member's SIN"
+  },
+  "F3": {
+   "name": "PRIMARY_MAIL_FULL_LINE",
+   "kind": "db",
+   "label": "Late of:",
+   "desc": "Member's mailing address, in full on one line (the form prints one box for it)"
+  },
+  "F4": {
+   "name": "BeneficiaryName",
+   "kind": "entry",
+   "label": "I,",
+   "desc": "The designated beneficiary renouncing (I, ___)",
+   "save": true
+  },
+  "F5": {
+   "name": "BeneficiaryCity",
+   "kind": "entry",
+   "label": ", of",
+   "desc": "Beneficiary's city (of ___)",
+   "save": true
+  },
+  "F6": {
+   "name": "BeneficiaryProvince",
+   "kind": "entry",
+   "label": ", in the Province of",
+   "desc": "Beneficiary's province",
+   "save": true
+  },
+  "F7": {
+   "name": "PRIMARY_DEATH_DAY",
+   "kind": "candidate",
+   "label": "THAT the Deceased died on the",
+   "desc": "Day of the member's death - the DB list has no date of death",
+   "save": true
+  },
+  "F8": {
+   "name": "PRIMARY_DEATH_MONTH",
+   "kind": "candidate",
+   "label": "day of",
+   "desc": "Month of the member's death",
+   "save": true
+  },
+  "F9": {
+   "name": "PRIMARY_DEATH_YEAR",
+   "kind": "candidate",
+   "label": ", 20",
+   "desc": "Year of the member's death",
+   "save": true
+  },
+  "F10": {
+   "name": "BeneficiaryOf.RRSP",
+   "kind": "entry",
+   "label": "THAT",
+   "desc": "Tick: RRSP contract(s)",
+   "save": true
+  },
+  "F11": {
+   "name": "RRSPContracts",
+   "kind": "entry",
+   "label": "RRSP contract",
+   "desc": "The deceased's RRSP contract number(s)",
+   "custom": "Required when BeneficiaryOf.RRSP is ticked"
+  },
+  "F12": {
+   "name": "BeneficiaryOf.TFSA",
+   "kind": "entry",
+   "label": "TFSA contract No.(s) __________________________________________________________",
+   "desc": "Tick: TFSA contract(s)",
+   "save": true
+  },
+  "F13": {
+   "name": "TFSAContracts",
+   "kind": "entry",
+   "label": "TFSA contract",
+   "desc": "The deceased's TFSA contract number(s)",
+   "custom": "Required when BeneficiaryOf.TFSA is ticked"
+  },
+  "F14": {
+   "name": "DesignationFormDay",
+   "kind": "entry",
+   "label": "the proceeds",
+   "desc": "Beneficiary designation form dated: day",
+   "save": true
+  },
+  "F15": {
+   "name": "DesignationFormMonth",
+   "kind": "entry",
+   "label": "__ day of",
+   "desc": "Designation form dated: month",
+   "save": true
+  },
+  "F16": {
+   "name": "DesignationFormYear",
+   "kind": "entry",
+   "label": ", 20",
+   "desc": "Designation form dated: year",
+   "save": true
+  },
+  "F17": {
+   "name": "SignedAtCity",
+   "kind": "entry",
+   "label": "Date at",
+   "desc": "Date at (city)",
+   "save": true
+  },
+  "F18": {
+   "name": "BeneficiaryName",
+   "kind": "entry",
+   "label": "Date at ________________________________",
+   "desc": "Name of designated beneficiary, at the signature",
+   "save": true
+  },
+  "F19": {
+   "name": "SignedAtProvince",
+   "kind": "entry",
+   "label": "In the province of",
+   "desc": "In the province of",
+   "save": true
+  },
+  "F20": {
+   "name": "SignedDay",
+   "kind": "entry",
+   "label": "This",
+   "desc": "This ___ day",
+   "save": true
+  },
+  "F21": {
+   "name": "SignedMonth",
+   "kind": "entry",
+   "label": "This _____________ day",
+   "desc": "day of ___ (month)",
+   "save": true
+  },
+  "F22": {
+   "name": "SignedYear",
+   "kind": "entry",
+   "label": "This _____________ day of",
+   "desc": ", 20__",
+   "save": true
+  },
+  "F23": {
+   "name": "DeclarantSignature",
+   "kind": "entry",
+   "label": "(Signature of Designated Beneficiary)",
+   "desc": "Signature of the designated beneficiary",
+   "save": true
+  },
+  "F24": {
+   "name": "WitnessName",
+   "kind": "entry",
+   "label": "My full name is:",
+   "desc": "Witness's full name (the witness is relabelled Authorizing Staff Member)",
+   "save": true
+  },
+  "F25": {
+   "name": "WitnessSignature",
+   "kind": "entry",
+   "label": "My full name is: ________________________________",
+   "desc": "Witness's signature (captioned Authorizing Staff Member)",
+   "save": true
+  },
+  "F26": {
+   "name": "WitnessAddress",
+   "kind": "entry",
+   "label": "My address",
+   "desc": "Witness's address",
+   "save": true
+  },
+  "F27": {
+   "name": "WitnessAddress2",
+   "kind": "entry",
+   "label": "My phone number is: _____________________________",
+   "desc": "Witness's address, continued",
+   "save": true
+  },
+  "F28": {
+   "name": "WitnessPhone",
+   "kind": "entry",
+   "label": "My phone number is:",
+   "desc": "Witness's phone number",
+   "save": true
+  },
+  "F29": {
+   "name": "WitnessDate",
+   "kind": "entry",
+   "label": "My phone number is: _____________________________",
+   "desc": "Date of the witness signature",
+   "save": true
+  }
+ },
+ "skip": {},
+ "drop": [
+  "B1",
+  "B2"
+ ],
+ "notes": [],
+ "reviewed copy": "field naming\\Renounciation of Designated Beneficiary - Estates"
+}

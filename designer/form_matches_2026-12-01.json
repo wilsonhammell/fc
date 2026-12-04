@@ -1,0 +1,1016 @@
+[
+ {
+  "production name": "AFT Instructions - USD Originiating in United States",
+  "file": "AFT Instructions - USD Originiating in United States",
+  "folder": "AFT Instructions - USD Originiating in United States",
+  "root": "field naming 2026-12-01",
+  "match": "exact",
+  "score": 1.0,
+  "sheet": "Confirmed Forms(110)",
+  "row": 4,
+  "row name": "AFT Instructions - USD Originiating in United States",
+  "closest": "",
+  "config": {
+   "formName": "AFT Instructions - USD Originiating in United States",
+   "formId": "L_AFTUS",
+   "formDescription": "AFT Instructions - USD Originiating in United States",
+   "foCabinet": "Member Records",
+   "formMenuGroups": "Member Servicing",
+   "formType": "combined",
+   "productCodes": "usacct",
+   "postProcessing": false,
+   "adminQueue": false,
+   "supportServices": false
+  },
+  "buttons": {
+   "PrintButton": true
+  },
+  "notes": []
+ },
+ {
+  "production name": "Account Declaration Agreement - Estates",
+  "file": "Account Declaration Agreement - Estates",
+  "folder": "Account Declaration Agreement - Estates",
+  "root": "field naming 2026-12-01",
+  "match": "exact",
+  "score": 1.0,
+  "sheet": "Confirmed Forms(110)",
+  "row": 3,
+  "row name": "Account Declaration Agreement - Estates",
+  "closest": "",
+  "config": {
+   "formName": "Account Declaration Agreement - Estates",
+   "formId": "L_ACI",
+   "formDescription": "Estate Account Declaration Agreement",
+   "foCabinet": "Member Records",
+   "formMenuGroups": "Estates",
+   "formType": "person",
+   "productCodes": "Member",
+   "postProcessing": false,
+   "adminQueue": false,
+   "supportServices": false
+  },
+  "buttons": {
+   "PhoneAuthButton": true,
+   "DigitalSignatureButton": true,
+   "RemoteESignButton": true
+  },
+  "notes": []
+ },
+ {
+  "production name": "Bond of Indemnity - Estates",
+  "file": "Bond of Indemnity - Estates",
+  "folder": "Bond of Indemnity - Estates",
+  "root": "field naming 2026-12-01",
+  "match": "exact",
+  "score": 1.0,
+  "sheet": "Confirmed Forms(110)",
+  "row": 10,
+  "row name": "Bond of Indemnity - Estates",
+  "closest": "",
+  "config": {
+   "formName": "Bond of Indemnity - Estates",
+   "formId": "L_BOIE",
+   "formDescription": "Estate - Bond of Indemnity",
+   "foCabinet": "Member Records",
+   "formMenuGroups": "Estates",
+   "formType": "person",
+   "productCodes": "Member",
+   "postProcessing": false,
+   "adminQueue": false,
+   "supportServices": false
+  },
+  "buttons": {
+   "PhoneAuthButton": true,
+   "DigitalSignatureButton": true,
+   "RemoteESignButton": true
+  },
+  "notes": []
+ },
+ {
+  "production name": "Breach Letter",
+  "file": "Breach Letter",
+  "folder": "Breach Letter",
+  "root": "field naming 2026-12-01",
+  "match": "exact",
+  "score": 1.0,
+  "sheet": "Confirmed Forms(110)",
+  "row": 11,
+  "row name": "Breach Letter",
+  "closest": "",
+  "config": {
+   "formName": "Breach Letter",
+   "formId": "L_BL",
+   "formDescription": "Breach Letter",
+   "foCabinet": "Lending",
+   "formMenuGroups": "Business Lending",
+   "formType": "org",
+   "productCodes": "Member",
+   "postProcessing": false,
+   "adminQueue": false,
+   "supportServices": false
+  },
+  "buttons": {
+   "PhoneAuthButton": true,
+   "DigitalSignatureButton": true,
+   "RemoteESignButton": true,
+   "SaveButton": true
+  },
+  "notes": []
+ },
+ {
+  "production name": "Collabria Acknowledgement of Guarantee - Business Visa - Cash      Security",
+  "file": "Collabria Acknowledgement of Guarantee - Business Visa - Cash      Security",
+  "folder": "Collabria Acknowledgement of Guarantee - Business Visa - Cash      Security",
+  "root": "field naming 2026-12-01",
+  "match": "exact",
+  "score": 1.0,
+  "sheet": "Confirmed Forms(110)",
+  "row": 12,
+  "row name": "Collabria Acknowledgement of Guarantee - Business Visa - Cash  Security",
+  "closest": "",
+  "config": {
+   "formName": "Collabria Acknowledgement of Guarantee - Business Visa - Cash  Security",
+   "formId": "L_CAGCS",
+   "formDescription": "Collabria Acknowledgement of Guarantee - Business Visa - Cash Security",
+   "foCabinet": "Member Records",
+   "formMenuGroups": "Member Servicing",
+   "formType": "org",
+   "productCodes": "Member",
+   "postProcessing": false,
+   "adminQueue": false,
+   "supportServices": false
+  },
+  "buttons": {
+   "PhoneAuthButton": true,
+   "DigitalSignatureButton": true,
+   "RemoteESignButton": true
+  },
+  "notes": []
+ },
+ {
+  "production name": "Collabria Acknowledgement of Guarantee - Business Visa - Existing     Security",
+  "file": "Collabria Acknowledgement of Guarantee - Business Visa - Existing     Security",
+  "folder": "Collabria Acknowledgement of Guarantee - Business Visa - Existing     Security",
+  "root": "field naming 2026-12-01",
+  "match": "exact",
+  "score": 1.0,
+  "sheet": "Confirmed Forms(110)",
+  "row": 13,
+  "row name": "Collabria Acknowledgement of Guarantee - Business Visa - Existing Security",
+  "closest": "",
+  "config": {
+   "formName": "Collabria Acknowledgement of Guarantee - Business Visa - Existing Security",
+   "formId": "L_CAGES",
+   "formDescription": "Collabria Acknowledgement of Guarantee - Business Visa - Existing Security",
+   "foCabinet": "Member Records",
+   "formMenuGroups": "Member Servicing",
+   "formType": "org",
+   "productCodes": "Member",
+   "postProcessing": false,
+   "adminQueue": false,
+   "supportServices": false
+  },
+  "buttons": {
+   "PhoneAuthButton": true,
+   "DigitalSignatureButton": true,
+   "RemoteESignButton": true
+  },
+  "notes": []
+ },
+ {
+  "production name": "Collabria Acknowledgement of Guarantee - Personal Mastercard",
+  "file": "Collabria Acknowledgement of Guarantee - Personal Mastercard",
+  "folder": "Collabria Acknowledgement of Guarantee - Personal Mastercard",
+  "root": "field naming 2026-12-01",
+  "match": "exact",
+  "score": 1.0,
+  "sheet": "Confirmed Forms(110)",
+  "row": 14,
+  "row name": "Collabria Acknowledgement of Guarantee - Personal Mastercard",
+  "closest": "",
+  "config": {
+   "formName": "Collabria Acknowledgement of Guarantee - Personal Mastercard",
+   "formId": "L_CAPM",
+   "formDescription": "Collabria Acknowledgement of Guarantee - Personal Mastercard",
+   "foCabinet": "Member Records",
+   "formMenuGroups": "Member Servicing",
+   "formType": "person",
+   "productCodes": "Member",
+   "postProcessing": false,
+   "adminQueue": false,
+   "supportServices": false
+  },
+  "buttons": {
+   "PhoneAuthButton": true,
+   "DigitalSignatureButton": true,
+   "RemoteESignButton": true
+  },
+  "notes": []
+ },
+ {
+  "production name": "Collabria Acknowledgement of Guarantee - Personal Visa",
+  "file": "Collabria Acknowledgement of Guarantee - Personal Visa",
+  "folder": "Collabria Acknowledgement of Guarantee - Personal Visa",
+  "root": "field naming 2026-12-01",
+  "match": "exact",
+  "score": 1.0,
+  "sheet": "Confirmed Forms(110)",
+  "row": 15,
+  "row name": "Collabria Acknowledgement of Guarantee - Personal Visa",
+  "closest": "",
+  "config": {
+   "formName": "Collabria Acknowledgement of Guarantee - Personal Visa",
+   "formId": "L_CAPV",
+   "formDescription": "Collabria Acknowledgement of Guarantee - Personal Visa",
+   "foCabinet": "Member Records",
+   "formMenuGroups": "Member Servicing",
+   "formType": "person",
+   "productCodes": "Member",
+   "postProcessing": false,
+   "adminQueue": false,
+   "supportServices": false
+  },
+  "buttons": {
+   "PhoneAuthButton": true,
+   "DigitalSignatureButton": true,
+   "RemoteESignButton": true
+  },
+  "notes": []
+ },
+ {
+  "production name": "Commercial Online Banking Agreement",
+  "file": "Commercial Online Banking Agreement",
+  "folder": "Commercial Online Banking Agreement",
+  "root": "field naming 2026-12-01",
+  "match": "exact",
+  "score": 1.0,
+  "sheet": "Confirmed Forms(110)",
+  "row": 17,
+  "row name": "Commercial Online Banking Agreement",
+  "closest": "",
+  "config": {
+   "formName": "Commercial Online Banking Agreement",
+   "formId": "L_COBA",
+   "formDescription": "Commercial Online Banking Agreement",
+   "foCabinet": "Member Records",
+   "formMenuGroups": "Member Servicing",
+   "formType": "org",
+   "productCodes": "Member",
+   "postProcessing": false,
+   "adminQueue": false,
+   "supportServices": false
+  },
+  "buttons": {
+   "PhoneAuthButton": true,
+   "DigitalSignatureButton": true,
+   "RemoteESignButton": true
+  },
+  "notes": []
+ },
+ {
+  "production name": "Consolidated Designated Trust Account Agreement",
+  "file": "Consolidated Designated Trust Account Agreement",
+  "folder": "Consolidated Designated Trust Account Agreement",
+  "root": "field naming 2026-12-01",
+  "match": "exact",
+  "score": 1.0,
+  "sheet": "Confirmed Forms(110)",
+  "row": 18,
+  "row name": "Consolidated Designated Trust Account Agreement",
+  "closest": "",
+  "config": {
+   "formName": "Consolidated Designated Trust Account Agreement",
+   "formId": "L_CDTAA",
+   "formDescription": "Consolidated Designated Trust Account Agreement",
+   "foCabinet": "Member Records",
+   "formMenuGroups": "Trusts",
+   "formType": "org",
+   "productCodes": "Member",
+   "postProcessing": false,
+   "adminQueue": false,
+   "supportServices": false
+  },
+  "buttons": {
+   "PhoneAuthButton": true,
+   "DigitalSignatureButton": true,
+   "RemoteESignButton": true
+  },
+  "notes": []
+ },
+ {
+  "production name": "Designated Beneficiary Declaration and Indemnification - Estates",
+  "file": "Designated Beneficiary Declaration and Indemnification - Estates",
+  "folder": "Designated Beneficiary Declaration and Indemnification - Estates",
+  "root": "field naming 2026-12-01",
+  "match": "exact",
+  "score": 1.0,
+  "sheet": "Confirmed Forms(110)",
+  "row": 19,
+  "row name": "Designated Beneficiary Declaration and Indemnification - Estates",
+  "closest": "",
+  "config": {
+   "formName": "Designated Beneficiary Declaration and Indemnification - Estates",
+   "formId": "L_DBDI",
+   "formDescription": "Est125-Designated Beneficiary Decl and Indemn",
+   "foCabinet": "Member Records",
+   "formMenuGroups": "Estates",
+   "formType": "person",
+   "productCodes": "Member",
+   "postProcessing": false,
+   "adminQueue": false,
+   "supportServices": false
+  },
+  "buttons": {
+   "PhoneAuthButton": true,
+   "DigitalSignatureButton": true,
+   "RemoteESignButton": true
+  },
+  "notes": []
+ },
+ {
+  "production name": "Designated Lottery Trust Account Agreement (Formal Organization or Corporation)",
+  "file": "Designated Lottery Trust Account Agreement (Formal Organization or Corporation)",
+  "folder": "Designated Lottery Trust Account Agreement (Formal Organization or Corporation)",
+  "root": "field naming 2026-12-01",
+  "match": "exact",
+  "score": 1.0,
+  "sheet": "Confirmed Forms(110)",
+  "row": 20,
+  "row name": "Designated Lottery Trust Account Agreement (Formal Organization or Corporation)",
+  "closest": "",
+  "config": {
+   "formName": "Designated Lottery Trust Account Agreement (Formal Organization or Corporation)",
+   "formId": "L_DLTAAF",
+   "formDescription": "Designated Lottery Trust Account Agreement (Formal Organization or Corporation)",
+   "foCabinet": "Member Records",
+   "formMenuGroups": "Trusts",
+   "formType": "org",
+   "productCodes": "Member",
+   "postProcessing": false,
+   "adminQueue": false,
+   "supportServices": false
+  },
+  "buttons": {
+   "PhoneAuthButton": true,
+   "DigitalSignatureButton": true,
+   "RemoteESignButton": true
+  },
+  "notes": []
+ },
+ {
+  "production name": "Designated Lottery Trust Account Agreement (Informal Organization)",
+  "file": "Designated Lottery Trust Account Agreement (Informal Organization)",
+  "folder": "Designated Lottery Trust Account Agreement (Informal Organization)",
+  "root": "field naming 2026-12-01",
+  "match": "exact",
+  "score": 1.0,
+  "sheet": "Confirmed Forms(110)",
+  "row": 21,
+  "row name": "Designated Lottery Trust Account Agreement (Informal Organization)",
+  "closest": "",
+  "config": {
+   "formName": "Designated Lottery Trust Account Agreement (Informal Organization)",
+   "formId": "L_DLTAAI",
+   "formDescription": "Designated Lottery Trust Account Agreement (Informal Organization)",
+   "foCabinet": "Member Records",
+   "formMenuGroups": "Trusts",
+   "formType": "org",
+   "productCodes": "Member",
+   "postProcessing": false,
+   "adminQueue": false,
+   "supportServices": false
+  },
+  "buttons": {
+   "PhoneAuthButton": true,
+   "DigitalSignatureButton": true,
+   "RemoteESignButton": true
+  },
+  "notes": []
+ },
+ {
+  "production name": "Direction of Hatching Egg & Chicken Quota",
+  "file": "Direction of Hatching Egg & Chicken Quota",
+  "folder": "Direction of Hatching Egg & Chicken Quota",
+  "root": "field naming 2026-12-01",
+  "match": "exact",
+  "score": 1.0,
+  "sheet": "Confirmed Forms(110)",
+  "row": 24,
+  "row name": "Direction of Hatching Egg & Chicken Quota",
+  "closest": "",
+  "config": {
+   "formName": "Direction of Hatching Egg & Chicken Quota",
+   "formId": "L_DHECQ",
+   "formDescription": "Direction of Hatching Egg & Chicken Quota",
+   "foCabinet": "Lending",
+   "formMenuGroups": "Security",
+   "formType": "org",
+   "productCodes": "Member",
+   "postProcessing": false,
+   "adminQueue": false,
+   "supportServices": false
+  },
+  "buttons": {
+   "SaveButton": true
+  },
+  "notes": []
+ },
+ {
+  "production name": "Disclosure Letter - Pre Approved Loan Extension - Business",
+  "file": "Disclosure Letter - Pre Approved Loan Extension - Business",
+  "folder": "Disclosure Letter - Pre Approved Loan Extension - Business",
+  "root": "field naming 2026-12-01",
+  "match": "exact",
+  "score": 1.0,
+  "sheet": "Confirmed Forms(110)",
+  "row": 28,
+  "row name": "Disclosure Letter - Pre Approved Loan Extension - Business",
+  "closest": "",
+  "config": {
+   "formName": "Disclosure Letter - Pre Approved Loan Extension - Business",
+   "formId": "L_DLPALB",
+   "formDescription": "Disclosure Letter - Pre Approved Loan Extension - Business",
+   "foCabinet": "Lending",
+   "formMenuGroups": "Business Lending",
+   "formType": "org",
+   "productCodes": "loan, LOC, mortgage, curacct, special",
+   "postProcessing": false,
+   "adminQueue": false,
+   "supportServices": false
+  },
+  "buttons": {
+   "PhoneAuthButton": true,
+   "DigitalSignatureButton": true,
+   "RemoteESignButton": true,
+   "SaveButton": true
+  },
+  "notes": []
+ },
+ {
+  "production name": "Disclosure letter - Business",
+  "file": "Disclosure letter - Business",
+  "folder": "Disclosure letter - Business",
+  "root": "field naming 2026-12-01",
+  "match": "exact",
+  "score": 1.0,
+  "sheet": "Confirmed Forms(110)",
+  "row": 27,
+  "row name": "Disclosure letter - Business",
+  "closest": "",
+  "config": {
+   "formName": "Disclosure letter - Business",
+   "formId": "L_DLB",
+   "formDescription": "Disclosure Letter - Business",
+   "foCabinet": "Lending",
+   "formMenuGroups": "Business Lending",
+   "formType": "org",
+   "productCodes": "loan,mortgage, curract, special",
+   "postProcessing": false,
+   "adminQueue": false,
+   "supportServices": false
+  },
+  "buttons": {
+   "PhoneAuthButton": true,
+   "DigitalSignatureButton": true,
+   "RemoteESignButton": true,
+   "SaveButton": true
+  },
+  "notes": []
+ },
+ {
+  "production name": "Donation Account Agreement",
+  "file": "Donation Account Agreement",
+  "folder": "Donation Account Agreement",
+  "root": "field naming 2026-12-01",
+  "match": "exact",
+  "score": 1.0,
+  "sheet": "Confirmed Forms(110)",
+  "row": 29,
+  "row name": "Donation Account Agreement",
+  "closest": "",
+  "config": {
+   "formName": "Donation Account Agreement",
+   "formId": "L_DAA",
+   "formDescription": "Donation Account Agreement",
+   "foCabinet": "Member Records",
+   "formMenuGroups": "Trusts",
+   "formType": "person",
+   "productCodes": "Member",
+   "postProcessing": false,
+   "adminQueue": false,
+   "supportServices": false
+  },
+  "buttons": {
+   "PhoneAuthButton": true,
+   "DigitalSignatureButton": true,
+   "RemoteESignButton": true
+  },
+  "notes": []
+ },
+ {
+  "production name": "Enterprise Authority Change Request",
+  "file": "Enterprise Authority Change Request",
+  "folder": "Enterprise Authority Change Request",
+  "root": "field naming 2026-12-01",
+  "match": "exact",
+  "score": 1.0,
+  "sheet": "Confirmed Forms(110)",
+  "row": 30,
+  "row name": "Enterprise Authority Change Request",
+  "closest": "",
+  "config": {
+   "formName": "Enterprise Authority Change Request",
+   "formId": "L_EACR",
+   "formDescription": "Enterprise Authority Change Request",
+   "foCabinet": "Member Records",
+   "formMenuGroups": "Member Servicing",
+   "formType": "org",
+   "postProcessing": false,
+   "adminQueue": false,
+   "supportServices": false
+  },
+  "buttons": {
+   "PhoneAuthButton": true,
+   "DigitalSignatureButton": true,
+   "RemoteESignButton": true
+  },
+  "notes": []
+ },
+ {
+  "production name": "Formal Trust Acknowledgement Form",
+  "file": "Formal Trust Acknowledgement Form",
+  "folder": "Formal Trust Acknowledgement Form",
+  "root": "field naming 2026-12-01",
+  "match": "exact",
+  "score": 1.0,
+  "sheet": "Confirmed Forms(110)",
+  "row": 37,
+  "row name": "Formal Trust Acknowledgement Form",
+  "closest": "",
+  "config": {
+   "formName": "Formal Trust Acknowledgement Form",
+   "formId": "L_FTAF",
+   "formDescription": "Formal Trust Acknowledgement Form",
+   "foCabinet": "Member Records",
+   "formMenuGroups": "Trusts",
+   "formType": "combined",
+   "productCodes": "Member",
+   "postProcessing": false,
+   "adminQueue": false,
+   "supportServices": false
+  },
+  "buttons": {
+   "PhoneAuthButton": true,
+   "DigitalSignatureButton": true,
+   "RemoteESignButton": true
+  },
+  "notes": []
+ },
+ {
+  "production name": "Funeral Home Guaranteed Investment Certificate",
+  "file": "Funeral Home Guaranteed Investment Certificate",
+  "folder": "Funeral Home Guaranteed Investment Certificate",
+  "root": "field naming 2026-12-01",
+  "match": "exact",
+  "score": 1.0,
+  "sheet": "Confirmed Forms(110)",
+  "row": 38,
+  "row name": "Funeral Home Guaranteed Investment Certificate",
+  "closest": "",
+  "config": {
+   "formName": "Funeral Home Guaranteed Investment Certificate",
+   "formId": "L_FHGIC",
+   "formDescription": "Funeral Home Guaranteed Investment Certificate",
+   "foCabinet": "Investments",
+   "formMenuGroups": "Wealth",
+   "formType": "org",
+   "productCodes": "GIC,TD",
+   "postProcessing": false,
+   "adminQueue": false,
+   "supportServices": false
+  },
+  "buttons": {
+   "PrintButton": true
+  },
+  "notes": []
+ },
+ {
+  "production name": "Guarantee",
+  "file": "Guarantee",
+  "folder": "Guarantee",
+  "root": "field naming 2026-12-01",
+  "match": "exact",
+  "score": 1.0,
+  "sheet": "Confirmed Forms(110)",
+  "row": 39,
+  "row name": "Guarantee",
+  "closest": "",
+  "config": {
+   "formName": "Guarantee",
+   "formId": "L_GUA",
+   "formDescription": "Guarantee",
+   "foCabinet": "Lending",
+   "formMenuGroups": "Personal Lending and Business Lending",
+   "formType": "combined",
+   "productCodes": "Member",
+   "postProcessing": false,
+   "adminQueue": false,
+   "supportServices": false
+  },
+  "buttons": {
+   "PhoneAuthButton": true,
+   "DigitalSignatureButton": true,
+   "RemoteESignButton": true,
+   "SaveButton": true
+  },
+  "notes": []
+ },
+ {
+  "production name": "Guaranteed Investment Certificate",
+  "file": "Guaranteed Investment Certificate",
+  "folder": "Guaranteed Investment Certificate",
+  "root": "field naming 2026-12-01",
+  "match": "exact",
+  "score": 1.0,
+  "sheet": "Confirmed Forms(110)",
+  "row": 40,
+  "row name": "Guaranteed Investment Certificate",
+  "closest": "",
+  "config": {
+   "formName": "Guaranteed Investment Certificate",
+   "formId": "L_GIC",
+   "formDescription": "Guaranteed Investment Certificate Authorization",
+   "foCabinet": "Investments",
+   "formMenuGroups": "Wealth (all folders except shares)",
+   "formType": "combined",
+   "productCodes": "FHS, GIC, RIF, RSP, TD, , TFS",
+   "postProcessing": false,
+   "adminQueue": false,
+   "supportServices": false
+  },
+  "buttons": {
+   "PrintButton": true
+  },
+  "notes": []
+ },
+ {
+  "production name": "Hypothecation Agreement - Bonds",
+  "file": "Hypothecation Agreement - Bonds",
+  "folder": "Hypothecation Agreement - Bonds",
+  "root": "field naming 2026-12-01",
+  "match": "exact",
+  "score": 1.0,
+  "sheet": "Confirmed Forms(110)",
+  "row": 41,
+  "row name": "Hypothecation Agreement - Bonds",
+  "closest": "",
+  "config": {
+   "formName": "Hypothecation Agreement - Bonds",
+   "formId": "L_HAB",
+   "formDescription": "Hypothecation Agreement - Bonds",
+   "foCabinet": "Lending",
+   "formMenuGroups": "Security",
+   "formType": "combined",
+   "productCodes": "Member",
+   "postProcessing": false,
+   "adminQueue": false,
+   "supportServices": false
+  },
+  "buttons": {
+   "PhoneAuthButton": true,
+   "DigitalSignatureButton": true,
+   "RemoteESignButton": true,
+   "SaveButton": true
+  },
+  "notes": []
+ },
+ {
+  "production name": "Hypothecation Agreement - Mutual Funds",
+  "file": "Hypothecation Agreement - Mutual Funds",
+  "folder": "Hypothecation Agreement - Mutual Funds",
+  "root": "field naming 2026-12-01",
+  "match": "exact",
+  "score": 1.0,
+  "sheet": "Confirmed Forms(110)",
+  "row": 42,
+  "row name": "Hypothecation Agreement - Mutual Funds",
+  "closest": "",
+  "config": {
+   "formName": "Hypothecation Agreement - Mutual Funds",
+   "formId": "L_HAMF",
+   "formDescription": "Hypothecation Agreement - Mutual Funds",
+   "foCabinet": "Lending",
+   "formMenuGroups": "Security",
+   "formType": "combined",
+   "productCodes": "Member",
+   "postProcessing": false,
+   "adminQueue": false,
+   "supportServices": false
+  },
+  "buttons": {
+   "PhoneAuthButton": true,
+   "DigitalSignatureButton": true,
+   "RemoteESignButton": true,
+   "SaveButton": true
+  },
+  "notes": []
+ },
+ {
+  "production name": "Hypothecation Agreement - Stocks",
+  "file": "Hypothecation Agreement - Stocks",
+  "folder": "Hypothecation Agreement - Stocks",
+  "root": "field naming 2026-12-01",
+  "match": "exact",
+  "score": 1.0,
+  "sheet": "Confirmed Forms(110)",
+  "row": 43,
+  "row name": "Hypothecation Agreement - Stocks",
+  "closest": "",
+  "config": {
+   "formName": "Hypothecation Agreement - Stocks",
+   "formId": "L_HAMT",
+   "formDescription": "Hypothecation Agreement - Stocks",
+   "foCabinet": "Lending",
+   "formMenuGroups": "Security",
+   "formType": "combined",
+   "productCodes": "Member",
+   "postProcessing": false,
+   "adminQueue": false,
+   "supportServices": false
+  },
+  "buttons": {
+   "PhoneAuthButton": true,
+   "DigitalSignatureButton": true,
+   "RemoteESignButton": true,
+   "SaveButton": true
+  },
+  "notes": []
+ },
+ {
+  "production name": "Informal Trust Agreement",
+  "file": "Informal Trust Agreement",
+  "folder": "Informal Trust Agreement",
+  "root": "field naming 2026-12-01",
+  "match": "exact",
+  "score": 1.0,
+  "sheet": "Confirmed Forms(110)",
+  "row": 45,
+  "row name": "Informal Trust Agreement",
+  "closest": "",
+  "config": {
+   "formName": "Informal Trust Agreement",
+   "formId": "L_ITA",
+   "formDescription": "Informal Trust Agreement",
+   "foCabinet": "Member Records",
+   "formMenuGroups": "Trusts",
+   "formType": "person",
+   "productCodes": "Member",
+   "postProcessing": false,
+   "adminQueue": false,
+   "supportServices": false
+  },
+  "buttons": {
+   "PhoneAuthButton": true,
+   "DigitalSignatureButton": true,
+   "RemoteESignButton": true
+  },
+  "notes": []
+ },
+ {
+  "production name": "Investment and Profit Shares - Class I and P RRSP Application",
+  "file": "Investment and Profit Shares - Class I and P RRSP Application",
+  "folder": "Investment and Profit Shares - Class I and P RRSP Application",
+  "root": "field naming 2026-12-01",
+  "match": "exact",
+  "score": 1.0,
+  "sheet": "Confirmed Forms(110)",
+  "row": 46,
+  "row name": "Investment and Profit Shares - Class I and P RRSP Application",
+  "closest": "",
+  "config": {
+   "formName": "Investment and Profit Shares - Class I and P RRSP Application",
+   "formId": "L_CLIRRSP",
+   "formDescription": "Class I and P RRSP Application",
+   "foCabinet": "Investments",
+   "formMenuGroups": "Shares",
+   "formType": "person",
+   "productCodes": "Member",
+   "postProcessing": false,
+   "adminQueue": false,
+   "supportServices": false
+  },
+  "buttons": {
+   "PhoneAuthButton": true,
+   "DigitalSignatureButton": true,
+   "RemoteESignButton": true
+  },
+  "notes": []
+ },
+ {
+  "production name": "LIF Locking-in Agreement - ON",
+  "file": "LIF Locking-in Agreement - ON",
+  "folder": "LIF Locking-in Agreement - ON",
+  "root": "field naming 2026-12-01",
+  "match": "exact",
+  "score": 1.0,
+  "sheet": "Confirmed Forms(110)",
+  "row": 56,
+  "row name": "LIF Locking-in Agreement - ON",
+  "closest": "",
+  "config": {
+   "formName": "LIF Locking-in Agreement - ON",
+   "formId": "L_LIFON",
+   "formDescription": "LIF Locking-in Agreement - ON",
+   "foCabinet": "investments",
+   "formMenuGroups": "RIF",
+   "formType": "person",
+   "productCodes": "rrifvar , RIF",
+   "postProcessing": false,
+   "adminQueue": false,
+   "supportServices": false
+  },
+  "buttons": {
+   "PhoneAuthButton": true,
+   "DigitalSignatureButton": true,
+   "RemoteESignButton": true
+  },
+  "notes": []
+ },
+ {
+  "production name": "LIF Spousal Consent",
+  "file": "LIF Spousal Consent",
+  "folder": "LIF Spousal Consent",
+  "root": "field naming 2026-12-01",
+  "match": "exact",
+  "score": 1.0,
+  "sheet": "Confirmed Forms(110)",
+  "row": 57,
+  "row name": "LIF Spousal Consent",
+  "closest": "",
+  "config": {
+   "formName": "LIF Spousal Consent",
+   "formId": "L_LIFSC",
+   "formDescription": "LIF Spousal Consent",
+   "foCabinet": "investments",
+   "formMenuGroups": "RIF",
+   "formType": "person",
+   "productCodes": "rrifvar , RIF",
+   "postProcessing": false,
+   "adminQueue": false,
+   "supportServices": false
+  },
+  "buttons": {
+   "PhoneAuthButton": true,
+   "DigitalSignatureButton": true,
+   "RemoteESignButton": true
+  },
+  "notes": []
+ },
+ {
+  "production name": "LIRA Declaration No Spouse",
+  "file": "LIRA Declaration No Spouse",
+  "folder": "LIRA Declaration No Spouse",
+  "root": "field naming 2026-12-01",
+  "match": "exact",
+  "score": 1.0,
+  "sheet": "Confirmed Forms(110)",
+  "row": 59,
+  "row name": "LIRA Declaration No Spouse",
+  "closest": "",
+  "config": {
+   "formName": "LIRA Declaration No Spouse",
+   "formId": "L_LDNS",
+   "formDescription": "LIRA Declaration No Spouse",
+   "foCabinet": "Investments",
+   "formMenuGroups": "RRSP",
+   "formType": "person",
+   "productCodes": "rrspvar,RSP",
+   "postProcessing": false,
+   "adminQueue": false,
+   "supportServices": false
+  },
+  "buttons": {
+   "PhoneAuthButton": true,
+   "DigitalSignatureButton": true,
+   "RemoteESignButton": true
+  },
+  "notes": []
+ },
+ {
+  "production name": "LIRA Locking In Agreement - Fed",
+  "file": "LIRA Locking In Agreement - Fed",
+  "folder": "LIRA Locking In Agreement - Fed",
+  "root": "field naming 2026-12-01",
+  "match": "exact",
+  "score": 1.0,
+  "sheet": "Confirmed Forms(110)",
+  "row": 60,
+  "row name": "LIRA Locking In Agreement - Fed",
+  "closest": "",
+  "config": {
+   "formName": "LIRA Locking In Agreement - Fed",
+   "formId": "L_LIRAF",
+   "formDescription": "LIRA Locking In Agreement - Fed",
+   "foCabinet": "Investments",
+   "formMenuGroups": "RRSP",
+   "formType": "person",
+   "productCodes": "rrspvar , RSP",
+   "postProcessing": false,
+   "adminQueue": false,
+   "supportServices": false
+  },
+  "buttons": {
+   "PhoneAuthButton": true,
+   "DigitalSignatureButton": true,
+   "RemoteESignButton": true
+  },
+  "notes": []
+ },
+ {
+  "production name": "LIRA Locking In Agreement - ON",
+  "file": "LIRA Locking In Agreement - ON",
+  "folder": "LIRA Locking In Agreement - ON",
+  "root": "field naming 2026-12-01",
+  "match": "exact",
+  "score": 1.0,
+  "sheet": "Confirmed Forms(110)",
+  "row": 61,
+  "row name": "LIRA Locking In Agreement - ON",
+  "closest": "",
+  "config": {
+   "formName": "LIRA Locking In Agreement - ON",
+   "formId": "L_LIRAON",
+   "formDescription": "LIRA Locking In Agreement - ON",
+   "foCabinet": "Investments",
+   "formMenuGroups": "RRSP",
+   "formType": "person",
+   "productCodes": "rrspvar , RSP",
+   "postProcessing": false,
+   "adminQueue": false,
+   "supportServices": false
+  },
+  "buttons": {
+   "PhoneAuthButton": true,
+   "DigitalSignatureButton": true,
+   "RemoteESignButton": true
+  },
+  "notes": []
+ },
+ {
+  "production name": "Large Cash Deposit Form",
+  "file": "Large Cash Deposit Form",
+  "folder": "Large Cash Deposit Form",
+  "root": "field naming 2026-12-01",
+  "match": "exact",
+  "score": 1.0,
+  "sheet": "Confirmed Forms(110)",
+  "row": 55,
+  "row name": "Large Cash Deposit Form",
+  "closest": "",
+  "config": {
+   "formName": "Large Cash Deposit Form",
+   "formId": "L_LCD",
+   "formDescription": "Large Cash Deposit Form",
+   "foCabinet": "Member Records",
+   "formMenuGroups": "Member Servicing",
+   "formType": "combined",
+   "productCodes": "Member",
+   "postProcessing": false,
+   "adminQueue": false,
+   "supportServices": false
+  },
+  "buttons": {
+   "PrintButton": true
+  },
+  "notes": []
+ },
+ {
+  "production name": "Limited Power of Attorney",
+  "file": "Limited Power of Attorney",
+  "folder": "Limited Power of Attorney",
+  "root": "field naming 2026-12-01",
+  "match": "exact",
+  "score": 1.0,
+  "sheet": "Confirmed Forms(110)",
+  "row": 58,
+  "row name": "Limited Power of Attorney",
+  "closest": "",
+  "config": {
+   "formName": "Limited Power of Attorney",
+   "formId": "L_LPOA",
+   "formDescription": "Limited Power of Attorney",
+   "foCabinet": "Member Records",
+   "formMenuGroups": "Member Servicing",
+   "formType": "combined",
+   "productCodes": "Member",
+   "postProcessing": false,
+   "adminQueue": false,
+   "supportServices": false
+  },
+  "buttons": {
+   "PrintButton": true
+  },
+  "notes": []
+ }
+]

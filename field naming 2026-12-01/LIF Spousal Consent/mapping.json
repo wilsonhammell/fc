@@ -1,0 +1,117 @@
+{
+ "as_is": true,
+ "items": {
+  "B1": {
+   "name": "SPOUSE_FULL_NAME",
+   "kind": "db",
+   "label": "(Name of pension plan member/former member/annuitant of LIRA)",
+   "desc": "The pension plan member / annuitant of the LIRA"
+  },
+  "B2": {
+   "name": "PRIMARY_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "(Name of pension plan member/former member/annuitant of LIRA)",
+   "desc": "The pension plan member / annuitant of the LIRA"
+  },
+  "B3": {
+   "name": "SignedAtCity",
+   "kind": "entry",
+   "label": "Dated at",
+   "desc": "Dated at (city)",
+   "save": true
+  },
+  "B4": {
+   "name": "SignedAtProvince",
+   "kind": "entry",
+   "label": ", in the province of",
+   "desc": "in the province of",
+   "save": true
+  },
+  "B5": {
+   "name": "SignedDay",
+   "kind": "entry",
+   "label": ", this",
+   "desc": "this ___ day",
+   "save": true
+  },
+  "B6": {
+   "name": "SignedMonth",
+   "kind": "entry",
+   "label": "of",
+   "desc": "of ___ (month)",
+   "save": true
+  },
+  "B7": {
+   "name": "SpouseAddress",
+   "kind": "entry",
+   "label": "Address of Spouse:",
+   "desc": "Spouse's address - the DB list has only SPOUSE_FULL_NAME",
+   "save": true
+  },
+  "B8": {
+   "name": "Member1Signature",
+   "kind": "special",
+   "label": "Address of Spouse:",
+   "desc": "Spouse's address - the DB list has only SPOUSE_FULL_NAME",
+   "save": true
+  },
+  "B9": {
+   "name": "Member1Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "Signer 1 - the spouse giving consent. CHECK the spouse is in DNA's signer list, or this row is SPOUSE_FULL_NAME / a spouse signature"
+  },
+  "B10": {
+   "name": "Member1SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Signer 2 (the second signing row)"
+  },
+  "B11": {
+   "name": "REQUESTUSER",
+   "kind": "db",
+   "label": "Authorizing Staff Member",
+   "desc": "Authorizing staff member"
+  },
+  "B12": {
+   "name": "PRIMARY_SIGN_DATE",
+   "kind": "db",
+   "label": "Date",
+   "desc": "Signer 2 (the second signing row)"
+  }
+ },
+ "skip": {},
+ "drop": [],
+ "notes": [],
+ "reviewed copy": "field naming\\LIF Spousal Consent",
+ "add": [
+  {
+   "page": 0,
+   "rect": [
+    317.5,
+    191.5,
+    554.5,
+    203.6
+   ],
+   "name": "LIRAAdministratorName",
+   "kind": "entry",
+   "label": "who has requested a transfer of locked-in money from",
+   "desc": "Name of the pension plan or organization administering the LIRA",
+   "type": "text"
+  },
+  {
+   "page": 0,
+   "rect": [
+    225.2,
+    478.5,
+    257.4,
+    490.2
+   ],
+   "name": "SignedYear",
+   "kind": "entry",
+   "label": ", in the year",
+   "desc": "Year signed",
+   "type": "text"
+  }
+ ]
+}

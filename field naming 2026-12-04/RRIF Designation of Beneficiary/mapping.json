@@ -1,0 +1,440 @@
+{
+ "as_is": true,
+ "items": {
+  "F1": {
+   "name": "PRIMARY_BRANCH_NAME",
+   "kind": "db",
+   "label": "Branch:",
+   "desc": "Branch"
+  },
+  "F2": {
+   "name": "PRIMARY_MEMBER_NUMBER",
+   "kind": "db",
+   "label": "Member Number:",
+   "desc": "Member number"
+  },
+  "F3": {
+   "name": "RSP_ACCOUNT_CONTRACT",
+   "kind": "db",
+   "label": "Contract Number:",
+   "desc": "Contract number"
+  },
+  "F4": {
+   "name": "PRIMARY_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "I,",
+   "desc": "Spouse only: I, (the annuitant)"
+  },
+  "F5": {
+   "name": "PRIMARY_LEGAL_CTY",
+   "kind": "db",
+   "label": "of",
+   "desc": "The annuitant's city (of ___)"
+  },
+  "F6": {
+   "name": "SPOUSE_FULL_NAME",
+   "kind": "db",
+   "label": "contract referred to above, do hereby appoint my spouse/comm",
+   "desc": "The spouse / common-law partner appointed successor annuitant"
+  },
+  "F7": {
+   "name": "SPOUSE_MEMBER_NUMBER",
+   "kind": "candidate",
+   "label": "Account number",
+   "desc": "Spouse's account number"
+  },
+  "F8": {
+   "name": "PRIMARY_LEGAL_CTY",
+   "kind": "db",
+   "label": "of",
+   "desc": "The annuitant's city (of ___)"
+  },
+  "F9": {
+   "name": "Beneficiary1Name",
+   "kind": "entry",
+   "label": "Name",
+   "desc": "Beneficiary 1: name",
+   "save": true
+  },
+  "F10": {
+   "name": "Beneficiary1Account",
+   "kind": "entry",
+   "label": "Acct #",
+   "desc": "Beneficiary 1: account the designation is for",
+   "save": true,
+   "format": {
+    "category": "number",
+    "decimals": 0,
+    "separator": "none",
+    "currency": "none",
+    "parentheses": false,
+    "redText": false
+   },
+   "maxlen": 12
+  },
+  "F11": {
+   "name": "Beneficiary1Relationship",
+   "kind": "entry",
+   "label": "Relationship",
+   "desc": "Beneficiary 1: relationship to the holder",
+   "save": true
+  },
+  "F12": {
+   "name": "Beneficiary1DateOfBirth",
+   "kind": "entry",
+   "label": "DOB",
+   "desc": "Beneficiary 1: date of birth",
+   "save": true
+  },
+  "F13": {
+   "name": "Beneficiary1SIN",
+   "kind": "entry",
+   "label": "SIN",
+   "desc": "Beneficiary 1: SIN",
+   "save": true
+  },
+  "F14": {
+   "name": "Beneficiary1Percent",
+   "kind": "entry",
+   "label": "%",
+   "desc": "Beneficiary 1: share, %",
+   "custom": "Required, and the primary beneficiaries' shares (Beneficiary1-3Percent) must add up to 100"
+  },
+  "F15": {
+   "name": "Beneficiary2Name",
+   "kind": "entry",
+   "label": "Name",
+   "desc": "Beneficiary 2: name",
+   "custom": "Row Beneficiary2: all or nothing - required when any of Beneficiary2Name, Beneficiary2Account, Beneficiary2DateOfBirth, Beneficiary2Relationship, Beneficiary2SIN, Beneficiary2Percent is filled in"
+  },
+  "F16": {
+   "name": "Beneficiary2Account",
+   "kind": "entry",
+   "label": "Acct #",
+   "desc": "Beneficiary 2: account the designation is for",
+   "custom": "Row Beneficiary2: all or nothing - required when any of Beneficiary2Name, Beneficiary2Account, Beneficiary2DateOfBirth, Beneficiary2Relationship, Beneficiary2SIN, Beneficiary2Percent is filled in",
+   "format": {
+    "category": "number",
+    "decimals": 0,
+    "separator": "none",
+    "currency": "none",
+    "parentheses": false,
+    "redText": false
+   },
+   "maxlen": 12
+  },
+  "F17": {
+   "name": "Beneficiary2Relationship",
+   "kind": "entry",
+   "label": "Relationship",
+   "desc": "Beneficiary 2: relationship to the holder",
+   "custom": "Row Beneficiary2: all or nothing - required when any of Beneficiary2Name, Beneficiary2Account, Beneficiary2DateOfBirth, Beneficiary2Relationship, Beneficiary2SIN, Beneficiary2Percent is filled in"
+  },
+  "F18": {
+   "name": "Beneficiary2DateOfBirth",
+   "kind": "entry",
+   "label": "DOB",
+   "desc": "Beneficiary 2: date of birth",
+   "custom": "Row Beneficiary2: all or nothing - required when any of Beneficiary2Name, Beneficiary2Account, Beneficiary2DateOfBirth, Beneficiary2Relationship, Beneficiary2SIN, Beneficiary2Percent is filled in"
+  },
+  "F19": {
+   "name": "Beneficiary2SIN",
+   "kind": "entry",
+   "label": "SIN",
+   "desc": "Beneficiary 2: SIN",
+   "custom": "Row Beneficiary2: all or nothing - required when any of Beneficiary2Name, Beneficiary2Account, Beneficiary2DateOfBirth, Beneficiary2Relationship, Beneficiary2SIN, Beneficiary2Percent is filled in"
+  },
+  "F20": {
+   "name": "Beneficiary2Percent",
+   "kind": "entry",
+   "label": "%",
+   "desc": "Beneficiary 2: share, %",
+   "custom": "Row Beneficiary2: all or nothing - required when any of Beneficiary2Name, Beneficiary2Account, Beneficiary2DateOfBirth, Beneficiary2Relationship, Beneficiary2SIN, Beneficiary2Percent is filled in"
+  },
+  "F21": {
+   "name": "Beneficiary3Name",
+   "kind": "entry",
+   "label": "Name",
+   "desc": "Beneficiary 3: name",
+   "custom": "Row Beneficiary3: all or nothing - required when any of Beneficiary3Name, Beneficiary3Account, Beneficiary3DateOfBirth, Beneficiary3Relationship, Beneficiary3SIN, Beneficiary3Percent is filled in"
+  },
+  "F22": {
+   "name": "Beneficiary3Account",
+   "kind": "entry",
+   "label": "Acct #",
+   "desc": "Beneficiary 3: account the designation is for",
+   "custom": "Row Beneficiary3: all or nothing - required when any of Beneficiary3Name, Beneficiary3Account, Beneficiary3DateOfBirth, Beneficiary3Relationship, Beneficiary3SIN, Beneficiary3Percent is filled in",
+   "format": {
+    "category": "number",
+    "decimals": 0,
+    "separator": "none",
+    "currency": "none",
+    "parentheses": false,
+    "redText": false
+   },
+   "maxlen": 12
+  },
+  "F23": {
+   "name": "Beneficiary3Relationship",
+   "kind": "entry",
+   "label": "Relationship",
+   "desc": "Beneficiary 3: relationship to the holder",
+   "custom": "Row Beneficiary3: all or nothing - required when any of Beneficiary3Name, Beneficiary3Account, Beneficiary3DateOfBirth, Beneficiary3Relationship, Beneficiary3SIN, Beneficiary3Percent is filled in"
+  },
+  "F24": {
+   "name": "Beneficiary3DateOfBirth",
+   "kind": "entry",
+   "label": "DOB",
+   "desc": "Beneficiary 3: date of birth",
+   "custom": "Row Beneficiary3: all or nothing - required when any of Beneficiary3Name, Beneficiary3Account, Beneficiary3DateOfBirth, Beneficiary3Relationship, Beneficiary3SIN, Beneficiary3Percent is filled in"
+  },
+  "F25": {
+   "name": "Beneficiary3SIN",
+   "kind": "entry",
+   "label": "SIN",
+   "desc": "Beneficiary 3: SIN",
+   "custom": "Row Beneficiary3: all or nothing - required when any of Beneficiary3Name, Beneficiary3Account, Beneficiary3DateOfBirth, Beneficiary3Relationship, Beneficiary3SIN, Beneficiary3Percent is filled in"
+  },
+  "F26": {
+   "name": "Beneficiary3Percent",
+   "kind": "entry",
+   "label": "%",
+   "desc": "Beneficiary 3: share, %",
+   "custom": "Row Beneficiary3: all or nothing - required when any of Beneficiary3Name, Beneficiary3Account, Beneficiary3DateOfBirth, Beneficiary3Relationship, Beneficiary3SIN, Beneficiary3Percent is filled in"
+  },
+  "F27": {
+   "name": "AlternateBeneficiary1Name",
+   "kind": "entry",
+   "label": "Name",
+   "desc": "Alternate beneficiary 1: name",
+   "custom": "Row AlternateBeneficiary1: all or nothing - required when any of AlternateBeneficiary1Name, AlternateBeneficiary1Account, AlternateBeneficiary1DateOfBirth, AlternateBeneficiary1Relationship, AlternateBeneficiary1SIN, AlternateBeneficiary1Percent is filled in"
+  },
+  "F28": {
+   "name": "AlternateBeneficiary1Account",
+   "kind": "entry",
+   "label": "Acct #",
+   "desc": "Alternate beneficiary 1: account the designation is for",
+   "custom": "Row AlternateBeneficiary1: all or nothing - required when any of AlternateBeneficiary1Name, AlternateBeneficiary1Account, AlternateBeneficiary1DateOfBirth, AlternateBeneficiary1Relationship, AlternateBeneficiary1SIN, AlternateBeneficiary1Percent is filled in",
+   "format": {
+    "category": "number",
+    "decimals": 0,
+    "separator": "none",
+    "currency": "none",
+    "parentheses": false,
+    "redText": false
+   },
+   "maxlen": 12
+  },
+  "F29": {
+   "name": "AlternateBeneficiary1Relationship",
+   "kind": "entry",
+   "label": "Relationship",
+   "desc": "Alternate beneficiary 1: relationship to the holder",
+   "custom": "Row AlternateBeneficiary1: all or nothing - required when any of AlternateBeneficiary1Name, AlternateBeneficiary1Account, AlternateBeneficiary1DateOfBirth, AlternateBeneficiary1Relationship, AlternateBeneficiary1SIN, AlternateBeneficiary1Percent is filled in"
+  },
+  "F30": {
+   "name": "AlternateBeneficiary1DateOfBirth",
+   "kind": "entry",
+   "label": "DOB",
+   "desc": "Alternate beneficiary 1: date of birth",
+   "custom": "Row AlternateBeneficiary1: all or nothing - required when any of AlternateBeneficiary1Name, AlternateBeneficiary1Account, AlternateBeneficiary1DateOfBirth, AlternateBeneficiary1Relationship, AlternateBeneficiary1SIN, AlternateBeneficiary1Percent is filled in"
+  },
+  "F31": {
+   "name": "AlternateBeneficiary1SIN",
+   "kind": "entry",
+   "label": "SIN",
+   "desc": "Alternate beneficiary 1: SIN",
+   "custom": "Row AlternateBeneficiary1: all or nothing - required when any of AlternateBeneficiary1Name, AlternateBeneficiary1Account, AlternateBeneficiary1DateOfBirth, AlternateBeneficiary1Relationship, AlternateBeneficiary1SIN, AlternateBeneficiary1Percent is filled in"
+  },
+  "F32": {
+   "name": "AlternateBeneficiary1Percent",
+   "kind": "entry",
+   "label": "%",
+   "desc": "Alternate beneficiary 1: share, %",
+   "custom": "Row AlternateBeneficiary1: all or nothing; and the alternates' shares must add up to 100 when any alternate is named"
+  },
+  "F33": {
+   "name": "AlternateBeneficiary2Name",
+   "kind": "entry",
+   "label": "Name",
+   "desc": "Alternate beneficiary 2: name",
+   "custom": "Row AlternateBeneficiary2: all or nothing - required when any of AlternateBeneficiary2Name, AlternateBeneficiary2Account, AlternateBeneficiary2DateOfBirth, AlternateBeneficiary2Relationship, AlternateBeneficiary2SIN, AlternateBeneficiary2Percent is filled in"
+  },
+  "F34": {
+   "name": "AlternateBeneficiary2Account",
+   "kind": "entry",
+   "label": "Acct #",
+   "desc": "Alternate beneficiary 2: account the designation is for",
+   "custom": "Row AlternateBeneficiary2: all or nothing - required when any of AlternateBeneficiary2Name, AlternateBeneficiary2Account, AlternateBeneficiary2DateOfBirth, AlternateBeneficiary2Relationship, AlternateBeneficiary2SIN, AlternateBeneficiary2Percent is filled in",
+   "format": {
+    "category": "number",
+    "decimals": 0,
+    "separator": "none",
+    "currency": "none",
+    "parentheses": false,
+    "redText": false
+   },
+   "maxlen": 12
+  },
+  "F35": {
+   "name": "AlternateBeneficiary2Relationship",
+   "kind": "entry",
+   "label": "Relationship",
+   "desc": "Alternate beneficiary 2: relationship to the holder",
+   "custom": "Row AlternateBeneficiary2: all or nothing - required when any of AlternateBeneficiary2Name, AlternateBeneficiary2Account, AlternateBeneficiary2DateOfBirth, AlternateBeneficiary2Relationship, AlternateBeneficiary2SIN, AlternateBeneficiary2Percent is filled in"
+  },
+  "F36": {
+   "name": "AlternateBeneficiary2DateOfBirth",
+   "kind": "entry",
+   "label": "DOB",
+   "desc": "Alternate beneficiary 2: date of birth",
+   "custom": "Row AlternateBeneficiary2: all or nothing - required when any of AlternateBeneficiary2Name, AlternateBeneficiary2Account, AlternateBeneficiary2DateOfBirth, AlternateBeneficiary2Relationship, AlternateBeneficiary2SIN, AlternateBeneficiary2Percent is filled in"
+  },
+  "F37": {
+   "name": "AlternateBeneficiary2SIN",
+   "kind": "entry",
+   "label": "SIN",
+   "desc": "Alternate beneficiary 2: SIN",
+   "custom": "Row AlternateBeneficiary2: all or nothing - required when any of AlternateBeneficiary2Name, AlternateBeneficiary2Account, AlternateBeneficiary2DateOfBirth, AlternateBeneficiary2Relationship, AlternateBeneficiary2SIN, AlternateBeneficiary2Percent is filled in"
+  },
+  "F38": {
+   "name": "AlternateBeneficiary2Percent",
+   "kind": "entry",
+   "label": "%",
+   "desc": "Alternate beneficiary 2: share, %",
+   "custom": "Row AlternateBeneficiary2: all or nothing - required when any of AlternateBeneficiary2Name, AlternateBeneficiary2Account, AlternateBeneficiary2DateOfBirth, AlternateBeneficiary2Relationship, AlternateBeneficiary2SIN, AlternateBeneficiary2Percent is filled in"
+  },
+  "F39": {
+   "name": "AlternateBeneficiary3Name",
+   "kind": "entry",
+   "label": "Name",
+   "desc": "Alternate beneficiary 3: name",
+   "custom": "Row AlternateBeneficiary3: all or nothing - required when any of AlternateBeneficiary3Name, AlternateBeneficiary3Account, AlternateBeneficiary3DateOfBirth, AlternateBeneficiary3Relationship, AlternateBeneficiary3SIN, AlternateBeneficiary3Percent is filled in"
+  },
+  "F40": {
+   "name": "AlternateBeneficiary3Account",
+   "kind": "entry",
+   "label": "Acct #",
+   "desc": "Alternate beneficiary 3: account the designation is for",
+   "custom": "Row AlternateBeneficiary3: all or nothing - required when any of AlternateBeneficiary3Name, AlternateBeneficiary3Account, AlternateBeneficiary3DateOfBirth, AlternateBeneficiary3Relationship, AlternateBeneficiary3SIN, AlternateBeneficiary3Percent is filled in",
+   "format": {
+    "category": "number",
+    "decimals": 0,
+    "separator": "none",
+    "currency": "none",
+    "parentheses": false,
+    "redText": false
+   },
+   "maxlen": 12
+  },
+  "F41": {
+   "name": "AlternateBeneficiary3Relationship",
+   "kind": "entry",
+   "label": "Relationship",
+   "desc": "Alternate beneficiary 3: relationship to the holder",
+   "custom": "Row AlternateBeneficiary3: all or nothing - required when any of AlternateBeneficiary3Name, AlternateBeneficiary3Account, AlternateBeneficiary3DateOfBirth, AlternateBeneficiary3Relationship, AlternateBeneficiary3SIN, AlternateBeneficiary3Percent is filled in"
+  },
+  "F42": {
+   "name": "AlternateBeneficiary3DateOfBirth",
+   "kind": "entry",
+   "label": "DOB",
+   "desc": "Alternate beneficiary 3: date of birth",
+   "custom": "Row AlternateBeneficiary3: all or nothing - required when any of AlternateBeneficiary3Name, AlternateBeneficiary3Account, AlternateBeneficiary3DateOfBirth, AlternateBeneficiary3Relationship, AlternateBeneficiary3SIN, AlternateBeneficiary3Percent is filled in"
+  },
+  "F43": {
+   "name": "AlternateBeneficiary3SIN",
+   "kind": "entry",
+   "label": "SIN",
+   "desc": "Alternate beneficiary 3: SIN",
+   "custom": "Row AlternateBeneficiary3: all or nothing - required when any of AlternateBeneficiary3Name, AlternateBeneficiary3Account, AlternateBeneficiary3DateOfBirth, AlternateBeneficiary3Relationship, AlternateBeneficiary3SIN, AlternateBeneficiary3Percent is filled in"
+  },
+  "F44": {
+   "name": "AlternateBeneficiary3Percent",
+   "kind": "entry",
+   "label": "%",
+   "desc": "Alternate beneficiary 3: share, %",
+   "custom": "Row AlternateBeneficiary3: all or nothing - required when any of AlternateBeneficiary3Name, AlternateBeneficiary3Account, AlternateBeneficiary3DateOfBirth, AlternateBeneficiary3Relationship, AlternateBeneficiary3SIN, AlternateBeneficiary3Percent is filled in"
+  },
+  "F45": {
+   "name": "SignedAtCity",
+   "kind": "entry",
+   "label": "Dated at",
+   "desc": "Dated at (place), Ontario",
+   "save": true
+  },
+  "F46": {
+   "name": "PRIMARY_SIGN_DATE",
+   "kind": "db",
+   "label": ", in the Province of Ontario, on",
+   "desc": "Date signed"
+  },
+  "F47": {
+   "name": "REQUESTUSER",
+   "kind": "db",
+   "label": "Authorizing Staff Member or Commissioner for Oaths/Notary Pu",
+   "desc": "Authorizing staff member or commissioner"
+  },
+  "F48": {
+   "name": "Member1Signature",
+   "kind": "special",
+   "label": "Annuitant’s Signature",
+   "desc": "Annuitant's signature"
+  },
+  "F49": {
+   "name": "PRIMARY_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "Annuitant’s Name (Surname first and at least one Given Name)",
+   "desc": "Annuitant's name"
+  },
+  "F50": {
+   "name": "PRIMARY_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "I,",
+   "desc": "Primary beneficiary: I, (the annuitant)"
+  }
+ },
+ "skip": {},
+ "drop": [
+  "B1",
+  "B2"
+ ],
+ "notes": [
+  "This version kept the business's own field names (Branch_Name, DOB_2, SIN_4...); every field renamed to the reviewed copy's names and rules, row by row.",
+  "The New / Change Designation boxes are pictures with no field: a pick-one Designation put over them."
+ ],
+ "reviewed copy": "field naming\\RRIF Designation of Beneficiary",
+ "add": [
+  {
+   "page": 0,
+   "rect": [
+    93,
+    127,
+    104,
+    138
+   ],
+   "name": "Designation",
+   "option": "New",
+   "label": "",
+   "desc": "Tick: new designation",
+   "type": "checkbox",
+   "save": true,
+   "kind": "entry"
+  },
+  {
+   "page": 0,
+   "rect": [
+    135,
+    127,
+    145,
+    138
+   ],
+   "name": "Designation",
+   "option": "Change",
+   "label": "",
+   "desc": "Tick: change of designation",
+   "type": "checkbox",
+   "save": true,
+   "kind": "entry"
+  }
+ ]
+}

@@ -1,0 +1,511 @@
+{
+ "items": {
+  "F1": {
+   "name": "DMD_ACCOUNT_NUMBER",
+   "kind": "db",
+   "label": "Account Number:",
+   "desc": "Member number"
+  },
+  "F2": {
+   "name": "PRIMARY_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "Name of Hall Charities Association (“HCA”) holding Account on behalf of its member organizations in Trust:",
+   "desc": "Member's full name"
+  },
+  "F3": {
+   "name": "PRIMARY_MAIL_ADDR_LINE1",
+   "kind": "candidate",
+   "label": "",
+   "desc": "Member's mailing address, line 1 (the merge's address lines; the DB list has PRIMARY_MAIL_FULL_LINE as one line, or legal street/city/province/postal)"
+  },
+  "F4": {
+   "name": "HCAPhone",
+   "kind": "entry",
+   "label": "",
+   "desc": "(no label found)"
+  },
+  "F5": {
+   "name": "HCAEmail",
+   "kind": "entry",
+   "label": "Email:",
+   "desc": "Email:"
+  },
+  "F6": {
+   "name": "LibroOwner1Name",
+   "kind": "entry",
+   "label": "1",
+   "desc": "1"
+  },
+  "F7": {
+   "name": "LibroOwner1Position",
+   "kind": "entry",
+   "label": "1",
+   "desc": "1"
+  },
+  "F8": {
+   "name": "LibroOwner2Position",
+   "kind": "entry",
+   "label": "2",
+   "desc": "2"
+  },
+  "F9": {
+   "name": "LibroOwner2Name",
+   "kind": "entry",
+   "label": "2",
+   "desc": "2"
+  },
+  "F10": {
+   "name": "LibroOwner3Name",
+   "kind": "entry",
+   "label": "3",
+   "desc": "3"
+  },
+  "F11": {
+   "name": "LibroOwner4Name",
+   "kind": "entry",
+   "label": "4",
+   "desc": "4"
+  },
+  "F12": {
+   "name": "LibroOwner5Name",
+   "kind": "entry",
+   "label": "5",
+   "desc": "5"
+  },
+  "F13": {
+   "name": "LibroOwner3Position",
+   "kind": "entry",
+   "label": "3",
+   "desc": "3"
+  },
+  "F14": {
+   "name": "LibroOwner4Position",
+   "kind": "entry",
+   "label": "4",
+   "desc": "4"
+  },
+  "F15": {
+   "name": "LibroOwner5Position",
+   "kind": "entry",
+   "label": "5",
+   "desc": "5"
+  },
+  "F16": {
+   "name": "MemberOrganization1Name",
+   "kind": "entry",
+   "label": "1",
+   "desc": "1"
+  },
+  "F17": {
+   "name": "MemberOrganization6Name",
+   "kind": "entry",
+   "label": "6",
+   "desc": "6"
+  },
+  "F18": {
+   "name": "MemberOrganization2Name",
+   "kind": "entry",
+   "label": "2",
+   "desc": "2"
+  },
+  "F19": {
+   "name": "MemberOrganization3Name",
+   "kind": "entry",
+   "label": "3",
+   "desc": "3"
+  },
+  "F20": {
+   "name": "MemberOrganization7Name",
+   "kind": "entry",
+   "label": "7",
+   "desc": "7"
+  },
+  "F21": {
+   "name": "MemberOrganization8Name",
+   "kind": "entry",
+   "label": "8",
+   "desc": "8"
+  },
+  "F22": {
+   "name": "MemberOrganization4Name",
+   "kind": "entry",
+   "label": "4",
+   "desc": "4"
+  },
+  "F23": {
+   "name": "MemberOrganization5Name",
+   "kind": "entry",
+   "label": "5",
+   "desc": "5"
+  },
+  "F24": {
+   "name": "MemberOrganization9Name",
+   "kind": "entry",
+   "label": "9",
+   "desc": "9"
+  },
+  "F25": {
+   "name": "MemberOrganization10Name",
+   "kind": "entry",
+   "label": "10",
+   "desc": "10"
+  },
+  "F27": {
+   "name": "OwnersAsOfMonth",
+   "kind": "entry",
+   "label": "licensee of the HCA who",
+   "desc": "licensee of the HCA who"
+  },
+  "F28": {
+   "name": "OwnersAsOfYear",
+   "kind": "entry",
+   "label": "of_______________ ,",
+   "desc": "of_______________ ,"
+  },
+  "F29": {
+   "name": "OwnersCount",
+   "kind": "entry",
+   "label": "of_______________ , __________, there are",
+   "desc": "of_______________ , __________, there are"
+  },
+  "F30": {
+   "name": "LicenseesAsOfDay",
+   "kind": "entry",
+   "label": "Licensees: As of this date, being the",
+   "desc": "Licensees: As of this date, being the"
+  },
+  "F31": {
+   "name": "LicenseesAsOfMonth",
+   "kind": "entry",
+   "label": "Licensees: As of this date, being the _____ day",
+   "desc": "Licensees: As of this date, being the _____ day"
+  },
+  "F32": {
+   "name": "LicenseesAsOfYear",
+   "kind": "entry",
+   "label": "As of this date, being the _____ day of_____________ ,",
+   "desc": "As of this date, being the _____ day of_____________ ,"
+  },
+  "F33": {
+   "name": "SigningOfficersAsOfDay",
+   "kind": "entry",
+   "label": "Signing Officers: As of this date, being the",
+   "desc": "Signing Officers: As of this date, being the"
+  },
+  "F34": {
+   "name": "SigningOfficersAsOfMonth",
+   "kind": "entry",
+   "label": "Signing Officers: As of this date, being the ______ day",
+   "desc": "Signing Officers: As of this date, being the ______ day"
+  },
+  "F35": {
+   "name": "SigningOfficersAsOfYear",
+   "kind": "entry",
+   "label": "As of this date, being the ______ day of_______________ ,",
+   "desc": "As of this date, being the ______ day of_______________ ,"
+  },
+  "F36": {
+   "name": "PRIMARY_MAIL_ADDR_LINE2",
+   "kind": "candidate",
+   "label": "",
+   "desc": "Member's mailing address, line 2"
+  },
+  "F37": {
+   "name": "AccountCurrency",
+   "kind": "entry",
+   "label": "Cdn Dollar Chequing Account",
+   "desc": "Which chequing account: check only one",
+   "type": "checkbox",
+   "option": "CAD",
+   "save": true
+  },
+  "F38": {
+   "name": "AccountCurrency",
+   "kind": "entry",
+   "label": "U.S. Dollar Chequing Account",
+   "desc": "Which chequing account: check only one",
+   "type": "checkbox",
+   "option": "USD",
+   "save": true
+  },
+  "F39": {
+   "name": "ChequesInTrust",
+   "kind": "entry",
+   "label": "Cheques indicating 'in trust' after the HCA's name requested",
+   "desc": "Ticked when cheques should read 'in trust'",
+   "type": "checkbox"
+  },
+  "F40": {
+   "name": "PRIMARY_MAIL_ADDR_LINE3",
+   "kind": "candidate",
+   "label": "",
+   "desc": "Member's mailing address, line 3"
+  },
+  "B1": {
+   "name": "OwnersAsOfDay",
+   "kind": "entry",
+   "label": "(minimum of two required): As of this date, being the",
+   "desc": "(minimum of two required): As of this date, being the"
+  },
+  "F41": {
+   "name": "SigningOfficer1Name",
+   "kind": "entry",
+   "label": "1",
+   "desc": "1"
+  },
+  "F42": {
+   "name": "SigningOfficer1Licensee",
+   "kind": "entry",
+   "label": "1",
+   "desc": "1"
+  },
+  "F43": {
+   "name": "SigningOfficer2Licensee",
+   "kind": "entry",
+   "label": "2",
+   "desc": "2"
+  },
+  "F44": {
+   "name": "SigningOfficer2Name",
+   "kind": "entry",
+   "label": "2",
+   "desc": "2"
+  },
+  "F45": {
+   "name": "SigningOfficer3Name",
+   "kind": "entry",
+   "label": "3",
+   "desc": "3"
+  },
+  "F46": {
+   "name": "SigningOfficer4Name",
+   "kind": "entry",
+   "label": "4",
+   "desc": "4"
+  },
+  "F47": {
+   "name": "SigningOfficer5Name",
+   "kind": "entry",
+   "label": "5",
+   "desc": "5"
+  },
+  "F48": {
+   "name": "SigningOfficer3Licensee",
+   "kind": "entry",
+   "label": "3",
+   "desc": "3"
+  },
+  "F49": {
+   "name": "SigningOfficer4Licensee",
+   "kind": "entry",
+   "label": "4",
+   "desc": "4"
+  },
+  "F50": {
+   "name": "SigningOfficer5Licensee",
+   "kind": "entry",
+   "label": "5",
+   "desc": "5"
+  },
+  "F51": {
+   "name": "SignedDay",
+   "kind": "entry",
+   "label": "This agreement is being signed on the",
+   "desc": "This agreement is being signed on the"
+  },
+  "F52": {
+   "name": "SignedMonth",
+   "kind": "entry",
+   "label": "This agreement is being signed on the _____ day of",
+   "desc": "This agreement is being signed on the _____ day of"
+  },
+  "F53": {
+   "name": "SignedYear",
+   "kind": "entry",
+   "label": "agreement is being signed on the _____ day of ______________,",
+   "desc": "agreement is being signed on the _____ day of ______________,"
+  },
+  "F54": {
+   "name": "SignedAtCity",
+   "kind": "entry",
+   "label": "city/town/village of",
+   "desc": "city/town/village of"
+  },
+  "F55": {
+   "name": "SignedAtProvince",
+   "kind": "entry",
+   "label": "city/town/village of ____________________,",
+   "desc": "city/town/village of ____________________,"
+  },
+  "F56": {
+   "name": "OFFICER1_NAME",
+   "kind": "db",
+   "label": ", Authorized Signing Officer",
+   "desc": ", Authorized Signing Officer"
+  },
+  "F57": {
+   "name": "OFFICER2_NAME",
+   "kind": "db",
+   "label": ", Authorized Signing Officer",
+   "desc": ", Authorized Signing Officer"
+  },
+  "F58": {
+   "name": "OFFICER3_NAME",
+   "kind": "db",
+   "label": ", Authorized Signing Officer",
+   "desc": ", Authorized Signing Officer"
+  },
+  "F59": {
+   "name": "Member1Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "Signer 1"
+  },
+  "F60": {
+   "name": "PRIMARY_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "",
+   "desc": "Member's full name"
+  },
+  "F61": {
+   "name": "Member2Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "Signer 2"
+  },
+  "F62": {
+   "name": "Member3Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "Signer 3"
+  },
+  "F63": {
+   "name": "Member4Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "Signer 4"
+  },
+  "F64": {
+   "name": "Member5Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "Signer 5"
+  },
+  "F65": {
+   "name": "Member6Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "Signer 6"
+  },
+  "F66": {
+   "name": "REQUESTUSER",
+   "kind": "db",
+   "label": "Authorizing Staff Member",
+   "desc": "Authorizing staff member"
+  },
+  "F67": {
+   "name": "Member1SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Signer 1"
+  },
+  "F68": {
+   "name": "Member2SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Signer 2"
+  },
+  "F69": {
+   "name": "Member3SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Signer 3"
+  },
+  "F70": {
+   "name": "Member4SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Signer 4"
+  },
+  "F71": {
+   "name": "Member5SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Signer 5"
+  },
+  "F72": {
+   "name": "Member6SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Signer 6"
+  },
+  "F73": {
+   "name": "PRIMARY_SIGN_DATE",
+   "kind": "db",
+   "label": "Date",
+   "desc": "Staff date"
+  },
+  "F74": {
+   "name": "Member1Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Signer 1"
+  },
+  "F75": {
+   "name": "Member2Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Signer 2"
+  },
+  "F76": {
+   "name": "Member3Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Signer 3"
+  },
+  "F77": {
+   "name": "Member4Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Signer 4"
+  },
+  "F78": {
+   "name": "Member5Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Signer 5"
+  },
+  "F79": {
+   "name": "Member6Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Signer 6"
+  },
+  "B3": {
+   "name": "Officer1Signature",
+   "kind": "entry",
+   "label": "Per:",
+   "desc": "Per:"
+  },
+  "B4": {
+   "name": "Officer2Signature",
+   "kind": "entry",
+   "label": "Per:",
+   "desc": "Per:"
+  },
+  "B5": {
+   "name": "Officer3Signature",
+   "kind": "entry",
+   "label": "Per:",
+   "desc": "Per:"
+  }
+ },
+ "drop": [
+  "B2",
+  "F26"
+ ],
+ "skip": {},
+ "add": [],
+ "notes": [],
+ "as_is": true
+}

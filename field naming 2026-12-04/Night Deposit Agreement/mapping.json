@@ -1,0 +1,144 @@
+{
+ "items": {
+  "F1": {
+   "name": "PRIMARY_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "",
+   "desc": "Account holder name (the Depositor)"
+  },
+  "F2": {
+   "name": "PRIMARY_MEMBER_NUMBER",
+   "kind": "db",
+   "label": "",
+   "desc": "Membership number"
+  },
+  "F3": {
+   "name": "FeeAccount",
+   "kind": "entry",
+   "label": "for the Night Deposit Service will be deducted from Account:",
+   "desc": "Account the Night Deposit Service fees are taken from",
+   "save": true
+  },
+  "F4": {
+   "name": "AccessKeysIssued",
+   "kind": "entry",
+   "label": "No. of Access Keys Issued:",
+   "desc": "Number of access keys issued",
+   "save": true
+  },
+  "F5": {
+   "name": "Member1Name",
+   "kind": "special",
+   "label": "x",
+   "desc": "Depositor 1 title/name (if applicable)"
+  },
+  "F6": {
+   "name": "Member1SignDate",
+   "kind": "special",
+   "label": "x",
+   "desc": "Depositor 1 date"
+  },
+  "F7": {
+   "name": "StaffTitle",
+   "kind": "entry",
+   "label": "x",
+   "desc": "Authorizing staff member's title"
+  },
+  "F8": {
+   "name": "PRIMARY_SIGN_DATE",
+   "kind": "db",
+   "label": "x",
+   "desc": "Staff date"
+  },
+  "F9": {
+   "name": "Member2Name",
+   "kind": "special",
+   "label": "x",
+   "desc": "Depositor 2 title/name (if applicable)"
+  },
+  "F10": {
+   "name": "Member2SignDate",
+   "kind": "special",
+   "label": "x",
+   "desc": "Depositor 2 date"
+  },
+  "F11": {
+   "name": "StaffTitle",
+   "kind": "entry",
+   "label": "x",
+   "desc": "Authorizing staff member's title (second row)"
+  },
+  "F12": {
+   "name": "PRIMARY_SIGN_DATE",
+   "kind": "db",
+   "label": "x",
+   "desc": "Staff date (second row)"
+  },
+  "F13": {
+   "name": "ApprovalDate",
+   "kind": "entry",
+   "label": "x",
+   "desc": "Financial institution approval date"
+  },
+  "F14": {
+   "name": "ApprovalName",
+   "kind": "entry",
+   "label": "Name",
+   "desc": "Financial institution approver's name"
+  },
+  "F15": {
+   "name": "ApprovalTitle",
+   "kind": "entry",
+   "label": "Title",
+   "desc": "Financial institution approver's title"
+  },
+  "F16": {
+   "name": "NightDepositBranch",
+   "kind": "entry",
+   "label": "Night Deposit Box Branch Location:",
+   "desc": "Night deposit box branch location",
+   "save": true
+  },
+  "B3": {
+   "name": "Member1Signature",
+   "kind": "special",
+   "label": "Authorized Signatory/Depositor",
+   "desc": "Depositor 1 signature"
+  },
+  "B4": {
+   "name": "REQUESTUSER",
+   "kind": "db",
+   "label": "Authorizing Staff Member",
+   "desc": "Authorizing staff member"
+  },
+  "B5": {
+   "name": "Member2Signature",
+   "kind": "special",
+   "label": "Authorized SignatoryDepositor",
+   "desc": "Depositor 2 signature"
+  },
+  "B6": {
+   "name": "REQUESTUSER",
+   "kind": "db",
+   "label": "Authorizing Staff Member",
+   "desc": "Authorizing staff member (second depositor's row: the same staff member)"
+  },
+  "B7": {
+   "name": "ApprovalSignature",
+   "kind": "entry",
+   "label": "Authorized Financial Institution Signature",
+   "desc": "Authorized financial institution signature"
+  }
+ },
+ "drop": [
+  "B1",
+  "B10",
+  "B2",
+  "B8",
+  "B9"
+ ],
+ "skip": {},
+ "add": [],
+ "notes": [],
+ "as_is": true
+}

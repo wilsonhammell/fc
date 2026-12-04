@@ -1,0 +1,126 @@
+{
+ "as_is": true,
+ "items": {
+  "F1": {
+   "name": "MortgageTo",
+   "kind": "entry",
+   "label": "Mortgage to:",
+   "desc": "RE: Mortgage to: (as the mortgage names it)",
+   "save": true
+  },
+  "F2": {
+   "name": "PropertyAddress",
+   "kind": "entry",
+   "label": "Property:",
+   "desc": "The mortgaged property",
+   "save": true
+  },
+  "F3": {
+   "name": "ExecutionPlaintiff",
+   "kind": "entry",
+   "label": "am advised that there is an execution in favour of",
+   "desc": "Execution in favour of (the plaintiff)",
+   "save": true
+  },
+  "F4": {
+   "name": "ExecutionPlaintiff2",
+   "kind": "entry",
+   "label": "wherein the said Plantiff was awarded",
+   "desc": "Plaintiff, continued"
+  },
+  "F5": {
+   "name": "ExecutionDefendant",
+   "kind": "entry",
+   "label": "as Plaintiff, against ,",
+   "desc": "Against (the defendant)",
+   "save": true
+  },
+  "F6": {
+   "name": "SignedAtCity",
+   "kind": "entry",
+   "label": "",
+   "desc": "Dated in the city of",
+   "save": true
+  },
+  "F7": {
+   "name": "SignedDay",
+   "kind": "entry",
+   "label": "",
+   "desc": "this ___ day",
+   "save": true
+  },
+  "F8": {
+   "name": "SignedMonthYear",
+   "kind": "entry",
+   "label": "DATED IN THE CITY OF",
+   "desc": "of ___ (month, year)",
+   "save": true
+  },
+  "F9": {
+   "name": "Member1Name",
+   "kind": "special",
+   "label": "",
+   "desc": "Witness signature",
+   "save": true
+  },
+  "F10": {
+   "name": "Member1Signature",
+   "kind": "special",
+   "label": "_________________",
+   "desc": "Mortgagor's signature - declaration, its own signing kept"
+  },
+  "F11": {
+   "name": "Member1SignDate",
+   "kind": "special",
+   "label": "",
+   "desc": "Witness signature",
+   "save": true
+  },
+  "F12": {
+   "name": "Member2Name",
+   "kind": "special",
+   "label": "Property:",
+   "desc": "The mortgaged property",
+   "save": true
+  },
+  "F13": {
+   "name": "Member2Signature",
+   "kind": "special",
+   "label": "am advised that there is an execution in favour of",
+   "desc": "Execution in favour of (the plaintiff)",
+   "save": true
+  },
+  "F14": {
+   "name": "Member2SignDate",
+   "kind": "special",
+   "label": "Property:",
+   "desc": "The mortgaged property",
+   "save": true
+  },
+  "F15": {
+   "name": "PRIMARY_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "I,",
+   "desc": "The mortgagor (I, ___ of the Province of Ontario)"
+  },
+  "F16": {
+   "name": "REQUESTUSER",
+   "kind": "db",
+   "label": "I,",
+   "desc": "The mortgagor (I, ___ of the Province of Ontario)"
+  },
+  "F17": {
+   "name": "PRIMARY_SIGN_DATE",
+   "kind": "db",
+   "label": "Property:",
+   "desc": "The mortgaged property",
+   "save": true
+  }
+ },
+ "skip": {},
+ "drop": [],
+ "notes": [
+  "The witness prints their name under the signature - there is no line for it."
+ ],
+ "reviewed copy": "field naming\\Mortgagor's Declaration as to Execution(s)"
+}

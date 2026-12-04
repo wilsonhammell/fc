@@ -1,0 +1,72 @@
+{
+ "items": {
+  "F1": {
+   "name": "PRIMARY_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "BY:",
+   "desc": "Member's full name"
+  },
+  "F2": {
+   "name": "SignedDate",
+   "kind": "entry",
+   "label": "DATE:",
+   "desc": "DATE:"
+  },
+  "F4": {
+   "name": "Member1Signature",
+   "kind": "special",
+   "label": "Signature",
+   "desc": "signer 1 signature"
+  },
+  "F5": {
+   "name": "Member1SignDate",
+   "kind": "special",
+   "label": "SignDate",
+   "desc": "signer 1 signdate"
+  },
+  "F6": {
+   "name": "Member1Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "signer 1 name"
+  },
+  "F7": {
+   "name": "Member2Signature",
+   "kind": "special",
+   "label": "Signature",
+   "desc": "signer 2 signature"
+  },
+  "F8": {
+   "name": "Member2SignDate",
+   "kind": "special",
+   "label": "SignDate",
+   "desc": "signer 2 signdate"
+  },
+  "F9": {
+   "name": "Member2Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "signer 2 name"
+  },
+  "F10": {
+   "name": "REQUESTUSER",
+   "kind": "db",
+   "label": "Authorizing Staff Member",
+   "desc": "staff member"
+  },
+  "F11": {
+   "name": "PRIMARY_SIGN_DATE",
+   "kind": "db",
+   "label": "Date",
+   "desc": "staff sign date"
+  }
+ },
+ "drop": [
+  "B1",
+  "F3"
+ ],
+ "skip": {},
+ "add": [],
+ "notes": [],
+ "as_is": true
+}

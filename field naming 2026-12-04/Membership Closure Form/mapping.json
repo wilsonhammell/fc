@@ -1,0 +1,262 @@
+{
+ "items": {
+  "F1": {
+   "name": "PRIMARY_MEMBER_NUMBER",
+   "kind": "db",
+   "label": "Member Number:",
+   "desc": "Member number"
+  },
+  "F2": {
+   "name": "PRIMARY_BRANCH_NAME",
+   "kind": "db",
+   "label": "Branch:",
+   "desc": "Branch"
+  },
+  "F3": {
+   "name": "PRIMARY_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "Name:",
+   "desc": "Member's name"
+  },
+  "F4": {
+   "name": "ClosureDate",
+   "kind": "entry",
+   "label": "Date of Closure:",
+   "desc": "Date of closure",
+   "save": true
+  },
+  "F5": {
+   "name": "PRIMARY_DATE_OF_BIRTH",
+   "kind": "db",
+   "label": "DOB:",
+   "desc": "Member's date of birth"
+  },
+  "F6": {
+   "name": "ClassPSharesRedeemed",
+   "kind": "entry",
+   "label": "Amount of Class P Profit Shares being redeemed: $",
+   "desc": "Amount of Class P profit shares being redeemed, $"
+  },
+  "F7": {
+   "name": "Member1Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "Signer 1 name"
+  },
+  "F8": {
+   "name": "Member1Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Signer 1 signature"
+  },
+  "F9": {
+   "name": "Member1SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Signer 1 date"
+  },
+  "F10": {
+   "name": "Member2Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "Signer 2 name"
+  },
+  "F11": {
+   "name": "Member2Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Signer 2 signature"
+  },
+  "F12": {
+   "name": "Member2SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Signer 2 date"
+  },
+  "F13": {
+   "name": "REQUESTUSER",
+   "kind": "db",
+   "label": "Authorizing Staff Member",
+   "desc": "Authorizing staff member"
+  },
+  "F14": {
+   "name": "PRIMARY_SIGN_DATE",
+   "kind": "db",
+   "label": "Date",
+   "desc": "Staff date"
+  },
+  "F15": {
+   "name": "ClosureReason.ClosedBusiness",
+   "kind": "entry",
+   "label": "Closed Business",
+   "desc": "Reason: closed business",
+   "type": "checkbox",
+   "save": true
+  },
+  "F16": {
+   "name": "ClosureReason.Merger",
+   "kind": "entry",
+   "label": "Merger",
+   "desc": "Reason: merger",
+   "type": "checkbox",
+   "save": true
+  },
+  "F17": {
+   "name": "ClosureReason.Products",
+   "kind": "entry",
+   "label": "Products",
+   "desc": "Reason: products",
+   "type": "checkbox",
+   "save": true
+  },
+  "F18": {
+   "name": "ClosureReason.Declined",
+   "kind": "entry",
+   "label": "Closed Business",
+   "desc": "Reason: declined",
+   "type": "checkbox",
+   "save": true
+  },
+  "F19": {
+   "name": "ClosureReason.MoveLocation",
+   "kind": "entry",
+   "label": "Merger",
+   "desc": "Reason: move location",
+   "type": "checkbox",
+   "save": true
+  },
+  "F20": {
+   "name": "ClosureReason.RatesOrFees",
+   "kind": "entry",
+   "label": "Products",
+   "desc": "Reason: rates or fees",
+   "type": "checkbox",
+   "save": true
+  },
+  "F21": {
+   "name": "ClosureReason.Dissatisfied",
+   "kind": "entry",
+   "label": "Declined",
+   "desc": "Reason: dissatisfied",
+   "type": "checkbox",
+   "save": true
+  },
+  "F22": {
+   "name": "ClosureReason.MultipleAccounts",
+   "kind": "entry",
+   "label": "Move location",
+   "desc": "Reason: multiple accounts",
+   "type": "checkbox",
+   "save": true
+  },
+  "F23": {
+   "name": "ClosureReason.SoldBusiness",
+   "kind": "entry",
+   "label": "Rates or Fees",
+   "desc": "Reason: sold business",
+   "type": "checkbox",
+   "save": true
+  },
+  "F24": {
+   "name": "ClosureReason.Inactive",
+   "kind": "entry",
+   "label": "Dissatisfied",
+   "desc": "Reason: inactive",
+   "type": "checkbox",
+   "save": true
+  },
+  "F25": {
+   "name": "ClosureOtherDetails",
+   "kind": "entry",
+   "label": "Membership Closure Checklist:",
+   "desc": "If Other, provide details",
+   "custom": "Required when ClosureReason.Other is ticked"
+  },
+  "F26": {
+   "name": "StaffConfirm.IDUpdated",
+   "kind": "entry",
+   "label": "ID updated in banking system",
+   "desc": "Staff confirmed: ID updated in banking system",
+   "type": "checkbox"
+  },
+  "F27": {
+   "name": "StaffConfirm.NoOutstandingCheques",
+   "kind": "entry",
+   "label": "No outstanding cheques",
+   "desc": "Staff confirmed: no outstanding cheques",
+   "type": "checkbox"
+  },
+  "F28": {
+   "name": "StaffConfirm.NoOutstandingETransfers",
+   "kind": "entry",
+   "label": "No outstanding e-transfers",
+   "desc": "Staff confirmed: no outstanding e-transfers",
+   "type": "checkbox"
+  },
+  "F29": {
+   "name": "StaffConfirm.AutoDepositShutOff",
+   "kind": "entry",
+   "label": "E-transfer auto-deposit shut off",
+   "desc": "Staff confirmed: e-transfer auto-deposit shut off",
+   "type": "checkbox"
+  },
+  "F30": {
+   "name": "StaffConfirm.DebitsCreditsSwitched",
+   "kind": "entry",
+   "label": "Direct debits and credits switched to another account",
+   "desc": "Staff confirmed: direct debits and credits switched to another account",
+   "type": "checkbox"
+  },
+  "F31": {
+   "name": "StaffConfirm.SafetyDepositBoxClosed",
+   "kind": "entry",
+   "label": "Safety deposit box closed",
+   "desc": "Staff confirmed: safety deposit box closed",
+   "type": "checkbox"
+  },
+  "F32": {
+   "name": "StaffConfirm.DebitCardCancelled",
+   "kind": "entry",
+   "label": "Debit card cancelled",
+   "desc": "Staff confirmed: debit card cancelled",
+   "type": "checkbox"
+  },
+  "F33": {
+   "name": "StaffConfirm.OnlineBankingOff",
+   "kind": "entry",
+   "label": "Online banking turned off",
+   "desc": "Staff confirmed: online banking turned off",
+   "type": "checkbox"
+  },
+  "F34": {
+   "name": "ForwardingAddress",
+   "kind": "entry",
+   "label": "",
+   "desc": "Forwarding address (if applicable)"
+  },
+  "F35": {
+   "name": "ClosureReason.NeededMoney",
+   "kind": "entry",
+   "label": "Multiple accounts",
+   "desc": "Reason: needed money",
+   "type": "checkbox",
+   "save": true
+  },
+  "F36": {
+   "name": "ClosureReason.Other",
+   "kind": "entry",
+   "label": "Sold Business",
+   "desc": "Reason: other",
+   "type": "checkbox",
+   "save": true
+  }
+ },
+ "drop": [
+  "B1",
+  "B2"
+ ],
+ "skip": {},
+ "add": [],
+ "notes": [],
+ "as_is": true
+}

@@ -1,0 +1,399 @@
+{
+ "as_is": true,
+ "items": {
+  "F1": {
+   "name": "PlanType",
+   "kind": "entry",
+   "label": "RSP",
+   "desc": "Plan type, tick. Could load from RSP_ACCOUNT_TYPE / RSP_LOCKED once their values are known",
+   "save": true,
+   "option": "RSP"
+  },
+  "F2": {
+   "name": "PlanType",
+   "kind": "entry",
+   "label": "Ontario Locked-In Retirement Account (LIRA)",
+   "desc": "Plan type, tick",
+   "save": true,
+   "option": "LIRA"
+  },
+  "F3": {
+   "name": "PlanType",
+   "kind": "entry",
+   "label": "Federal Locked-In RSP",
+   "desc": "Plan type, tick",
+   "save": true,
+   "option": "LRSP"
+  },
+  "F4": {
+   "name": "PRIMARY_BRANCH_NAME",
+   "kind": "db",
+   "label": "Branch",
+   "desc": "Branch. CHECK: name or number (PRIMARY_BRANCH)"
+  },
+  "F5": {
+   "name": "PRIMARY_MEMBER_NUMBER",
+   "kind": "db",
+   "label": "Annuitant Number",
+   "desc": "Annuitant's member number"
+  },
+  "F6": {
+   "name": "RSP_ACCOUNT_OPENED",
+   "kind": "db",
+   "label": "Contract Date",
+   "desc": "Plan's contract date. NOTE: the DB list has both RSP_ACCOUNT_OPENED and RSP_ACCOUNT_DATEOPENED"
+  },
+  "F7": {
+   "name": "RSP_ACCOUNT_CONTRACT",
+   "kind": "db",
+   "label": "Contract Number",
+   "desc": "Plan's contract number"
+  },
+  "F8": {
+   "name": "PRIMARY_SURNAME",
+   "kind": "db",
+   "label": "Annuitant's Last Name",
+   "desc": "Annuitant's surname"
+  },
+  "F9": {
+   "name": "PRIMARY_NAME",
+   "kind": "db",
+   "label": "Annuitant's First Name",
+   "desc": "Annuitant's first name"
+  },
+  "F10": {
+   "name": "PRIMARY_SIN",
+   "kind": "db",
+   "label": "Social Insurance Number",
+   "desc": "Annuitant's SIN"
+  },
+  "F11": {
+   "name": "PRIMARY_DATE_OF_BIRTH",
+   "kind": "db",
+   "label": "Date of Birth",
+   "desc": "Annuitant's date of birth"
+  },
+  "F12": {
+   "name": "PRIMARY_MAIL_ADDR_LINE1",
+   "kind": "candidate",
+   "label": "Address/Postal Code",
+   "desc": "Member's mailing address, in full on one line (the form prints one box for it)"
+  },
+  "F13": {
+   "name": "PRIMARY_MAIL_ADDR_LINE2",
+   "kind": "candidate",
+   "label": "Address/Postal Code",
+   "desc": "Member's mailing address, in full on one line (the form prints one box for it)"
+  },
+  "F14": {
+   "name": "PRIMARY_MAIL_ADDR_LINE3",
+   "kind": "candidate",
+   "label": "Address/Postal Code",
+   "desc": "Member's mailing address, in full on one line (the form prints one box for it)"
+  },
+  "F15": {
+   "name": "SPOUSE_LAST_NAME",
+   "kind": "candidate",
+   "label": "Spouse's Last Name",
+   "desc": "Contributing spouse's surname - the DB list has only SPOUSE_FULL_NAME"
+  },
+  "F16": {
+   "name": "SPOUSE_FIRST_NAME",
+   "kind": "candidate",
+   "label": "Spouse's First Name",
+   "desc": "Contributing spouse's first name"
+  },
+  "F17": {
+   "name": "SPOUSE_SIN",
+   "kind": "candidate",
+   "label": "Spouse's S.I.N.",
+   "desc": "Contributing spouse's SIN. Moved onto its label's row (it sat under it, on the section bar)"
+  },
+  "F18": {
+   "name": "SPOUSE_MEMBER_NUMBER",
+   "kind": "candidate",
+   "label": "Spouse's Account #",
+   "desc": "Contributing spouse's account/member number. Moved onto its label's row"
+  },
+  "F19": {
+   "name": "Beneficiary1Account",
+   "kind": "entry",
+   "label": "Account #",
+   "desc": "Beneficiary 1, account the designation is for. ALL_BENE_* in the DB hold beneficiaries as lists",
+   "custom": "Row Beneficiary1: all or nothing - required when any of Beneficiary1Name, Beneficiary1Account, Beneficiary1DateOfBirth, Beneficiary1Relationship, Beneficiary1Type is filled in",
+   "format": {
+    "category": "number",
+    "decimals": 0,
+    "separator": "none",
+    "currency": "none",
+    "parentheses": false,
+    "redText": false
+   },
+   "maxlen": 12
+  },
+  "F20": {
+   "name": "Beneficiary1Name",
+   "kind": "entry",
+   "label": "Name",
+   "desc": "Beneficiary 1 name",
+   "custom": "Row Beneficiary1: all or nothing - required when any of Beneficiary1Name, Beneficiary1Account, Beneficiary1DateOfBirth, Beneficiary1Relationship, Beneficiary1Type is filled in"
+  },
+  "F21": {
+   "name": "Beneficiary1DateOfBirth",
+   "kind": "entry",
+   "label": "Date of Birth",
+   "desc": "Beneficiary 1 date of birth",
+   "custom": "Row Beneficiary1: all or nothing - required when any of Beneficiary1Name, Beneficiary1Account, Beneficiary1DateOfBirth, Beneficiary1Relationship, Beneficiary1Type is filled in"
+  },
+  "F22": {
+   "name": "Beneficiary1Relationship",
+   "kind": "entry",
+   "label": "Relationship",
+   "desc": "Beneficiary 1 relationship to annuitant",
+   "custom": "Row Beneficiary1: all or nothing - required when any of Beneficiary1Name, Beneficiary1Account, Beneficiary1DateOfBirth, Beneficiary1Relationship, Beneficiary1Type is filled in"
+  },
+  "F23": {
+   "name": "Beneficiary1Type",
+   "kind": "entry",
+   "label": "Primary (P) or Alternate (A)",
+   "desc": "Beneficiary 1, P or A",
+   "custom": "Row Beneficiary1: all or nothing - required when any of Beneficiary1Name, Beneficiary1Account, Beneficiary1DateOfBirth, Beneficiary1Relationship, Beneficiary1Type is filled in"
+  },
+  "F24": {
+   "name": "Beneficiary2Account",
+   "kind": "entry",
+   "label": "Account #",
+   "desc": "Beneficiary 2",
+   "custom": "Row Beneficiary2: all or nothing - required when any of Beneficiary2Name, Beneficiary2Account, Beneficiary2DateOfBirth, Beneficiary2Relationship, Beneficiary2Type is filled in",
+   "format": {
+    "category": "number",
+    "decimals": 0,
+    "separator": "none",
+    "currency": "none",
+    "parentheses": false,
+    "redText": false
+   },
+   "maxlen": 12
+  },
+  "F25": {
+   "name": "Beneficiary2Name",
+   "kind": "entry",
+   "label": "Name",
+   "desc": "Beneficiary 2",
+   "custom": "Row Beneficiary2: all or nothing - required when any of Beneficiary2Name, Beneficiary2Account, Beneficiary2DateOfBirth, Beneficiary2Relationship, Beneficiary2Type is filled in"
+  },
+  "F26": {
+   "name": "Beneficiary2DateOfBirth",
+   "kind": "entry",
+   "label": "Date of Birth",
+   "desc": "Beneficiary 2",
+   "custom": "Row Beneficiary2: all or nothing - required when any of Beneficiary2Name, Beneficiary2Account, Beneficiary2DateOfBirth, Beneficiary2Relationship, Beneficiary2Type is filled in"
+  },
+  "F27": {
+   "name": "Beneficiary2Relationship",
+   "kind": "entry",
+   "label": "Relationship",
+   "desc": "Beneficiary 2",
+   "custom": "Row Beneficiary2: all or nothing - required when any of Beneficiary2Name, Beneficiary2Account, Beneficiary2DateOfBirth, Beneficiary2Relationship, Beneficiary2Type is filled in"
+  },
+  "F28": {
+   "name": "Beneficiary2Type",
+   "kind": "entry",
+   "label": "Primary (P) or Alternate (A)",
+   "desc": "Beneficiary 2",
+   "custom": "Row Beneficiary2: all or nothing - required when any of Beneficiary2Name, Beneficiary2Account, Beneficiary2DateOfBirth, Beneficiary2Relationship, Beneficiary2Type is filled in"
+  },
+  "F29": {
+   "name": "Beneficiary3Account",
+   "kind": "entry",
+   "label": "Account #",
+   "desc": "Beneficiary 3",
+   "custom": "Row Beneficiary3: all or nothing - required when any of Beneficiary3Name, Beneficiary3Account, Beneficiary3DateOfBirth, Beneficiary3Relationship, Beneficiary3Type is filled in",
+   "format": {
+    "category": "number",
+    "decimals": 0,
+    "separator": "none",
+    "currency": "none",
+    "parentheses": false,
+    "redText": false
+   },
+   "maxlen": 12
+  },
+  "F30": {
+   "name": "Beneficiary3Name",
+   "kind": "entry",
+   "label": "Name",
+   "desc": "Beneficiary 3",
+   "custom": "Row Beneficiary3: all or nothing - required when any of Beneficiary3Name, Beneficiary3Account, Beneficiary3DateOfBirth, Beneficiary3Relationship, Beneficiary3Type is filled in"
+  },
+  "F31": {
+   "name": "Beneficiary3DateOfBirth",
+   "kind": "entry",
+   "label": "Date of Birth",
+   "desc": "Beneficiary 3",
+   "custom": "Row Beneficiary3: all or nothing - required when any of Beneficiary3Name, Beneficiary3Account, Beneficiary3DateOfBirth, Beneficiary3Relationship, Beneficiary3Type is filled in"
+  },
+  "F32": {
+   "name": "Beneficiary3Relationship",
+   "kind": "entry",
+   "label": "Relationship",
+   "desc": "Beneficiary 3",
+   "custom": "Row Beneficiary3: all or nothing - required when any of Beneficiary3Name, Beneficiary3Account, Beneficiary3DateOfBirth, Beneficiary3Relationship, Beneficiary3Type is filled in"
+  },
+  "F33": {
+   "name": "Beneficiary3Type",
+   "kind": "entry",
+   "label": "Primary (P) or Alternate (A)",
+   "desc": "Beneficiary 3",
+   "custom": "Row Beneficiary3: all or nothing - required when any of Beneficiary3Name, Beneficiary3Account, Beneficiary3DateOfBirth, Beneficiary3Relationship, Beneficiary3Type is filled in"
+  },
+  "F34": {
+   "name": "Beneficiary4Account",
+   "kind": "entry",
+   "label": "Account #",
+   "desc": "Beneficiary 4",
+   "custom": "Row Beneficiary4: all or nothing - required when any of Beneficiary4Name, Beneficiary4Account, Beneficiary4DateOfBirth, Beneficiary4Relationship, Beneficiary4Type is filled in",
+   "format": {
+    "category": "number",
+    "decimals": 0,
+    "separator": "none",
+    "currency": "none",
+    "parentheses": false,
+    "redText": false
+   },
+   "maxlen": 12
+  },
+  "F35": {
+   "name": "Beneficiary4Name",
+   "kind": "entry",
+   "label": "Name",
+   "desc": "Beneficiary 4",
+   "custom": "Row Beneficiary4: all or nothing - required when any of Beneficiary4Name, Beneficiary4Account, Beneficiary4DateOfBirth, Beneficiary4Relationship, Beneficiary4Type is filled in"
+  },
+  "F36": {
+   "name": "Beneficiary4DateOfBirth",
+   "kind": "entry",
+   "label": "Date of Birth",
+   "desc": "Beneficiary 4",
+   "custom": "Row Beneficiary4: all or nothing - required when any of Beneficiary4Name, Beneficiary4Account, Beneficiary4DateOfBirth, Beneficiary4Relationship, Beneficiary4Type is filled in"
+  },
+  "F37": {
+   "name": "Beneficiary4Relationship",
+   "kind": "entry",
+   "label": "Relationship",
+   "desc": "Beneficiary 4",
+   "custom": "Row Beneficiary4: all or nothing - required when any of Beneficiary4Name, Beneficiary4Account, Beneficiary4DateOfBirth, Beneficiary4Relationship, Beneficiary4Type is filled in"
+  },
+  "F38": {
+   "name": "Beneficiary4Type",
+   "kind": "entry",
+   "label": "Primary (P) or Alternate (A)",
+   "desc": "Beneficiary 4",
+   "custom": "Row Beneficiary4: all or nothing - required when any of Beneficiary4Name, Beneficiary4Account, Beneficiary4DateOfBirth, Beneficiary4Relationship, Beneficiary4Type is filled in"
+  },
+  "F39": {
+   "name": "InvestmentInstructions1",
+   "kind": "entry",
+   "label": "Investment Instructions for Funds",
+   "desc": "Line 1 of the investment instructions",
+   "save": true
+  },
+  "F40": {
+   "name": "InvestmentInstructions2",
+   "kind": "entry",
+   "label": "Investment Instructions for Funds",
+   "desc": "Line 2"
+  },
+  "F41": {
+   "name": "InvestmentInstructions3",
+   "kind": "entry",
+   "label": "Investment Instructions for Funds",
+   "desc": "Line 3"
+  },
+  "F42": {
+   "name": "InvestmentInstructions4",
+   "kind": "entry",
+   "label": "Investment Instructions for Funds",
+   "desc": "Line 4"
+  },
+  "F43": {
+   "name": "InvestmentInstructions5",
+   "kind": "entry",
+   "label": "Investment Instructions for Funds",
+   "desc": "Line 5"
+  },
+  "F44": {
+   "name": "InvestmentInstructions6",
+   "kind": "entry",
+   "label": "Investment Instructions for Funds",
+   "desc": "Line 6"
+  },
+  "F45": {
+   "name": "Member1Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "Signer 1"
+  },
+  "F46": {
+   "name": "Member1Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Signer 1 - was a PDF signature field; the designer's is text"
+  },
+  "F47": {
+   "name": "Member1SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Signer 1"
+  },
+  "F48": {
+   "name": "REQUESTUSER",
+   "kind": "db",
+   "label": "Authorizing Staff Member",
+   "desc": "Staff member"
+  },
+  "F49": {
+   "name": "Staff2SignDate",
+   "kind": "entry",
+   "label": "Date",
+   "desc": "Staff date"
+  },
+  "B3": {
+   "name": "Member2Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "signing row: Member2Name"
+  },
+  "B4": {
+   "name": "Member2Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "signing row: Member2Signature"
+  },
+  "B5": {
+   "name": "Member2SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "signing row: Member2SignDate"
+  },
+  "B6": {
+   "name": "PRIMARY_SIGN_DATE",
+   "kind": "db",
+   "label": "Date",
+   "desc": "signing row: PRIMARY_SIGN_DATE"
+  },
+  "B7": {
+   "name": "Staff2Name",
+   "kind": "entry",
+   "label": "Authorizing Staff Member",
+   "desc": "signing row: REQUESTUSER"
+  }
+ },
+ "skip": {},
+ "drop": [
+  "B1",
+  "B2"
+ ],
+ "notes": [],
+ "reviewed copy": "field naming\\RRSP Application"
+}

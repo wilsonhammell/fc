@@ -1,0 +1,156 @@
+{
+ "as_is": true,
+ "items": {
+  "F1": {
+   "name": "SolicitorName",
+   "kind": "entry",
+   "label": "To: ___, Barrister and Solicitor",
+   "desc": "The member's solicitor - only 30pt of room before ', Barrister and Solicitor'",
+   "save": true,
+   "type": "text"
+  },
+  "F2": {
+   "name": "SolicitorEmail",
+   "kind": "entry",
+   "label": "Email:",
+   "desc": "Solicitor's email",
+   "save": true,
+   "type": "text"
+  },
+  "F3": {
+   "name": "LOAN_SUB",
+   "kind": "candidate",
+   "label": "Sub:",
+   "desc": "The loan's sub number",
+   "save": true
+  },
+  "F4": {
+   "name": "PropertyAddress",
+   "kind": "entry",
+   "label": "Municipal Address/Legal Description of Property",
+   "desc": "Address or legal description of the mortgaged property",
+   "save": true,
+   "type": "text"
+  },
+  "F5": {
+   "name": "LOAN_PAYOUT_DATE",
+   "kind": "candidate",
+   "label": "Payout Date",
+   "desc": "Payout statement date",
+   "save": true
+  },
+  "F6": {
+   "name": "LOAN_PAYOUT_PRINCIPAL",
+   "kind": "candidate",
+   "label": "Principal Balance",
+   "desc": "Payout: principal",
+   "save": true
+  },
+  "F7": {
+   "name": "LOAN_PAYOUT_DATE",
+   "kind": "candidate",
+   "label": "Interest: Up to + Excluding",
+   "desc": "Payout statement date"
+  },
+  "F8": {
+   "name": "LOAN_PAYOUT_INTEREST_DUE",
+   "kind": "candidate",
+   "label": "+",
+   "desc": "Payout: interest due",
+   "save": true
+  },
+  "F9": {
+   "name": "LOAN_PAYOUT_PENALTY",
+   "kind": "candidate",
+   "label": "+",
+   "desc": "Payout: prepayment charge"
+  },
+  "F10": {
+   "name": "LOAN_PAYOUT_INTEREST_DIFF",
+   "kind": "candidate",
+   "label": "+",
+   "desc": "Payout: prepayment charge, interest rate differential"
+  },
+  "F11": {
+   "name": "LOAN_PAYOUT_CASHBACK",
+   "kind": "candidate",
+   "label": "CASHBACK: $",
+   "desc": "Cashback to be repaid - the row had no box",
+   "type": "text"
+  },
+  "F12": {
+   "name": "LOAN_PAYOUT_TAX_BALANCE",
+   "kind": "candidate",
+   "label": "-",
+   "desc": "Payout: tax account balance"
+  },
+  "F13": {
+   "name": "LOAN_PAYOUT_DISCHARGE_FEE",
+   "kind": "candidate",
+   "label": "+",
+   "desc": "Payout: discharge fee"
+  },
+  "F14": {
+   "name": "LOAN_PAYOUT_TOTAL",
+   "kind": "candidate",
+   "label": "Total Required to Pay Out",
+   "desc": "Total required to pay out - the form prints a sample $90.00 here, which has to come off",
+   "type": "text"
+  },
+  "F15": {
+   "name": "LOAN_PAYOUT_PER_DIEM",
+   "kind": "candidate",
+   "label": "$",
+   "desc": "Payout: per diem interest",
+   "save": true
+  },
+  "F16": {
+   "name": "LOAN_PAYOUT_DATE",
+   "kind": "candidate",
+   "label": "being paid out on",
+   "desc": "Payout statement date"
+  },
+  "F17": {
+   "name": "PRIMARY_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "",
+   "desc": "Member's full legal name"
+  },
+  "F18": {
+   "name": "PRIMARY_MEMBER_NUMBER",
+   "kind": "db",
+   "label": "Account Number",
+   "desc": "Account number (member number part)"
+  },
+  "F19": {
+   "name": "REQUESTUSER_POSITION",
+   "kind": "candidate",
+   "label": "",
+   "desc": "Staff member's position / title",
+   "save": true
+  },
+  "F20": {
+   "name": "REQUESTUSER_POSITION",
+   "kind": "candidate",
+   "label": "1-800-265-5935 Extension:",
+   "desc": "Staff member's position - the old merge tag repeats User_Position on a second line; CHECK whether it should be something else"
+  },
+  "F21": {
+   "name": "REQUESTUSER",
+   "kind": "db",
+   "label": "",
+   "desc": "Staff member preparing the form"
+  }
+ },
+ "skip": {},
+ "drop": [
+  "B1",
+  "B2",
+  "B3",
+  "B4"
+ ],
+ "notes": [
+  "Electronic Registration Fee prints a fixed $90.00 - left as printed text."
+ ],
+ "reviewed copy": "field naming\\Loan Payout Statement - Business"
+}

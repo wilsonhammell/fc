@@ -1,0 +1,125 @@
+{
+ "items": {
+  "F1": {
+   "name": "LetterDay",
+   "kind": "entry",
+   "label": "",
+   "desc": "Date of the letter: day",
+   "save": true
+  },
+  "F2": {
+   "name": "LetterMonth",
+   "kind": "entry",
+   "label": ",",
+   "desc": "Date of the letter: month",
+   "save": true
+  },
+  "F3": {
+   "name": "LetterYear",
+   "kind": "entry",
+   "label": ",",
+   "desc": "Date of the letter: year",
+   "save": true
+  },
+  "F4": {
+   "name": "PRIMARY_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "This will confirm that",
+   "desc": "The business the accounts are confirmed for"
+  },
+  "F5": {
+   "name": "GeneralAccountCAD",
+   "kind": "entry",
+   "label": "Account No. : (CDN Funds) General Account",
+   "desc": "Account no. (CDN funds) general account",
+   "save": true
+  },
+  "F6": {
+   "name": "GeneralAccountUSD",
+   "kind": "entry",
+   "label": "Account No. :(US Funds) General Account",
+   "desc": "Account no. (US funds) general account (if applicable)"
+  },
+  "F7": {
+   "name": "TrustAccountCAD",
+   "kind": "entry",
+   "label": "Account No. : (CDN Funds) Travel Industry Act Trust Account",
+   "desc": "Account no. (CDN funds) Travel Industry Act trust account",
+   "save": true
+  },
+  "F8": {
+   "name": "TrustAccountUSD",
+   "kind": "entry",
+   "label": "Account No. : (US Funds) Travel Industry Act Trust",
+   "desc": "Account no. (US funds) Travel Industry Act trust account (if applicable)"
+  },
+  "F9": {
+   "name": "ACCTMGR_FULL_NAME",
+   "kind": "db",
+   "label": "",
+   "desc": "The member's financial services representative: name"
+  },
+  "F10": {
+   "name": "ACCTMGR_POSITION",
+   "kind": "db",
+   "label": "",
+   "desc": "The member's financial services representative: position"
+  },
+  "B1": {
+   "name": "Member1Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "Signer 1 name"
+  },
+  "B2": {
+   "name": "Member1Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Signer 1 signature"
+  },
+  "B3": {
+   "name": "Member1SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Signer 1 date"
+  },
+  "B4": {
+   "name": "Member2Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "Signer 2 name"
+  },
+  "B5": {
+   "name": "Member2Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Signer 2 signature"
+  },
+  "B6": {
+   "name": "Member2SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Signer 2 date"
+  },
+  "B7": {
+   "name": "REQUESTUSER",
+   "kind": "db",
+   "label": "Authorizing Staff Member",
+   "desc": "Authorizing staff member"
+  },
+  "B8": {
+   "name": "PRIMARY_SIGN_DATE",
+   "kind": "db",
+   "label": "Date",
+   "desc": "Staff date"
+  }
+ },
+ "drop": [],
+ "skip": {},
+ "add": [],
+ "notes": [
+  "The four account numbers were each tagged PRIMARY_FULL_LEGAL_NAME (a merge-tag mix-up); named per account.",
+  "The sender's name and position below the letter are the member's FSR (Members_FSR_*): the DB's account manager, ACCTMGR_FULL_NAME / ACCTMGR_POSITION."
+ ],
+ "as_is": true
+}

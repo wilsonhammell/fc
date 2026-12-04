@@ -1,0 +1,258 @@
+{
+ "items": {
+  "F1": {
+   "name": "PRIMARY_BRANCH_NAME",
+   "kind": "db",
+   "label": "Regarding Branch:",
+   "desc": "Member's branch. CHECK: name or number (PRIMARY_BRANCH)"
+  },
+  "F2": {
+   "name": "PRIMARY_MEMBER_NUMBER",
+   "kind": "db",
+   "label": "",
+   "desc": "Member number"
+  },
+  "F3": {
+   "name": "Attorney1Name",
+   "kind": "entry",
+   "label": "Attorney:",
+   "desc": "Attorney:"
+  },
+  "F4": {
+   "name": "Attorney1Address",
+   "kind": "entry",
+   "label": "Address:",
+   "desc": "Address:"
+  },
+  "F5": {
+   "name": "Attorney1Address2",
+   "kind": "entry",
+   "label": "___________________________________________________",
+   "desc": "___________________________________________________"
+  },
+  "F6": {
+   "name": "Attorney1SIN",
+   "kind": "entry",
+   "label": "S.I.N.",
+   "desc": "Member's SIN"
+  },
+  "F7": {
+   "name": "Attorney2Name",
+   "kind": "entry",
+   "label": "Attorney:",
+   "desc": "Attorney:"
+  },
+  "F8": {
+   "name": "Attorney2Address",
+   "kind": "entry",
+   "label": "Address:",
+   "desc": "Address:"
+  },
+  "F9": {
+   "name": "Attorney2SIN",
+   "kind": "entry",
+   "label": "S.I.N.",
+   "desc": "Member's SIN"
+  },
+  "F10": {
+   "name": "SubstituteAttorney1Name",
+   "kind": "entry",
+   "label": "Attorney:",
+   "desc": "Attorney:"
+  },
+  "F11": {
+   "name": "SubstituteAttorney1Address",
+   "kind": "entry",
+   "label": "Address:",
+   "desc": "Address:"
+  },
+  "F12": {
+   "name": "SubstituteAttorney1SIN",
+   "kind": "entry",
+   "label": "S.I.N.",
+   "desc": "Member's SIN"
+  },
+  "F13": {
+   "name": "SubstituteAttorney2Name",
+   "kind": "entry",
+   "label": "Attorney:",
+   "desc": "Attorney:"
+  },
+  "F14": {
+   "name": "SubstituteAttorney2Address",
+   "kind": "entry",
+   "label": "Address:",
+   "desc": "Address:"
+  },
+  "F15": {
+   "name": "SubstituteAttorney2SIN",
+   "kind": "entry",
+   "label": "S.I.N.",
+   "desc": "Member's SIN"
+  },
+  "F18": {
+   "name": "AttorneysActing",
+   "kind": "entry",
+   "label": "jointly and severally (any or all attorney(s) can endorse transactions)",
+   "desc": "How the attorneys act: pick one",
+   "type": "checkbox",
+   "option": "Severally",
+   "save": true
+  },
+  "F19": {
+   "name": "AttorneysActing",
+   "kind": "entry",
+   "label": "jointly (all attorney(s) must endorse all transactions)",
+   "desc": "How the attorneys act: pick one",
+   "type": "checkbox",
+   "option": "Jointly",
+   "save": true
+  },
+  "F20": {
+   "name": "SignedAtCity",
+   "kind": "entry",
+   "label": "Executed at",
+   "desc": "Executed at"
+  },
+  "F21": {
+   "name": "SignedDay",
+   "kind": "entry",
+   "label": "Executed at ______________________ this",
+   "desc": "Executed at ______________________ this"
+  },
+  "F22": {
+   "name": "SignedMonth",
+   "kind": "entry",
+   "label": "Executed at ______________________ this ___________ day of",
+   "desc": "Executed at ______________________ this ___________ day of"
+  },
+  "F23": {
+   "name": "SignedYear",
+   "kind": "entry",
+   "label": "Executed at ______________________ this ___________ day of _________________ , 20",
+   "desc": "Executed at ______________________ this ___________ day of _________________ , 20"
+  },
+  "F24": {
+   "name": "Witness1Name",
+   "kind": "entry",
+   "label": "Name of Witness:",
+   "desc": "Name of Witness:"
+  },
+  "F25": {
+   "name": "Witness1Address",
+   "kind": "entry",
+   "label": "Address of Witness:",
+   "desc": "Address of Witness:"
+  },
+  "F26": {
+   "name": "Witness2Name",
+   "kind": "entry",
+   "label": "Name of Witness:",
+   "desc": "Name of Witness:"
+  },
+  "F27": {
+   "name": "Witness2Address",
+   "kind": "entry",
+   "label": "Address of Witness:",
+   "desc": "Address of Witness:"
+  },
+  "F28": {
+   "name": "Attorney1PrintedName",
+   "kind": "entry",
+   "label": "Name of Attorney (please print):",
+   "desc": "Name of Attorney (please print):"
+  },
+  "F29": {
+   "name": "Attorney2PrintedName",
+   "kind": "entry",
+   "label": "Name of Attorney (please print):",
+   "desc": "Name of Attorney (please print):"
+  },
+  "F30": {
+   "name": "Member1Signature",
+   "kind": "special",
+   "label": "_______________________________________________________________________",
+   "desc": "_______________________________________________________________________"
+  },
+  "F31": {
+   "name": "Attorney1SpecimenSignature",
+   "kind": "entry",
+   "label": "Signature of Attorney:",
+   "desc": "Signature of Attorney:"
+  },
+  "F32": {
+   "name": "Attorney2SpecimenSignature",
+   "kind": "entry",
+   "label": "Signature of Attorney:",
+   "desc": "Signature of Attorney:"
+  },
+  "B3": {
+   "name": "Witness1Signature",
+   "kind": "entry",
+   "label": "Signature of Witness:",
+   "desc": "Signature of Witness:"
+  },
+  "B4": {
+   "name": "Witness2Signature",
+   "kind": "entry",
+   "label": "Signature of Witness:",
+   "desc": "Signature of Witness:"
+  }
+ },
+ "drop": [
+  "B1",
+  "B2",
+  "B5",
+  "F16",
+  "F17"
+ ],
+ "skip": {},
+ "add": [
+  {
+   "page": 0,
+   "rect": [
+    99,
+    156,
+    404,
+    174
+   ],
+   "name": "PRIMARY_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "Grantor:",
+   "desc": "The grantor (the member) - one name line",
+   "type": "text"
+  },
+  {
+   "page": 0,
+   "rect": [
+    73.5,
+    536.3,
+    84.5,
+    547.3
+   ],
+   "name": "SubstituteAttorneysActing",
+   "kind": "entry",
+   "option": "Severally",
+   "label": "jointly and severally",
+   "desc": "How the substitute attorneys act: pick one",
+   "type": "checkbox"
+  },
+  {
+   "page": 0,
+   "rect": [
+    73.5,
+    548.9,
+    84.5,
+    559.9
+   ],
+   "name": "SubstituteAttorneysActing",
+   "kind": "entry",
+   "option": "Jointly",
+   "label": "jointly",
+   "desc": "How the substitute attorneys act: pick one",
+   "type": "checkbox"
+  }
+ ],
+ "notes": [],
+ "as_is": true
+}

@@ -1,0 +1,301 @@
+{
+ "items": {
+  "F1": {
+   "name": "PRIMARY_BRANCH",
+   "kind": "db",
+   "label": "Loan No.:",
+   "desc": "Loan No.:"
+  },
+  "F2": {
+   "name": "LOAN_SUB",
+   "kind": "candidate",
+   "label": "-",
+   "desc": "-"
+  },
+  "F3": {
+   "name": "PRIMARY_MAIL_ADDR_LINE1",
+   "kind": "candidate",
+   "label": "",
+   "desc": "(no label found)"
+  },
+  "F4": {
+   "name": "PRIMARY_MAIL_ADDR_LINE2",
+   "kind": "candidate",
+   "label": "",
+   "desc": "(no label found)"
+  },
+  "F5": {
+   "name": "PRIMARY_MAIL_ADDR_LINE3",
+   "kind": "candidate",
+   "label": "",
+   "desc": "(no label found)"
+  },
+  "F6": {
+   "name": "LOAN_APPROVED_AMOUNT",
+   "kind": "candidate",
+   "label": "amount of $",
+   "desc": "amount of $"
+  },
+  "F7": {
+   "name": "LOAN_PROJECTED_BALANCE",
+   "kind": "candidate",
+   "label": "Projected balance at maturity",
+   "desc": "Projected balance at maturity"
+  },
+  "F8": {
+   "name": "LOAN_INTEREST_RATE",
+   "kind": "candidate",
+   "label": "Interest rate",
+   "desc": "Interest rate"
+  },
+  "F9": {
+   "name": "LOAN_ORIGINAL_AMORTIZATION",
+   "kind": "candidate",
+   "label": "Original Amortization",
+   "desc": "Original Amortization"
+  },
+  "F10": {
+   "name": "LOAN_TERM_MONTHS",
+   "kind": "candidate",
+   "label": "Term (months)",
+   "desc": "Term (months)"
+  },
+  "F11": {
+   "name": "LOAN_TOTAL_PAYMENT",
+   "kind": "candidate",
+   "label": "Total Monthly Payment",
+   "desc": "Total Monthly Payment"
+  },
+  "F12": {
+   "name": "LOAN_REMAINING_AMORTIZATION",
+   "kind": "candidate",
+   "label": "Remaining Amortization",
+   "desc": "Remaining Amortization"
+  },
+  "F13": {
+   "name": "PMT_FREQ_CURRENT",
+   "kind": "candidate",
+   "label": "Payment Frequency",
+   "desc": "Payment Frequency"
+  },
+  "F14": {
+   "name": "PMT_FREQ_CURRENT",
+   "kind": "candidate",
+   "label": "YOUR OPTIONS FOR RENEWAL ARE AS FOLLOWS:",
+   "desc": "YOUR OPTIONS FOR RENEWAL ARE AS FOLLOWS:"
+  },
+  "F15": {
+   "name": "RenewalOption",
+   "kind": "entry",
+   "label": "(x)",
+   "desc": "(x)",
+   "type": "checkbox",
+   "option": "1Year",
+   "save": true
+  },
+  "F16": {
+   "name": "RENEWAL_RATE_1YR",
+   "kind": "candidate",
+   "label": "1 year closed",
+   "desc": "1 year closed"
+  },
+  "F17": {
+   "name": "RENEWAL_PAYMENT_1YR",
+   "kind": "candidate",
+   "label": "%",
+   "desc": "%"
+  },
+  "F18": {
+   "name": "RenewalOption",
+   "kind": "entry",
+   "label": "",
+   "desc": "(no label found)",
+   "type": "checkbox",
+   "option": "2Year",
+   "save": true
+  },
+  "F19": {
+   "name": "RENEWAL_RATE_2YR",
+   "kind": "candidate",
+   "label": "2 year closed",
+   "desc": "2 year closed"
+  },
+  "F20": {
+   "name": "RENEWAL_PAYMENT_2YR",
+   "kind": "candidate",
+   "label": "%",
+   "desc": "%"
+  },
+  "F21": {
+   "name": "RenewalOption",
+   "kind": "entry",
+   "label": "",
+   "desc": "(no label found)",
+   "type": "checkbox",
+   "option": "3Year",
+   "save": true
+  },
+  "F22": {
+   "name": "RENEWAL_RATE_3YR",
+   "kind": "candidate",
+   "label": "3 year closed",
+   "desc": "3 year closed"
+  },
+  "F23": {
+   "name": "RENEWAL_PAYMENT_3YR",
+   "kind": "candidate",
+   "label": "%",
+   "desc": "%"
+  },
+  "F24": {
+   "name": "RenewalOption",
+   "kind": "entry",
+   "label": "",
+   "desc": "(no label found)",
+   "type": "checkbox",
+   "option": "4Year",
+   "save": true
+  },
+  "F25": {
+   "name": "RENEWAL_RATE_4YR",
+   "kind": "candidate",
+   "label": "4 year closed",
+   "desc": "4 year closed"
+  },
+  "F26": {
+   "name": "RENEWAL_PAYMENT_4YR",
+   "kind": "candidate",
+   "label": "%",
+   "desc": "%"
+  },
+  "F27": {
+   "name": "RenewalOption",
+   "kind": "entry",
+   "label": "",
+   "desc": "(no label found)",
+   "type": "checkbox",
+   "option": "5Year",
+   "save": true
+  },
+  "F28": {
+   "name": "RENEWAL_RATE_5YR",
+   "kind": "candidate",
+   "label": "5 year closed",
+   "desc": "5 year closed"
+  },
+  "F29": {
+   "name": "RENEWAL_PAYMENT_5YR",
+   "kind": "candidate",
+   "label": "%",
+   "desc": "%"
+  },
+  "F30": {
+   "name": "RenewalOption",
+   "kind": "entry",
+   "label": "Note:",
+   "desc": "Note:",
+   "type": "checkbox",
+   "option": "Variable",
+   "save": true
+  },
+  "F31": {
+   "name": "RENEWAL_RATE_VARIABLE",
+   "kind": "candidate",
+   "label": "Variable",
+   "desc": "Variable"
+  },
+  "F32": {
+   "name": "RENEWAL_PAYMENT_VARIABLE",
+   "kind": "candidate",
+   "label": "Variable",
+   "desc": "Variable"
+  },
+  "F33": {
+   "name": "PRIMARY_BRANCH_PHONE",
+   "kind": "db",
+   "label": "office at",
+   "desc": "office at"
+  },
+  "F34": {
+   "name": "PRIMARY_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "Loan No.:",
+   "desc": "Loan No.:"
+  },
+  "F35": {
+   "name": "PRIMARY_MEMBER_NUMBER",
+   "kind": "db",
+   "label": "Loan No.:",
+   "desc": "Loan No.:"
+  },
+  "F36": {
+   "name": "PRIMARY_MEMBER_NUMBER",
+   "kind": "db",
+   "label": "Renewal Agreement, you",
+   "desc": "Renewal Agreement, you"
+  },
+  "F37": {
+   "name": "SIGNER1_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "",
+   "desc": "(no label found)"
+  },
+  "B3": {
+   "name": "Member1Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "signing row: Member1Name"
+  },
+  "B4": {
+   "name": "Member1Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "signing row: Member1Signature"
+  },
+  "B5": {
+   "name": "Member1SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "signing row: Member1SignDate"
+  },
+  "B6": {
+   "name": "Member2SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "signing row: Member2SignDate"
+  },
+  "B7": {
+   "name": "Member2Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "signing row: Member2Signature"
+  },
+  "B8": {
+   "name": "Member2Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "signing row: Member2Name"
+  },
+  "F38": {
+   "name": "LOAN_SUB",
+   "kind": "candidate",
+   "label": "Sub:",
+   "desc": "Sub:"
+  },
+  "F39": {
+   "name": "PRIMARY_MEMBER_NUMBER",
+   "kind": "db",
+   "label": "Member Number:",
+   "desc": "Member number"
+  }
+ },
+ "drop": [
+  "B1",
+  "B2",
+  "B9"
+ ],
+ "skip": {},
+ "add": [],
+ "notes": [],
+ "as_is": true
+}

@@ -1,0 +1,296 @@
+{
+ "items": {
+  "F1": {
+   "name": "DMD_ACCOUNT_NUMBER",
+   "kind": "db",
+   "label": "Account#:",
+   "desc": "Account number"
+  },
+  "F2": {
+   "name": "LicenseeAddress",
+   "kind": "entry",
+   "label": "Address:",
+   "desc": "Licensee's address"
+  },
+  "F3": {
+   "name": "LicenseePhone",
+   "kind": "entry",
+   "label": "Phone:",
+   "desc": "Licensee's phone"
+  },
+  "F4": {
+   "name": "LicenseeEmail",
+   "kind": "entry",
+   "label": "Email:",
+   "desc": "Licensee's email"
+  },
+  "F5": {
+   "name": "RemoveOfficer1Name",
+   "kind": "entry",
+   "label": "☐",
+   "desc": "Current officer 1 being removed: name",
+   "custom": "Required unless AddOfficer1Name is filled in (the form makes a change); Row RemoveOfficer1: all or nothing - required when any of RemoveOfficer1Name, RemoveOfficer1 is filled in"
+  },
+  "F6": {
+   "name": "RemoveOfficer2Name",
+   "kind": "entry",
+   "label": "☐",
+   "desc": "Current officer 2 being removed: name",
+   "custom": "Row RemoveOfficer2: all or nothing - required when any of RemoveOfficer2Name, RemoveOfficer2 is filled in"
+  },
+  "F7": {
+   "name": "RemoveOfficer3Name",
+   "kind": "entry",
+   "label": "☐",
+   "desc": "Current officer 3 being removed: name",
+   "custom": "Row RemoveOfficer3: all or nothing - required when any of RemoveOfficer3Name, RemoveOfficer3 is filled in"
+  },
+  "F8": {
+   "name": "RemoveOfficer4Name",
+   "kind": "entry",
+   "label": "☐",
+   "desc": "Current officer 4 being removed: name",
+   "custom": "Row RemoveOfficer4: all or nothing - required when any of RemoveOfficer4Name, RemoveOfficer4 is filled in"
+  },
+  "F10": {
+   "name": "AddOfficer1Name",
+   "kind": "entry",
+   "label": "☐",
+   "desc": "Replacement officer 1: name",
+   "custom": "Row AddOfficer1: all or nothing - required when any of AddOfficer1Name, AddOfficer1 is filled in"
+  },
+  "F11": {
+   "name": "AddOfficer2Name",
+   "kind": "entry",
+   "label": "☐",
+   "desc": "Replacement officer 2: name",
+   "custom": "Row AddOfficer2: all or nothing - required when any of AddOfficer2Name, AddOfficer2 is filled in"
+  },
+  "F12": {
+   "name": "AddOfficer3Name",
+   "kind": "entry",
+   "label": "☐",
+   "desc": "Replacement officer 3: name",
+   "custom": "Row AddOfficer3: all or nothing - required when any of AddOfficer3Name, AddOfficer3 is filled in"
+  },
+  "F13": {
+   "name": "AddOfficer4Name",
+   "kind": "entry",
+   "label": "☐",
+   "desc": "Replacement officer 4: name",
+   "custom": "Row AddOfficer4: all or nothing - required when any of AddOfficer4Name, AddOfficer4 is filled in"
+  },
+  "F14": {
+   "name": "RemoveOfficer1",
+   "kind": "entry",
+   "label": "☐",
+   "desc": "Remove officer 1 (tick)",
+   "type": "checkbox",
+   "custom": "Row RemoveOfficer1: all or nothing - required when any of RemoveOfficer1Name, RemoveOfficer1 is filled in"
+  },
+  "F15": {
+   "name": "RemoveOfficer2",
+   "kind": "entry",
+   "label": "☐",
+   "desc": "Remove officer 2 (tick)",
+   "type": "checkbox",
+   "custom": "Row RemoveOfficer2: all or nothing - required when any of RemoveOfficer2Name, RemoveOfficer2 is filled in"
+  },
+  "F16": {
+   "name": "RemoveOfficer3",
+   "kind": "entry",
+   "label": "☐",
+   "desc": "Remove officer 3 (tick)",
+   "type": "checkbox",
+   "custom": "Row RemoveOfficer3: all or nothing - required when any of RemoveOfficer3Name, RemoveOfficer3 is filled in"
+  },
+  "F17": {
+   "name": "RemoveOfficer4",
+   "kind": "entry",
+   "label": "",
+   "desc": "Remove officer 4 (tick)",
+   "type": "checkbox",
+   "custom": "Row RemoveOfficer4: all or nothing - required when any of RemoveOfficer4Name, RemoveOfficer4 is filled in"
+  },
+  "F18": {
+   "name": "AddOfficer1",
+   "kind": "entry",
+   "label": "☐",
+   "desc": "Add officer 1 (tick)",
+   "type": "checkbox",
+   "custom": "Row AddOfficer1: all or nothing - required when any of AddOfficer1Name, AddOfficer1 is filled in"
+  },
+  "F19": {
+   "name": "AddOfficer2",
+   "kind": "entry",
+   "label": "☐",
+   "desc": "Add officer 2 (tick)",
+   "type": "checkbox",
+   "custom": "Row AddOfficer2: all or nothing - required when any of AddOfficer2Name, AddOfficer2 is filled in"
+  },
+  "F20": {
+   "name": "AddOfficer3",
+   "kind": "entry",
+   "label": "☐",
+   "desc": "Add officer 3 (tick)",
+   "type": "checkbox",
+   "custom": "Row AddOfficer3: all or nothing - required when any of AddOfficer3Name, AddOfficer3 is filled in"
+  },
+  "F21": {
+   "name": "AddOfficer4",
+   "kind": "entry",
+   "label": "",
+   "desc": "Add officer 4 (tick)",
+   "type": "checkbox",
+   "custom": "Row AddOfficer4: all or nothing - required when any of AddOfficer4Name, AddOfficer4 is filled in"
+  },
+  "F22": {
+   "name": "SignedAtCity",
+   "kind": "entry",
+   "label": "",
+   "desc": "Agreement signed: city/town/village",
+   "save": true
+  },
+  "F23": {
+   "name": "SignedDay",
+   "kind": "entry",
+   "label": "",
+   "desc": "Agreement signed: day",
+   "save": true
+  },
+  "F24": {
+   "name": "SignedMonth",
+   "kind": "entry",
+   "label": "",
+   "desc": "Agreement signed: month",
+   "save": true
+  },
+  "F25": {
+   "name": "SignedYear",
+   "kind": "entry",
+   "label": "",
+   "desc": "Agreement signed: year",
+   "save": true
+  },
+  "F26": {
+   "name": "SignedAtProvince",
+   "kind": "entry",
+   "label": "",
+   "desc": "Agreement signed: province",
+   "save": true
+  },
+  "F27": {
+   "name": "Member1Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "Signer 1 name"
+  },
+  "F28": {
+   "name": "Member1Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Signer 1 signature"
+  },
+  "F29": {
+   "name": "Member2Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "Signer 2 name"
+  },
+  "F30": {
+   "name": "Member2Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Signer 2 signature"
+  },
+  "F31": {
+   "name": "Member3Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "Signer 3 name"
+  },
+  "F32": {
+   "name": "Member3Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Signer 3 signature"
+  },
+  "F33": {
+   "name": "Member4Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "Signer 4 name"
+  },
+  "F34": {
+   "name": "Member4Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Signer 4 signature"
+  },
+  "F35": {
+   "name": "REQUESTUSER",
+   "kind": "db",
+   "label": "Authorizing Staff Member",
+   "desc": "Authorizing staff member"
+  },
+  "F36": {
+   "name": "Member1SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Signer 1 date"
+  },
+  "F37": {
+   "name": "Member2SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Signer 2 date"
+  },
+  "F38": {
+   "name": "Member3SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Signer 3 date"
+  },
+  "F39": {
+   "name": "Member4SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Signer 4 date"
+  },
+  "F40": {
+   "name": "PRIMARY_SIGN_DATE",
+   "kind": "db",
+   "label": "Date",
+   "desc": "Staff date"
+  }
+ },
+ "drop": [
+  "B1",
+  "B2",
+  "F9"
+ ],
+ "skip": {},
+ "add": [
+  {
+   "page": 0,
+   "rect": [
+    80,
+    179,
+    540,
+    192
+   ],
+   "name": "PRIMARY_FULL_LEGAL_NAME",
+   "label": "Name of Licensee Holding Account in Trust",
+   "desc": "Name of licensee holding the account in trust",
+   "type": "text",
+   "kind": "db"
+  }
+ ],
+ "notes": [
+  "Names as on the 12-01 Designated Lottery Trust Account Agreement (Informal).",
+  "The form prints 'Name of Licensee Holding Account in Trust' with no line or field after it: a field was put under it (PRIMARY_FULL_LEGAL_NAME).",
+  "At least one officer is removed or added: Remove/AddOfficer1Name, one or the other, is required; each table row is all or nothing.",
+  "A text field sitting in the Add column's heading was taken off."
+ ],
+ "as_is": true
+}

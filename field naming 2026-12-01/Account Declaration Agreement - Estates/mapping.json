@@ -1,0 +1,233 @@
+{
+ "as_is": true,
+ "items": {
+  "F1": {
+   "name": "PRIMARY_BRANCH_NAME",
+   "kind": "db",
+   "label": "Credit Union Branch:",
+   "desc": "Member's branch. CHECK: name or number (PRIMARY_BRANCH)"
+  },
+  "F2": {
+   "name": "EstateTrusteeNames",
+   "kind": "entry",
+   "label": "as appointed in the Certificate of Appointment of Estate Trustee",
+   "desc": "Tick: trustee appointed in the Certificate of Appointment",
+   "save": true
+  },
+  "F3": {
+   "name": "EstateTrustee",
+   "kind": "entry",
+   "label": "document, and",
+   "desc": "Tick: trustee appointed in the Last Will",
+   "save": true,
+   "option": "Will"
+  },
+  "F4": {
+   "name": "EstateTrustee",
+   "kind": "entry",
+   "label": "as appointed in the Certificate of Appointment of Estate Trustee",
+   "desc": "Tick: trustee appointed in the Certificate of Appointment",
+   "save": true,
+   "option": "Certificate"
+  },
+  "F5": {
+   "name": "PRIMARY_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "Folio Name: Estate of",
+   "desc": "The estate's name (Folio Name: Estate of ...)"
+  },
+  "F6": {
+   "name": "PRIMARY_MEMBER_NUMBER",
+   "kind": "db",
+   "label": "Member #:",
+   "desc": "Member number"
+  },
+  "F7": {
+   "name": "SignedAtCity",
+   "kind": "entry",
+   "label": "at",
+   "desc": "City the agreement is signed at",
+   "save": true
+  },
+  "F8": {
+   "name": "SignedDay",
+   "kind": "entry",
+   "label": "in the Province of",
+   "desc": "Province the agreement is signed in",
+   "save": true
+  },
+  "F9": {
+   "name": "SignedMonth",
+   "kind": "entry",
+   "label": "Telephone:",
+   "desc": "Estate trustee 1's telephone. CHECK: home, work or cell"
+  },
+  "F10": {
+   "name": "SignedYear",
+   "kind": "entry",
+   "label": "Telephone:",
+   "desc": "Estate trustee 1's telephone. CHECK: home, work or cell"
+  },
+  "F11": {
+   "name": "ESTATE_CORRESPONDENCE_ADDRESS",
+   "kind": "candidate",
+   "label": "Estate Trustee Address for",
+   "desc": "Estate trustee's address for correspondence, c/o line. Could be SIGNER1_MAIL_FULL_LINE",
+   "save": true
+  },
+  "F12": {
+   "name": "ESTATE_CORRESPONDENCE_ADDRESS_2",
+   "kind": "candidate",
+   "label": "Correspondence:",
+   "desc": "Correspondence address, second line"
+  },
+  "F13": {
+   "name": "SIGNER1_HOME_PHONE",
+   "kind": "db",
+   "label": "Telephone:",
+   "desc": "Estate trustee 1's telephone. CHECK: home, work or cell"
+  },
+  "F14": {
+   "name": "SIGNER1_HOME_PHONE",
+   "kind": "db",
+   "label": "Telephone:",
+   "desc": "Estate trustee 1's telephone. CHECK: home, work or cell"
+  },
+  "F15": {
+   "name": "Member1Name",
+   "kind": "special",
+   "label": "Estate Trustee:",
+   "desc": "Estate trustee 1 (signer 1)"
+  },
+  "F16": {
+   "name": "Member1Signature",
+   "kind": "special",
+   "label": "Signature:",
+   "desc": "Estate trustee 1"
+  },
+  "F17": {
+   "name": "Member1SignDate",
+   "kind": "special",
+   "label": "Signature:",
+   "desc": "Estate trustee 1"
+  },
+  "F18": {
+   "name": "SIGNER1_HOME_PHONE",
+   "kind": "db",
+   "label": "Telephone:",
+   "desc": "Estate trustee 1's telephone. CHECK: home, work or cell"
+  },
+  "F19": {
+   "name": "Member2Name",
+   "kind": "special",
+   "label": "Estate Trustee:",
+   "desc": "Estate trustee 2"
+  },
+  "F20": {
+   "name": "Member2Signature",
+   "kind": "special",
+   "label": "Signature:",
+   "desc": "Estate trustee 2"
+  },
+  "F21": {
+   "name": "Member2SignDate",
+   "kind": "special",
+   "label": "Signature:",
+   "desc": "Estate trustee 1"
+  },
+  "F22": {
+   "name": "SIGNER2_HOME_PHONE",
+   "kind": "db",
+   "label": "Telephone:",
+   "desc": "Estate trustee 2's telephone"
+  },
+  "F23": {
+   "name": "Member3Name",
+   "kind": "special",
+   "label": "Estate Trustee:",
+   "desc": "Estate trustee 3"
+  },
+  "F24": {
+   "name": "Member3Signature",
+   "kind": "special",
+   "label": "Signature:",
+   "desc": "Estate trustee 3"
+  },
+  "F25": {
+   "name": "Member3SignDate",
+   "kind": "special",
+   "label": "Signature:",
+   "desc": "Estate trustee 1"
+  },
+  "F26": {
+   "name": "SIGNER3_HOME_PHONE",
+   "kind": "db",
+   "label": "Telephone:",
+   "desc": "Estate trustee 3's telephone"
+  },
+  "F27": {
+   "name": "Member4Name",
+   "kind": "special",
+   "label": "Estate Trustee:",
+   "desc": "Estate trustee 4"
+  },
+  "F28": {
+   "name": "Member4Signature",
+   "kind": "special",
+   "label": "Signature:",
+   "desc": "Estate trustee 4"
+  },
+  "F29": {
+   "name": "Member4SignDate",
+   "kind": "special",
+   "label": "Signature:",
+   "desc": "Estate trustee 1"
+  },
+  "F30": {
+   "name": "SIGNER4_HOME_PHONE",
+   "kind": "db",
+   "label": "Telephone:",
+   "desc": "Estate trustee 4's telephone"
+  },
+  "F31": {
+   "name": "REQUESTUSER",
+   "kind": "db",
+   "label": "Coach",
+   "desc": "Coach (staff member) name"
+  },
+  "F32": {
+   "name": "PRIMARY_SIGN_DATE",
+   "kind": "db",
+   "label": "This agreement is being signed on",
+   "desc": "Date the agreement is signed"
+  },
+  "F33": {
+   "name": "SIGNER1_MEMBER_NUMBER",
+   "kind": "db",
+   "label": "Member# of Estate",
+   "desc": "Estate trustee 1's member number. CHECK: SIGNER numbering vs the trustee picked in Member1Name"
+  },
+  "F34": {
+   "name": "SIGNER2_MEMBER_NUMBER",
+   "kind": "db",
+   "label": "Member# of Estate",
+   "desc": "Estate trustee 2's member number"
+  },
+  "F35": {
+   "name": "SIGNER3_MEMBER_NUMBER",
+   "kind": "db",
+   "label": "Member# of Estate",
+   "desc": "Estate trustee 3's member number"
+  },
+  "F36": {
+   "name": "SIGNER4_MEMBER_NUMBER",
+   "kind": "db",
+   "label": "Member# of Estate",
+   "desc": "Estate trustee 4's member number"
+  }
+ },
+ "skip": {},
+ "drop": [],
+ "notes": [],
+ "reviewed copy": "field naming\\Account Declaration Agreement - Estates"
+}

@@ -1,0 +1,446 @@
+{
+ "as_is": true,
+ "items": {
+  "F1": {
+   "name": "PlanType",
+   "kind": "entry",
+   "label": "RIF",
+   "desc": "Tick: RIF",
+   "save": true,
+   "option": "RIF"
+  },
+  "F2": {
+   "name": "PlanType",
+   "kind": "entry",
+   "label": "LIF (ON)",
+   "desc": "Tick: LIF (Ontario)",
+   "save": true,
+   "option": "LIF"
+  },
+  "F3": {
+   "name": "PlanType",
+   "kind": "entry",
+   "label": "RLIF (FED)",
+   "desc": "Tick: RLIF (federal)",
+   "save": true,
+   "option": "RLIF"
+  },
+  "F4": {
+   "name": "PRIMARY_BRANCH_NAME",
+   "kind": "db",
+   "label": "Branch",
+   "desc": "Member's branch. CHECK: name or number (PRIMARY_BRANCH)"
+  },
+  "F5": {
+   "name": "PRIMARY_MEMBER_NUMBER",
+   "kind": "db",
+   "label": "Member Number",
+   "desc": "Member number"
+  },
+  "F6": {
+   "name": "RSP_ACCOUNT_OPENED",
+   "kind": "db",
+   "label": "Contract Date",
+   "desc": "Contract date. CHECK: is this plan in the RSP_ tables"
+  },
+  "F7": {
+   "name": "RSP_ACCOUNT_CONTRACT",
+   "kind": "db",
+   "label": "Contract Number",
+   "desc": "Contract number. CHECK: is this plan in the RSP_ tables"
+  },
+  "F8": {
+   "name": "PRIMARY_SURNAME",
+   "kind": "db",
+   "label": "Annuitant’s Last Name",
+   "desc": "Member's surname"
+  },
+  "F9": {
+   "name": "PRIMARY_NAME",
+   "kind": "db",
+   "label": "Annuitant’s First Name",
+   "desc": "Member's first name"
+  },
+  "F10": {
+   "name": "PRIMARY_SIN",
+   "kind": "db",
+   "label": "Social Insurance Number",
+   "desc": "Member's SIN"
+  },
+  "F11": {
+   "name": "PRIMARY_DATE_OF_BIRTH",
+   "kind": "db",
+   "label": "Date of Birth",
+   "desc": "Member's date of birth"
+  },
+  "F12": {
+   "name": "SPOUSE_MEMBER_NUMBER",
+   "kind": "candidate",
+   "label": "Spouse/Common-law Partner Account #",
+   "desc": "Spouse / common-law partner's account #",
+   "custom": "Required when Spousal is Yes"
+  },
+  "F13": {
+   "name": "SPOUSE_FULL_NAME",
+   "kind": "db",
+   "label": "Spouse/Common-law Partner Name:",
+   "desc": "Spouse / common-law partner's name"
+  },
+  "F14": {
+   "name": "SPOUSE_SIN",
+   "kind": "candidate",
+   "label": "Spouse/Common-law Partner S.I.N.:",
+   "desc": "Spouse / common-law partner's SIN - the DB list has no spouse SIN",
+   "custom": "Required when Spousal is Yes"
+  },
+  "F15": {
+   "name": "PaymentStartDate",
+   "kind": "entry",
+   "label": "Start Date:",
+   "desc": "Payment start date",
+   "save": true
+  },
+  "F16": {
+   "name": "PaymentSpecifiedAmount",
+   "kind": "entry",
+   "label": "Specified $",
+   "desc": "Specified amount $",
+   "custom": "Required when PaymentOption is Specified"
+  },
+  "F17": {
+   "name": "ExtraTaxAmount",
+   "kind": "entry",
+   "label": "Percentage or Amount",
+   "desc": "Extra tax: percentage or amount",
+   "custom": "Required when ExtraTax is Yes"
+  },
+  "F18": {
+   "name": "SpouseBirthDay",
+   "kind": "entry",
+   "label": "DD MM",
+   "desc": "Spouse's birthdate, DD (SPOUSE_DATE_OF_BIRTH would load it whole)",
+   "custom": "Required when AgeBase is Spouse (with SpouseBirthMonth and SpouseBirthYear)"
+  },
+  "F19": {
+   "name": "SpouseBirthMonth",
+   "kind": "entry",
+   "label": "MM YY",
+   "desc": "Spouse's birthdate, MM"
+  },
+  "F20": {
+   "name": "SpouseBirthYear",
+   "kind": "entry",
+   "label": "YY",
+   "desc": "Spouse's birthdate, YY"
+  },
+  "F21": {
+   "name": "PayFromType",
+   "kind": "entry",
+   "label": "Type:",
+   "desc": "Select from: type",
+   "save": true
+  },
+  "F22": {
+   "name": "PayFromSub",
+   "kind": "entry",
+   "label": "Sub:",
+   "desc": "Select from: sub",
+   "save": true
+  },
+  "F23": {
+   "name": "PayToType",
+   "kind": "entry",
+   "label": "Type:",
+   "desc": "Select to: type",
+   "custom": "Required when DepositToAccount is ticked"
+  },
+  "F24": {
+   "name": "PayToSub",
+   "kind": "entry",
+   "label": "",
+   "desc": "Select to: sub",
+   "custom": "Required when DepositToAccount is ticked"
+  },
+  "F25": {
+   "name": "PayToAccount",
+   "kind": "entry",
+   "label": "Acct:",
+   "desc": "Select to: account",
+   "custom": "Required when DepositToAccount is ticked"
+  },
+  "F27": {
+   "name": "InvestmentInstructions1",
+   "kind": "entry",
+   "label": "INVESTMENT INSTRUCTIONS FOR FUNDS",
+   "desc": "Investment instructions for funds, line 1",
+   "save": true
+  },
+  "F28": {
+   "name": "InvestmentInstructions2",
+   "kind": "entry",
+   "label": "",
+   "desc": "line 2"
+  },
+  "F29": {
+   "name": "InvestmentInstructions3",
+   "kind": "entry",
+   "label": "",
+   "desc": "line 3"
+  },
+  "F30": {
+   "name": "InvestmentInstructions4",
+   "kind": "entry",
+   "label": "",
+   "desc": "line 4"
+  },
+  "F31": {
+   "name": "Member1SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Date signed"
+  },
+  "F32": {
+   "name": "Member1Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Annuitant's signature"
+  },
+  "F33": {
+   "name": "PRIMARY_MAIL_ADDR_LINE1",
+   "kind": "entry",
+   "desc": "Address/postal code, first box"
+  },
+  "F34": {
+   "name": "PRIMARY_MAIL_ADDR_LINE2",
+   "kind": "entry",
+   "desc": "Address/postal code, second box"
+  },
+  "F35": {
+   "name": "PRIMARY_MAIL_ADDR_LINE3",
+   "kind": "entry",
+   "desc": "Address/postal code, third box"
+  },
+  "F36": {
+   "name": "Spousal",
+   "kind": "entry",
+   "label": "SPOUSAL",
+   "desc": "N: no funds came from an RRSP the spouse contributed to",
+   "save": true,
+   "option": "No"
+  },
+  "F37": {
+   "name": "Spousal",
+   "kind": "entry",
+   "label": "",
+   "desc": "Y: funds came from an RRSP the spouse contributed to",
+   "save": true,
+   "option": "Yes"
+  },
+  "F38": {
+   "name": "Designation",
+   "kind": "entry",
+   "label": "DESIGNATION",
+   "desc": "S/CLP: designation of successor annuitant",
+   "save": true,
+   "option": "Successor"
+  },
+  "F39": {
+   "name": "Designation",
+   "kind": "entry",
+   "label": "",
+   "desc": "B: designation of beneficiary only",
+   "save": true,
+   "option": "Beneficiary"
+  },
+  "F40": {
+   "name": "Designation",
+   "kind": "entry",
+   "label": "",
+   "desc": "N: no beneficiary designated",
+   "save": true,
+   "option": "None"
+  },
+  "F41": {
+   "name": "PayDue",
+   "kind": "entry",
+   "label": "15th",
+   "desc": "Pay due on the 15th",
+   "save": true,
+   "option": "Day15"
+  },
+  "F42": {
+   "name": "PaymentOption",
+   "kind": "entry",
+   "label": "Specified $",
+   "desc": "Payment: specified amount",
+   "save": true,
+   "option": "Specified"
+  },
+  "F43": {
+   "name": "PaymentOption",
+   "kind": "entry",
+   "label": "Minimum",
+   "desc": "Payment: minimum",
+   "save": true,
+   "option": "Minimum"
+  },
+  "F44": {
+   "name": "ExtraTax",
+   "kind": "entry",
+   "label": "No",
+   "desc": "Withhold extra taxes: no",
+   "save": true,
+   "option": "No"
+  },
+  "F45": {
+   "name": "PayDue",
+   "kind": "entry",
+   "label": "28th",
+   "desc": "Pay due on the 28th",
+   "save": true,
+   "option": "Day28"
+  },
+  "F46": {
+   "name": "MinimumTax",
+   "kind": "entry",
+   "label": "$",
+   "desc": "No tax on minimum",
+   "custom": "Required when PaymentOption is Minimum",
+   "option": "No"
+  },
+  "F47": {
+   "name": "ExtraTax",
+   "kind": "entry",
+   "label": "Yes (if Yes)",
+   "desc": "Withhold extra taxes: yes",
+   "save": true,
+   "option": "Yes"
+  },
+  "F48": {
+   "name": "PaymentBasis",
+   "kind": "entry",
+   "label": "Net (after tax)",
+   "desc": "Net (after tax)",
+   "custom": "Required when PaymentOption is Specified",
+   "option": "Net"
+  },
+  "F49": {
+   "name": "MinimumTax",
+   "kind": "entry",
+   "label": "Yes – Tax on Minimum",
+   "desc": "Yes, tax on minimum",
+   "custom": "Required when PaymentOption is Minimum",
+   "option": "Yes"
+  },
+  "F50": {
+   "name": "PaymentBasis",
+   "kind": "entry",
+   "label": "Minimum",
+   "desc": "Gross (before tax)",
+   "custom": "Required when PaymentOption is Specified",
+   "option": "Gross"
+  },
+  "F51": {
+   "name": "PaymentOption",
+   "kind": "entry",
+   "label": "Gross",
+   "desc": "Maximum (LIF/RLIF only)",
+   "save": true,
+   "option": "Maximum"
+  },
+  "F52": {
+   "name": "PayFrequency",
+   "kind": "entry",
+   "label": "Monthly",
+   "desc": "Pay frequency: monthly",
+   "save": true,
+   "option": "Monthly"
+  },
+  "F53": {
+   "name": "PayFrequency",
+   "kind": "entry",
+   "label": "Quarterly",
+   "desc": "quarterly",
+   "save": true,
+   "option": "Quarterly"
+  },
+  "F54": {
+   "name": "PayFrequency",
+   "kind": "entry",
+   "label": "Semi-Annually",
+   "desc": "semi-annually",
+   "save": true,
+   "option": "SemiAnnual"
+  },
+  "F55": {
+   "name": "PayFrequency",
+   "kind": "entry",
+   "label": "Annual",
+   "desc": "annual",
+   "save": true,
+   "option": "Annual"
+  },
+  "F56": {
+   "name": "ContinuePayment",
+   "kind": "entry",
+   "label": "Yes",
+   "desc": "Continue same payment next year: yes",
+   "save": true,
+   "option": "Yes"
+  },
+  "F57": {
+   "name": "ContinuePayment",
+   "kind": "entry",
+   "label": "No",
+   "desc": "no",
+   "save": true,
+   "option": "No"
+  },
+  "F58": {
+   "name": "AgeBase",
+   "kind": "entry",
+   "label": "AGE",
+   "desc": "A: age of annuitant",
+   "save": true,
+   "option": "Annuitant"
+  },
+  "F59": {
+   "name": "AgeBase",
+   "kind": "entry",
+   "label": "",
+   "desc": "S/CLP: spouse's age",
+   "save": true,
+   "option": "Spouse"
+  },
+  "F60": {
+   "name": "DepositToAccount",
+   "kind": "entry",
+   "label": "PAYMENT",
+   "desc": "Payment method: deposit to account",
+   "save": true,
+   "type": "checkbox"
+  },
+  "B6": {
+   "name": "REQUESTUSER",
+   "kind": "db",
+   "label": "Contract Number",
+   "desc": "Contract number. CHECK: is this plan in the RSP_ tables"
+  }
+ },
+ "skip": {},
+ "drop": [
+  "B1",
+  "B2",
+  "B3",
+  "B4",
+  "B5",
+  "B7",
+  "B8",
+  "F26"
+ ],
+ "notes": [
+  "An old wide 'Select to' box overlapping the type/sub/account boxes was dropped.",
+  "Fields renamed where the carried names were wrong on this layout: the annuitant's signature (was PRIMARY_SURNAME), the four investment-instruction lines, the three address boxes (PRIMARY_MAIL_ADDR_LINE1-3). An unlabelled box under 'Select to' was taken off."
+ ],
+ "reviewed copy": "field naming\\RRIF Application"
+}

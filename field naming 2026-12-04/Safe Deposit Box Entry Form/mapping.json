@@ -1,0 +1,577 @@
+{
+ "items": {
+  "F1": {
+   "name": "TenantsInCommonToSign",
+   "kind": "entry",
+   "label": "Tenant in common -",
+   "desc": "Tenants in common: number who must sign",
+   "custom": "Required when Tenancy is TenantInCommon"
+  },
+  "F2": {
+   "name": "PRIMARY_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "Lessee’(s) Name(s):",
+   "desc": "Lessee(s) name(s)"
+  },
+  "F6": {
+   "name": "PRIMARY_MEMBER_NUMBER",
+   "kind": "db",
+   "label": "Member Number:",
+   "desc": "Member number"
+  },
+  "F7": {
+   "name": "BoxNumber",
+   "kind": "entry",
+   "label": "Box #:",
+   "desc": "Safe deposit box number",
+   "save": true
+  },
+  "F8": {
+   "name": "KeyNumber",
+   "kind": "entry",
+   "label": "Key #:",
+   "desc": "Key number",
+   "save": true
+  },
+  "F9": {
+   "name": "Tenancy",
+   "kind": "entry",
+   "label": "Joint Tenant – any 1 to sign",
+   "desc": "Joint tenant - any 1 to sign",
+   "type": "checkbox",
+   "option": "JointTenant",
+   "save": true
+  },
+  "F10": {
+   "name": "Tenancy",
+   "kind": "entry",
+   "label": "or",
+   "desc": "Tenant in common - # to sign",
+   "type": "checkbox",
+   "option": "TenantInCommon",
+   "save": true
+  }
+ },
+ "drop": [
+  "F3",
+  "F4",
+  "F5"
+ ],
+ "skip": {
+  "B1": "sample signature line: a specimen signed by hand",
+  "B2": "sample signature line: a specimen signed by hand",
+  "B3": "sample signature line: a specimen signed by hand",
+  "B4": "sample signature line: a specimen signed by hand"
+ },
+ "add": [
+  {
+   "page": 0,
+   "rect": [
+    38.5,
+    373.8,
+    118.5,
+    399.0
+   ],
+   "name": "Access1Date",
+   "label": "",
+   "desc": "Access 1: date",
+   "type": "text",
+   "kind": "entry"
+  },
+  {
+   "page": 0,
+   "rect": [
+    122,
+    373.8,
+    182,
+    399.0
+   ],
+   "name": "Access1Time",
+   "label": "",
+   "desc": "Access 1: time",
+   "type": "text",
+   "kind": "entry"
+  },
+  {
+   "page": 0,
+   "rect": [
+    497.5,
+    373.8,
+    573.5,
+    399.0
+   ],
+   "name": "Access1StaffInitials",
+   "label": "",
+   "desc": "Access 1: staff initials",
+   "type": "text",
+   "kind": "entry"
+  },
+  {
+   "page": 0,
+   "rect": [
+    38.5,
+    402.0,
+    118.5,
+    427.2
+   ],
+   "name": "Access2Date",
+   "label": "",
+   "desc": "Access 2: date",
+   "type": "text",
+   "kind": "entry"
+  },
+  {
+   "page": 0,
+   "rect": [
+    122,
+    402.0,
+    182,
+    427.2
+   ],
+   "name": "Access2Time",
+   "label": "",
+   "desc": "Access 2: time",
+   "type": "text",
+   "kind": "entry"
+  },
+  {
+   "page": 0,
+   "rect": [
+    497.5,
+    402.0,
+    573.5,
+    427.2
+   ],
+   "name": "Access2StaffInitials",
+   "label": "",
+   "desc": "Access 2: staff initials",
+   "type": "text",
+   "kind": "entry"
+  },
+  {
+   "page": 0,
+   "rect": [
+    38.5,
+    430.2,
+    118.5,
+    455.2
+   ],
+   "name": "Access3Date",
+   "label": "",
+   "desc": "Access 3: date",
+   "type": "text",
+   "kind": "entry"
+  },
+  {
+   "page": 0,
+   "rect": [
+    122,
+    430.2,
+    182,
+    455.2
+   ],
+   "name": "Access3Time",
+   "label": "",
+   "desc": "Access 3: time",
+   "type": "text",
+   "kind": "entry"
+  },
+  {
+   "page": 0,
+   "rect": [
+    497.5,
+    430.2,
+    573.5,
+    455.2
+   ],
+   "name": "Access3StaffInitials",
+   "label": "",
+   "desc": "Access 3: staff initials",
+   "type": "text",
+   "kind": "entry"
+  },
+  {
+   "page": 0,
+   "rect": [
+    38.5,
+    458.2,
+    118.5,
+    483.4
+   ],
+   "name": "Access4Date",
+   "label": "",
+   "desc": "Access 4: date",
+   "type": "text",
+   "kind": "entry"
+  },
+  {
+   "page": 0,
+   "rect": [
+    122,
+    458.2,
+    182,
+    483.4
+   ],
+   "name": "Access4Time",
+   "label": "",
+   "desc": "Access 4: time",
+   "type": "text",
+   "kind": "entry"
+  },
+  {
+   "page": 0,
+   "rect": [
+    497.5,
+    458.2,
+    573.5,
+    483.4
+   ],
+   "name": "Access4StaffInitials",
+   "label": "",
+   "desc": "Access 4: staff initials",
+   "type": "text",
+   "kind": "entry"
+  },
+  {
+   "page": 0,
+   "rect": [
+    38.5,
+    486.4,
+    118.5,
+    511.4
+   ],
+   "name": "Access5Date",
+   "label": "",
+   "desc": "Access 5: date",
+   "type": "text",
+   "kind": "entry"
+  },
+  {
+   "page": 0,
+   "rect": [
+    122,
+    486.4,
+    182,
+    511.4
+   ],
+   "name": "Access5Time",
+   "label": "",
+   "desc": "Access 5: time",
+   "type": "text",
+   "kind": "entry"
+  },
+  {
+   "page": 0,
+   "rect": [
+    497.5,
+    486.4,
+    573.5,
+    511.4
+   ],
+   "name": "Access5StaffInitials",
+   "label": "",
+   "desc": "Access 5: staff initials",
+   "type": "text",
+   "kind": "entry"
+  },
+  {
+   "page": 0,
+   "rect": [
+    38.5,
+    514.4,
+    118.5,
+    539.6
+   ],
+   "name": "Access6Date",
+   "label": "",
+   "desc": "Access 6: date",
+   "type": "text",
+   "kind": "entry"
+  },
+  {
+   "page": 0,
+   "rect": [
+    122,
+    514.4,
+    182,
+    539.6
+   ],
+   "name": "Access6Time",
+   "label": "",
+   "desc": "Access 6: time",
+   "type": "text",
+   "kind": "entry"
+  },
+  {
+   "page": 0,
+   "rect": [
+    497.5,
+    514.4,
+    573.5,
+    539.6
+   ],
+   "name": "Access6StaffInitials",
+   "label": "",
+   "desc": "Access 6: staff initials",
+   "type": "text",
+   "kind": "entry"
+  },
+  {
+   "page": 0,
+   "rect": [
+    38.5,
+    542.6,
+    118.5,
+    567.8
+   ],
+   "name": "Access7Date",
+   "label": "",
+   "desc": "Access 7: date",
+   "type": "text",
+   "kind": "entry"
+  },
+  {
+   "page": 0,
+   "rect": [
+    122,
+    542.6,
+    182,
+    567.8
+   ],
+   "name": "Access7Time",
+   "label": "",
+   "desc": "Access 7: time",
+   "type": "text",
+   "kind": "entry"
+  },
+  {
+   "page": 0,
+   "rect": [
+    497.5,
+    542.6,
+    573.5,
+    567.8
+   ],
+   "name": "Access7StaffInitials",
+   "label": "",
+   "desc": "Access 7: staff initials",
+   "type": "text",
+   "kind": "entry"
+  },
+  {
+   "page": 0,
+   "rect": [
+    38.5,
+    570.8,
+    118.5,
+    595.8
+   ],
+   "name": "Access8Date",
+   "label": "",
+   "desc": "Access 8: date",
+   "type": "text",
+   "kind": "entry"
+  },
+  {
+   "page": 0,
+   "rect": [
+    122,
+    570.8,
+    182,
+    595.8
+   ],
+   "name": "Access8Time",
+   "label": "",
+   "desc": "Access 8: time",
+   "type": "text",
+   "kind": "entry"
+  },
+  {
+   "page": 0,
+   "rect": [
+    497.5,
+    570.8,
+    573.5,
+    595.8
+   ],
+   "name": "Access8StaffInitials",
+   "label": "",
+   "desc": "Access 8: staff initials",
+   "type": "text",
+   "kind": "entry"
+  },
+  {
+   "page": 0,
+   "rect": [
+    38.5,
+    598.8,
+    118.5,
+    624.0
+   ],
+   "name": "Access9Date",
+   "label": "",
+   "desc": "Access 9: date",
+   "type": "text",
+   "kind": "entry"
+  },
+  {
+   "page": 0,
+   "rect": [
+    122,
+    598.8,
+    182,
+    624.0
+   ],
+   "name": "Access9Time",
+   "label": "",
+   "desc": "Access 9: time",
+   "type": "text",
+   "kind": "entry"
+  },
+  {
+   "page": 0,
+   "rect": [
+    497.5,
+    598.8,
+    573.5,
+    624.0
+   ],
+   "name": "Access9StaffInitials",
+   "label": "",
+   "desc": "Access 9: staff initials",
+   "type": "text",
+   "kind": "entry"
+  },
+  {
+   "page": 0,
+   "rect": [
+    38.5,
+    627.0,
+    118.5,
+    652.2
+   ],
+   "name": "Access10Date",
+   "label": "",
+   "desc": "Access 10: date",
+   "type": "text",
+   "kind": "entry"
+  },
+  {
+   "page": 0,
+   "rect": [
+    122,
+    627.0,
+    182,
+    652.2
+   ],
+   "name": "Access10Time",
+   "label": "",
+   "desc": "Access 10: time",
+   "type": "text",
+   "kind": "entry"
+  },
+  {
+   "page": 0,
+   "rect": [
+    497.5,
+    627.0,
+    573.5,
+    652.2
+   ],
+   "name": "Access10StaffInitials",
+   "label": "",
+   "desc": "Access 10: staff initials",
+   "type": "text",
+   "kind": "entry"
+  },
+  {
+   "page": 0,
+   "rect": [
+    38.5,
+    655.2,
+    118.5,
+    680.2
+   ],
+   "name": "Access11Date",
+   "label": "",
+   "desc": "Access 11: date",
+   "type": "text",
+   "kind": "entry"
+  },
+  {
+   "page": 0,
+   "rect": [
+    122,
+    655.2,
+    182,
+    680.2
+   ],
+   "name": "Access11Time",
+   "label": "",
+   "desc": "Access 11: time",
+   "type": "text",
+   "kind": "entry"
+  },
+  {
+   "page": 0,
+   "rect": [
+    497.5,
+    655.2,
+    573.5,
+    680.2
+   ],
+   "name": "Access11StaffInitials",
+   "label": "",
+   "desc": "Access 11: staff initials",
+   "type": "text",
+   "kind": "entry"
+  },
+  {
+   "page": 0,
+   "rect": [
+    38.5,
+    683.2,
+    118.5,
+    708.4
+   ],
+   "name": "Access12Date",
+   "label": "",
+   "desc": "Access 12: date",
+   "type": "text",
+   "kind": "entry"
+  },
+  {
+   "page": 0,
+   "rect": [
+    122,
+    683.2,
+    182,
+    708.4
+   ],
+   "name": "Access12Time",
+   "label": "",
+   "desc": "Access 12: time",
+   "type": "text",
+   "kind": "entry"
+  },
+  {
+   "page": 0,
+   "rect": [
+    497.5,
+    683.2,
+    573.5,
+    708.4
+   ],
+   "name": "Access12StaffInitials",
+   "label": "",
+   "desc": "Access 12: staff initials",
+   "type": "text",
+   "kind": "entry"
+  }
+ ],
+ "notes": [
+  "Access log: a date, time and staff-initials field in each of the 12 rows; the Authorized Signature column is signed by hand at each visit, so it has no field.",
+  "Two stray fields floating between the name and member-number rows (no line under them) and a second lessee-name field past the end of its line were taken off."
+ ],
+ "as_is": true
+}

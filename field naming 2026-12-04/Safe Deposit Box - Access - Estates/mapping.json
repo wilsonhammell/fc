@@ -1,0 +1,188 @@
+{
+ "as_is": true,
+ "items": {
+  "F1": {
+   "name": "PRIMARY_SIN",
+   "kind": "db",
+   "label": "SIN:",
+   "desc": "Member's SIN"
+  },
+  "F2": {
+   "name": "PRIMARY_MAIL_ADDR_LINE1",
+   "kind": "candidate",
+   "label": "Late of:",
+   "desc": "Member's mailing address, in full on one line (the form prints one box for it)"
+  },
+  "F3": {
+   "name": "PRIMARY_MAIL_ADDR_LINE2",
+   "kind": "candidate",
+   "label": "Late of:",
+   "desc": "Member's mailing address, in full on one line (the form prints one box for it)"
+  },
+  "F4": {
+   "name": "PRIMARY_MAIL_ADDR_LINE3",
+   "kind": "candidate",
+   "label": "Late of:",
+   "desc": "Member's mailing address, in full on one line (the form prints one box for it)"
+  },
+  "F5": {
+   "name": "SDB_NUMBER",
+   "kind": "candidate",
+   "label": "Safe Deposit Box #",
+   "desc": "Safe deposit box #",
+   "save": true
+  },
+  "F6": {
+   "name": "SDBAccessDay",
+   "kind": "entry",
+   "label": "was accessed on the",
+   "desc": "Box accessed on the ___ day",
+   "save": true
+  },
+  "F7": {
+   "name": "SDBAccessMonth",
+   "kind": "entry",
+   "label": "day of",
+   "desc": "of ___ (month)",
+   "save": true
+  },
+  "F8": {
+   "name": "SDBAccessYear",
+   "kind": "entry",
+   "label": ", 20",
+   "desc": ", 20__",
+   "save": true
+  },
+  "F9": {
+   "name": "WillDatedDay",
+   "kind": "entry",
+   "label": "Nothing was removed except the Original Will dated:",
+   "desc": "Original will dated: day",
+   "save": true
+  },
+  "F10": {
+   "name": "WillDatedMonth",
+   "kind": "entry",
+   "label": "day of",
+   "desc": "month",
+   "save": true
+  },
+  "F11": {
+   "name": "WillDatedYear",
+   "kind": "entry",
+   "label": ", 20",
+   "desc": "year",
+   "save": true
+  },
+  "F12": {
+   "name": "Member1Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "Estate trustee 1"
+  },
+  "F13": {
+   "name": "Member1Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Signer 1"
+  },
+  "F14": {
+   "name": "Member1SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Signer 1"
+  },
+  "F15": {
+   "name": "Member2Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "Estate trustee 2"
+  },
+  "F16": {
+   "name": "Member2Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Signer 2"
+  },
+  "F17": {
+   "name": "Member2SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Signer 2"
+  },
+  "F18": {
+   "name": "Member3Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "Estate trustee 3"
+  },
+  "F19": {
+   "name": "Member3Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Signer 3"
+  },
+  "F20": {
+   "name": "Member3SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Signer 3"
+  },
+  "F21": {
+   "name": "Member4Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "Estate trustee 4"
+  },
+  "F22": {
+   "name": "Member4Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Signer 4"
+  },
+  "F23": {
+   "name": "Member4SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Signer 4"
+  },
+  "F24": {
+   "name": "REQUESTUSER",
+   "kind": "db",
+   "label": "Authorizing Staff Member",
+   "desc": "Libro witness 1 (authorizing staff member): name"
+  },
+  "F25": {
+   "name": "PRIMARY_SIGN_DATE",
+   "kind": "db",
+   "label": "Date",
+   "desc": "Libro witness 1: date"
+  },
+  "F26": {
+   "name": "Staff2Name",
+   "kind": "entry",
+   "label": "Authorizing Staff Member",
+   "desc": "Libro witness 2: name",
+   "save": true
+  },
+  "F27": {
+   "name": "Staff2Date",
+   "kind": "entry",
+   "label": "Date",
+   "desc": "Libro witness 2: date",
+   "save": true
+  },
+  "F28": {
+   "name": "PRIMARY_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "of:",
+   "desc": "Member's full name"
+  }
+ },
+ "skip": {},
+ "drop": [],
+ "notes": [
+  "The estate trustees sign as Member1-4; CHECK the trustees are in DNA's signer list for the estate account."
+ ],
+ "reviewed copy": "field naming\\Safe Deposit Box - Access - Estates"
+}

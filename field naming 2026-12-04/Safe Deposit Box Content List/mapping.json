@@ -1,0 +1,340 @@
+{
+ "items": {
+  "F2": {
+   "name": "SDBAccountNumber",
+   "kind": "entry",
+   "label": "Date Box Opened and Contents Listed",
+   "desc": "Safe deposit box account number",
+   "save": true
+  },
+  "F3": {
+   "name": "BoxOpenedDate",
+   "kind": "entry",
+   "label": "",
+   "desc": "Date the box was opened and the contents listed",
+   "save": true
+  },
+  "F4": {
+   "name": "PRIMARY_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "Renter Name (the “Renter”)",
+   "desc": "Renter name"
+  },
+  "F5": {
+   "name": "PRIMARY_MEMBER_NUMBER",
+   "kind": "db",
+   "label": "Membership No.",
+   "desc": "Renter membership number"
+  },
+  "F6": {
+   "name": "JointMember1Name",
+   "kind": "special",
+   "label": "",
+   "desc": "(no label found)"
+  },
+  "F7": {
+   "name": "JointMember1Number",
+   "kind": "entry",
+   "label": "",
+   "desc": "(no label found)"
+  },
+  "F8": {
+   "name": "JointMember2Name",
+   "kind": "special",
+   "label": "",
+   "desc": "(no label found)"
+  },
+  "F9": {
+   "name": "JointMember2Number",
+   "kind": "entry",
+   "label": "",
+   "desc": "(no label found)"
+  },
+  "F10": {
+   "name": "BoxNumber",
+   "kind": "entry",
+   "label": "CONTENTS OF SAFE",
+   "desc": "Safe deposit box number",
+   "save": true
+  },
+  "F11": {
+   "name": "BoxSize",
+   "kind": "entry",
+   "label": "SAFE DEPOSIT BOX (THE “CONTENTS”)",
+   "desc": "Safe deposit box size"
+  },
+  "F12": {
+   "name": "RentalAgreementDate",
+   "kind": "entry",
+   "label": "“CONTENTS”)",
+   "desc": "Date of rental agreement"
+  },
+  "F13": {
+   "name": "Branch",
+   "kind": "entry",
+   "label": "",
+   "desc": "Safe deposit box branch location",
+   "save": true
+  },
+  "F14": {
+   "name": "VerifiedBy1Title",
+   "kind": "entry",
+   "label": "x",
+   "desc": "Verification: staff member 1 title"
+  },
+  "F15": {
+   "name": "VerifiedBy2Title",
+   "kind": "entry",
+   "label": "Title",
+   "desc": "Verification: staff member 2 title"
+  },
+  "F16": {
+   "name": "Member1Name",
+   "kind": "special",
+   "label": "x",
+   "desc": "Receipt of contents: renter 1 name"
+  },
+  "F17": {
+   "name": "Member2Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "Receipt of contents: renter 2 name"
+  },
+  "F18": {
+   "name": "REQUESTUSER",
+   "kind": "db",
+   "label": "x",
+   "desc": "Receipt of contents: authorizing staff member's name"
+  },
+  "F19": {
+   "name": "Member2SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Receipt of contents: renter 2 date"
+  },
+  "F20": {
+   "name": "VerifiedBy2Date",
+   "kind": "entry",
+   "label": "Date",
+   "desc": "Verification: staff member 2 date"
+  },
+  "F21": {
+   "name": "VerifiedBy1Date",
+   "kind": "entry",
+   "label": "x",
+   "desc": "Verification: staff member 1 date",
+   "save": true
+  },
+  "F22": {
+   "name": "Member1SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Receipt of contents: renter 1 date"
+  },
+  "F23": {
+   "name": "PRIMARY_SIGN_DATE",
+   "kind": "db",
+   "label": "Date",
+   "desc": "Receipt of contents: staff date"
+  },
+  "F24": {
+   "name": "Member1Title",
+   "kind": "entry",
+   "label": "x",
+   "desc": "Receipt of contents: renter 1 title"
+  },
+  "F25": {
+   "name": "Member2Title",
+   "kind": "entry",
+   "label": "Title",
+   "desc": "Receipt of contents: renter 2 title"
+  },
+  "F26": {
+   "name": "StaffTitle",
+   "kind": "entry",
+   "label": "x",
+   "desc": "Receipt of contents: staff member's title"
+  },
+  "F27": {
+   "name": "Contents1Description",
+   "kind": "entry",
+   "label": "",
+   "desc": "Contents 1: description",
+   "save": true
+  },
+  "F28": {
+   "name": "Contents6Description",
+   "kind": "entry",
+   "label": "",
+   "desc": "Contents 6: description",
+   "custom": "Row Contents6: all or nothing - required when any of Contents6Quantity, Contents6Description is filled in"
+  },
+  "F29": {
+   "name": "Contents3Description",
+   "kind": "entry",
+   "label": "",
+   "desc": "Contents 3: description",
+   "custom": "Row Contents3: all or nothing - required when any of Contents3Quantity, Contents3Description is filled in"
+  },
+  "F30": {
+   "name": "Contents5Description",
+   "kind": "entry",
+   "label": "",
+   "desc": "Contents 5: description",
+   "custom": "Row Contents5: all or nothing - required when any of Contents5Quantity, Contents5Description is filled in"
+  },
+  "F31": {
+   "name": "Contents8Description",
+   "kind": "entry",
+   "label": "",
+   "desc": "Contents 8: description",
+   "custom": "Row Contents8: all or nothing - required when any of Contents8Quantity, Contents8Description is filled in"
+  },
+  "F32": {
+   "name": "Contents9Description",
+   "kind": "entry",
+   "label": "",
+   "desc": "Contents 9: description",
+   "custom": "Row Contents9: all or nothing - required when any of Contents9Quantity, Contents9Description is filled in"
+  },
+  "F33": {
+   "name": "Contents2Description",
+   "kind": "entry",
+   "label": "",
+   "desc": "Contents 2: description",
+   "custom": "Row Contents2: all or nothing - required when any of Contents2Quantity, Contents2Description is filled in"
+  },
+  "F34": {
+   "name": "Contents4Description",
+   "kind": "entry",
+   "label": "",
+   "desc": "Contents 4: description",
+   "custom": "Row Contents4: all or nothing - required when any of Contents4Quantity, Contents4Description is filled in"
+  },
+  "F35": {
+   "name": "Contents7Description",
+   "kind": "entry",
+   "label": "",
+   "desc": "Contents 7: description",
+   "custom": "Row Contents7: all or nothing - required when any of Contents7Quantity, Contents7Description is filled in"
+  },
+  "F36": {
+   "name": "Contents10Description",
+   "kind": "entry",
+   "label": "",
+   "desc": "Contents 10: description",
+   "custom": "Row Contents10: all or nothing - required when any of Contents10Quantity, Contents10Description is filled in"
+  },
+  "F37": {
+   "name": "Contents1Quantity",
+   "kind": "entry",
+   "label": "",
+   "desc": "Contents 1: quantity",
+   "save": true
+  },
+  "F38": {
+   "name": "Contents2Quantity",
+   "kind": "entry",
+   "label": "",
+   "desc": "Contents 2: quantity",
+   "custom": "Row Contents2: all or nothing - required when any of Contents2Quantity, Contents2Description is filled in"
+  },
+  "F39": {
+   "name": "Contents3Quantity",
+   "kind": "entry",
+   "label": "",
+   "desc": "Contents 3: quantity",
+   "custom": "Row Contents3: all or nothing - required when any of Contents3Quantity, Contents3Description is filled in"
+  },
+  "F40": {
+   "name": "Contents4Quantity",
+   "kind": "entry",
+   "label": "",
+   "desc": "Contents 4: quantity",
+   "custom": "Row Contents4: all or nothing - required when any of Contents4Quantity, Contents4Description is filled in"
+  },
+  "F41": {
+   "name": "Contents5Quantity",
+   "kind": "entry",
+   "label": "",
+   "desc": "Contents 5: quantity",
+   "custom": "Row Contents5: all or nothing - required when any of Contents5Quantity, Contents5Description is filled in"
+  },
+  "F42": {
+   "name": "Contents6Quantity",
+   "kind": "entry",
+   "label": "",
+   "desc": "Contents 6: quantity",
+   "custom": "Row Contents6: all or nothing - required when any of Contents6Quantity, Contents6Description is filled in"
+  },
+  "F43": {
+   "name": "Contents7Quantity",
+   "kind": "entry",
+   "label": "",
+   "desc": "Contents 7: quantity",
+   "custom": "Row Contents7: all or nothing - required when any of Contents7Quantity, Contents7Description is filled in"
+  },
+  "F44": {
+   "name": "Contents8Quantity",
+   "kind": "entry",
+   "label": "",
+   "desc": "Contents 8: quantity",
+   "custom": "Row Contents8: all or nothing - required when any of Contents8Quantity, Contents8Description is filled in"
+  },
+  "F45": {
+   "name": "Contents9Quantity",
+   "kind": "entry",
+   "label": "",
+   "desc": "Contents 9: quantity",
+   "custom": "Row Contents9: all or nothing - required when any of Contents9Quantity, Contents9Description is filled in"
+  },
+  "F46": {
+   "name": "Contents10Quantity",
+   "kind": "entry",
+   "label": "VERIFICATION",
+   "desc": "Contents 10: quantity",
+   "custom": "Row Contents10: all or nothing - required when any of Contents10Quantity, Contents10Description is filled in"
+  },
+  "B4": {
+   "name": "VerifiedBy1",
+   "kind": "entry",
+   "label": "",
+   "desc": "Verification: authorizing staff member 1",
+   "save": true
+  },
+  "B5": {
+   "name": "VerifiedBy2",
+   "kind": "entry",
+   "label": "",
+   "desc": "Verification: authorizing staff member 2"
+  },
+  "B6": {
+   "name": "Member1Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Receipt of contents: renter 1 signature"
+  },
+  "B7": {
+   "name": "Member2Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Receipt of contents: renter 2 signature"
+  }
+ },
+ "drop": [
+  "B1",
+  "B2",
+  "B3",
+  "B9",
+  "F1"
+ ],
+ "skip": {
+  "B8": "staff signature, signed by hand: the staff member's name has its own field in the Name column"
+ },
+ "add": [],
+ "notes": [
+  "A field covering the printed Financial Institution name and address was taken off.",
+  "'Date Box Opened and Contents Listed' was PRIMARY_SIGN_DATE and 'Account No.' was ACCOUNT_NUMBER (neither the DB's); both are now typed in."
+ ],
+ "as_is": true
+}

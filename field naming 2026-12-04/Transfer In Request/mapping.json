@@ -1,0 +1,607 @@
+{
+ "as_is": true,
+ "items": {
+  "F1": {
+   "name": "PRIMARY_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "Name:",
+   "desc": "Member's name"
+  },
+  "F2": {
+   "name": "PRIMARY_SIN",
+   "kind": "db",
+   "label": "SIN:",
+   "desc": "Member's SIN"
+  },
+  "F3": {
+   "name": "PRIMARY_LEGAL_STREET",
+   "kind": "db",
+   "label": "Address:",
+   "desc": "Member's address (street)"
+  },
+  "F4": {
+   "name": "PRIMARY_LEGAL_CTY",
+   "kind": "db",
+   "label": "City:",
+   "desc": "Member's city"
+  },
+  "F5": {
+   "name": "PRIMARY_LEGAL_PRV",
+   "kind": "db",
+   "label": "Province:",
+   "desc": "Member's province"
+  },
+  "F6": {
+   "name": "PRIMARY_LEGAL_PST",
+   "kind": "db",
+   "label": "Postal Code:",
+   "desc": "Member's postal code"
+  },
+  "F7": {
+   "name": "CreditPlan",
+   "kind": "entry",
+   "label": "☐No",
+   "desc": "Please credit my: RRSP",
+   "save": true,
+   "option": "RRSP"
+  },
+  "F8": {
+   "name": "CreditPlan",
+   "kind": "entry",
+   "label": "Jurisdiction:",
+   "desc": "Please credit my: SPRSP",
+   "save": true,
+   "option": "SPRSP"
+  },
+  "F9": {
+   "name": "CreditPlan",
+   "kind": "entry",
+   "label": "☐Ontario",
+   "desc": "Please credit my: LIRA",
+   "save": true,
+   "option": "LIRA"
+  },
+  "F10": {
+   "name": "CreditPlan",
+   "kind": "entry",
+   "label": "",
+   "desc": "Please credit my: RLSP",
+   "save": true,
+   "option": "RLSP"
+  },
+  "F11": {
+   "name": "CreditPlan",
+   "kind": "entry",
+   "label": "(519)",
+   "desc": "Please credit my: RRIF",
+   "save": true,
+   "option": "RRIF"
+  },
+  "F12": {
+   "name": "CreditPlan",
+   "kind": "entry",
+   "label": "672-8040",
+   "desc": "Please credit my: SPRIF",
+   "save": true,
+   "option": "SPRIF"
+  },
+  "F13": {
+   "name": "CreditPlan",
+   "kind": "entry",
+   "label": "☐RLIF ☐TFSA ☐ Non-Registered",
+   "desc": "Please credit my: LIF",
+   "save": true,
+   "option": "LIF"
+  },
+  "F14": {
+   "name": "CreditPlan",
+   "kind": "entry",
+   "label": "",
+   "desc": "Please credit my: RLIF",
+   "save": true,
+   "option": "RLIF"
+  },
+  "F15": {
+   "name": "CreditPlan",
+   "kind": "entry",
+   "label": "",
+   "desc": "Please credit my: TFSA",
+   "save": true,
+   "option": "TFSA"
+  },
+  "F16": {
+   "name": "CreditPlan",
+   "kind": "entry",
+   "label": "Non-Registered",
+   "desc": "Please credit my: NON_REGISTERED",
+   "save": true,
+   "option": "NonRegistered"
+  },
+  "F17": {
+   "name": "CreditLockedIn",
+   "kind": "entry",
+   "label": "Number:",
+   "desc": "Receiving plan locked-in: yes",
+   "save": true,
+   "option": "Yes"
+  },
+  "F18": {
+   "name": "CreditLockedIn",
+   "kind": "entry",
+   "label": "Number:",
+   "desc": "locked-in: no",
+   "save": true,
+   "option": "No"
+  },
+  "F19": {
+   "name": "CreditJurisdiction",
+   "kind": "entry",
+   "label": "☐LIRA/Locked-in",
+   "desc": "Receiving plan jurisdiction: Ontario",
+   "custom": "Required when CreditLockedIn is Yes",
+   "option": "Ontario"
+  },
+  "F20": {
+   "name": "CreditJurisdiction",
+   "kind": "entry",
+   "label": "☐LIRA/Locked-in",
+   "desc": "jurisdiction: federal",
+   "custom": "Required when CreditLockedIn is Yes",
+   "option": "Federal"
+  },
+  "F21": {
+   "name": "RSP_ACCOUNT_CONTRACT",
+   "kind": "db",
+   "label": "Contract Number:",
+   "desc": "Receiving (Libro) contract number. CHECK: is this plan in the RSP_ tables"
+  },
+  "F22": {
+   "name": "PRIMARY_MEMBER_NUMBER",
+   "kind": "db",
+   "label": "Member Number:",
+   "desc": "Member number"
+  },
+  "F23": {
+   "name": "TransferFrom.RRSP",
+   "kind": "entry",
+   "label": "Locked-In:",
+   "desc": "Transfer my: RRSP",
+   "save": true
+  },
+  "F24": {
+   "name": "TransferFrom.SPRSP",
+   "kind": "entry",
+   "label": "☐Yes Locked-In:",
+   "desc": "Transfer my: SPRSP",
+   "save": true
+  },
+  "F25": {
+   "name": "TransferFrom.LIRA",
+   "kind": "entry",
+   "label": "☐No",
+   "desc": "Transfer my: LIRA",
+   "save": true
+  },
+  "F26": {
+   "name": "TransferFrom.RLSP",
+   "kind": "entry",
+   "label": "☐Ontario Jurisdiction:",
+   "desc": "Transfer my: RLSP",
+   "save": true
+  },
+  "F27": {
+   "name": "TransferFrom.RRIF",
+   "kind": "entry",
+   "label": "☐Ontario ☐Federal",
+   "desc": "Transfer my: RRIF",
+   "save": true
+  },
+  "F28": {
+   "name": "TransferFrom.SPRIF",
+   "kind": "entry",
+   "label": "☐Federal",
+   "desc": "Transfer my: SPRIF",
+   "save": true
+  },
+  "F29": {
+   "name": "TransferFrom.LIF",
+   "kind": "entry",
+   "label": "",
+   "desc": "Transfer my: LIF",
+   "save": true
+  },
+  "F30": {
+   "name": "TransferFrom.RLIF",
+   "kind": "entry",
+   "label": "",
+   "desc": "Transfer my: RLIF",
+   "save": true
+  },
+  "F31": {
+   "name": "TransferFrom.TFSA",
+   "kind": "entry",
+   "label": "",
+   "desc": "Transfer my: TFSA",
+   "save": true
+  },
+  "F32": {
+   "name": "TransferFrom.RPP",
+   "kind": "entry",
+   "label": "",
+   "desc": "Transfer my: RPP",
+   "save": true
+  },
+  "F33": {
+   "name": "TransferFrom.DPSP",
+   "kind": "entry",
+   "label": "",
+   "desc": "Transfer my: DPSP",
+   "save": true
+  },
+  "F34": {
+   "name": "TransferFrom.RetiringAllowance",
+   "kind": "entry",
+   "label": "",
+   "desc": "Transfer my: RETIRING_ALLOWANCE",
+   "save": true
+  },
+  "F35": {
+   "name": "TransferFrom.NonRegistered",
+   "kind": "entry",
+   "label": "",
+   "desc": "Transfer my: NON_REGISTERED",
+   "save": true
+  },
+  "F36": {
+   "name": "FromLockedIn",
+   "kind": "entry",
+   "label": "Name:",
+   "desc": "Plan being transferred is locked-in: yes",
+   "save": true,
+   "option": "Yes"
+  },
+  "F37": {
+   "name": "FromLockedIn",
+   "kind": "entry",
+   "label": "Name:",
+   "desc": "locked-in: no",
+   "save": true,
+   "option": "No"
+  },
+  "F38": {
+   "name": "FromJurisdiction",
+   "kind": "entry",
+   "label": "☐RLSP",
+   "desc": "Plan being transferred, jurisdiction: Ontario",
+   "custom": "Required when FromLockedIn is Yes",
+   "option": "Ontario"
+  },
+  "F39": {
+   "name": "FromJurisdiction",
+   "kind": "entry",
+   "label": "☐RRIF",
+   "desc": "jurisdiction: federal",
+   "custom": "Required when FromLockedIn is Yes",
+   "option": "Federal"
+  },
+  "F40": {
+   "name": "RelinquishingFIName",
+   "kind": "entry",
+   "label": "Institution Name:",
+   "desc": "Relinquishing institution: name",
+   "save": true
+  },
+  "F41": {
+   "name": "RelinquishingFIAddress",
+   "kind": "entry",
+   "label": "Address:",
+   "desc": "address",
+   "save": true
+  },
+  "F42": {
+   "name": "RelinquishingFICity",
+   "kind": "entry",
+   "label": "City:",
+   "desc": "city",
+   "save": true
+  },
+  "F43": {
+   "name": "RelinquishingFIProvince",
+   "kind": "entry",
+   "label": "Province:",
+   "desc": "province",
+   "save": true
+  },
+  "F44": {
+   "name": "RelinquishingFIPostal",
+   "kind": "entry",
+   "label": "Postal Code:",
+   "desc": "postal code",
+   "save": true
+  },
+  "F45": {
+   "name": "RelinquishingAccountNumber",
+   "kind": "entry",
+   "label": "Client Account number:",
+   "desc": "The member's account number at the relinquishing institution",
+   "save": true
+  },
+  "F46": {
+   "name": "Investment1Symbol",
+   "kind": "entry",
+   "label": "1) Symbol and/or Certificate/Policy Number:",
+   "desc": "Investment 1: symbol and/or certificate/policy number",
+   "save": true
+  },
+  "F47": {
+   "name": "Investment1Amount",
+   "kind": "entry",
+   "label": "Amount: $",
+   "desc": "Investment 1: amount $",
+   "save": true
+  },
+  "F48": {
+   "name": "Investment1Cash",
+   "kind": "entry",
+   "label": "",
+   "desc": "Investment 1: partial in cash",
+   "save": true,
+   "option": "Partial"
+  },
+  "F49": {
+   "name": "Investment1Cash",
+   "kind": "entry",
+   "label": "",
+   "desc": "Investment 1: full in cash",
+   "save": true,
+   "option": "Full"
+  },
+  "F50": {
+   "name": "Investment2Symbol",
+   "kind": "entry",
+   "label": "2) Symbol and/or Certificate/Policy Number:",
+   "desc": "Investment 2: symbol and/or certificate/policy number",
+   "custom": "Required when Investment2Amount is filled in"
+  },
+  "F51": {
+   "name": "Investment2Amount",
+   "kind": "entry",
+   "label": "Amount: $",
+   "desc": "Investment 2: amount $",
+   "custom": "Required when Investment2Symbol is filled in"
+  },
+  "F52": {
+   "name": "Investment2Cash",
+   "kind": "entry",
+   "label": "",
+   "desc": "Investment 2: partial in cash",
+   "option": "Partial"
+  },
+  "F53": {
+   "name": "Investment2Cash",
+   "kind": "entry",
+   "label": "",
+   "desc": "Investment 2: full in cash",
+   "option": "Full"
+  },
+  "F54": {
+   "name": "Member1Signature",
+   "kind": "special",
+   "label": "Member’s Signature",
+   "desc": "Member's signature (Kawartha's page, kept as printed)"
+  },
+  "F55": {
+   "name": "Member1SignDate",
+   "kind": "special",
+   "label": "Date (DD/MMM/YY)",
+   "desc": "Date of the member's signature"
+  },
+  "F56": {
+   "name": "KawarthaSignatureGuarantee",
+   "kind": "entry",
+   "label": "Kawartha Financial Services Signature Guaranteed",
+   "desc": "Kawartha Financial Services signature guaranteed"
+  },
+  "F57": {
+   "name": "TransferorSpousal",
+   "kind": "entry",
+   "label": "☐Yes",
+   "desc": "Transferor: spousal plan yes",
+   "option": "Yes"
+  },
+  "F58": {
+   "name": "TransferorSpousal",
+   "kind": "entry",
+   "label": "☐No",
+   "desc": "spousal plan no",
+   "option": "No"
+  },
+  "F59": {
+   "name": "TransferorContributorSIN",
+   "kind": "entry",
+   "label": "SIN:",
+   "desc": "Transferor section: spousal contributor SIN"
+  },
+  "F60": {
+   "name": "TransferorLockedIn",
+   "kind": "entry",
+   "label": "allowance:",
+   "desc": "Transferor: locked-in funds yes",
+   "option": "Yes"
+  },
+  "F61": {
+   "name": "TransferorLockedIn",
+   "kind": "entry",
+   "label": "(if yes please complete locked in information below)",
+   "desc": "locked-in funds no",
+   "option": "No"
+  },
+  "F62": {
+   "name": "TransferorRetiringAllowance",
+   "kind": "entry",
+   "label": "☐Yes",
+   "desc": "Transferor: retiring allowance yes",
+   "option": "Yes"
+  },
+  "F63": {
+   "name": "TransferorRetiringAllowance",
+   "kind": "entry",
+   "label": "☐No",
+   "desc": "retiring allowance no",
+   "option": "No"
+  },
+  "F64": {
+   "name": "TransferorRetiringAllowanceAmount",
+   "kind": "entry",
+   "label": "66 (eligible retiring allowance) of the employee’s T4 slip. $",
+   "desc": "Retiring allowance amount (T4 box 66) $"
+  },
+  "F65": {
+   "name": "TransferorFromRIF",
+   "kind": "entry",
+   "label": "as income",
+   "desc": "Transferor: from RIF yes",
+   "option": "Yes"
+  },
+  "F66": {
+   "name": "TransferorFromRIF",
+   "kind": "entry",
+   "label": "income of",
+   "desc": "from RIF no",
+   "option": "No"
+  },
+  "F67": {
+   "name": "TransferorFromRPP",
+   "kind": "entry",
+   "label": "Locked-in",
+   "desc": "Transferor: from RPP yes",
+   "option": "Yes"
+  },
+  "F68": {
+   "name": "TransferorFromRPP",
+   "kind": "entry",
+   "label": "Locked-in Under",
+   "desc": "from RPP no",
+   "option": "No"
+  },
+  "F69": {
+   "name": "TransferorRPPNotTransferred",
+   "kind": "entry",
+   "label": "☐Yes ☐No We did not transfer $",
+   "desc": "From RPP: amount not transferred $"
+  },
+  "F70": {
+   "name": "TransferorLockedPensionAmount",
+   "kind": "entry",
+   "label": "• Locked in pension amount $",
+   "desc": "Locked in pension amount $"
+  },
+  "F71": {
+   "name": "TransferorPensionJurisdiction",
+   "kind": "entry",
+   "label": "• Pension Jurisdiction:",
+   "desc": "Pension jurisdiction (province or federal)"
+  },
+  "F72": {
+   "name": "TransferorHeldInLIF",
+   "kind": "entry",
+   "label": "Federal)",
+   "desc": "Funds held in a LIF/LRIF/RLIF during the year: yes",
+   "option": "Yes"
+  },
+  "F73": {
+   "name": "TransferorHeldInLIF",
+   "kind": "entry",
+   "label": "Federal)",
+   "desc": "no",
+   "option": "No"
+  },
+  "F74": {
+   "name": "TransferorEarnedIncome",
+   "kind": "entry",
+   "label": "what is the earned income for year of transfer $",
+   "desc": "If yes, earned income for the year of transfer $"
+  },
+  "F75": {
+   "name": "TransferorOriginalRPPName",
+   "kind": "entry",
+   "label": "• Original RPP name:",
+   "desc": "Original RPP name"
+  },
+  "F76": {
+   "name": "TransferorEmployerName",
+   "kind": "entry",
+   "label": "• Name of Employer:",
+   "desc": "Name of employer"
+  },
+  "F77": {
+   "name": "TransferorRetirementAgeNormal",
+   "kind": "entry",
+   "label": "• Retirement age specified under RPP:",
+   "desc": "Retirement age under RPP: normal"
+  },
+  "F78": {
+   "name": "TransferorRetirementAgeEarly",
+   "kind": "entry",
+   "label": "(normal)",
+   "desc": "early"
+  },
+  "F79": {
+   "name": "TransferorAnnuityRateUnisex",
+   "kind": "entry",
+   "label": "• Annuity Rate Breakdown: $",
+   "desc": "Annuity rate breakdown: unisex $"
+  },
+  "F80": {
+   "name": "TransferorAnnuityRateSexDistinct",
+   "kind": "entry",
+   "label": "(unisex) $",
+   "desc": "sex distinct $"
+  },
+  "F81": {
+   "name": "TransferorDate",
+   "kind": "entry",
+   "label": "Date (dd/mm/yyyy)",
+   "desc": "Transferor section: date - the line had no box",
+   "type": "text"
+  },
+  "F82": {
+   "name": "TransferorSignature",
+   "kind": "entry",
+   "label": "(authorized signature of transferor institution)",
+   "desc": "Authorized signature of the transferor institution"
+  },
+  "F83": {
+   "name": "TransferorContactPhone",
+   "kind": "entry",
+   "label": "(contact phone number)",
+   "desc": "Transferor contact phone number"
+  }
+ },
+ "skip": {},
+ "drop": [
+  "B1",
+  "B10",
+  "B11",
+  "B12",
+  "B13",
+  "B14",
+  "B15",
+  "B16",
+  "B17",
+  "B18",
+  "B19",
+  "B2",
+  "B3",
+  "B4",
+  "B5",
+  "B6",
+  "B7",
+  "B8",
+  "B9"
+ ],
+ "notes": [
+  "Page 1 is Kawartha Financial Services' own form, kept as printed (third party by its logo); its transferor section is filled by the other institution."
+ ],
+ "reviewed copy": "field naming\\Transfer In Request"
+}

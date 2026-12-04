@@ -1,0 +1,1774 @@
+{
+ "items": {
+  "B1": {
+   "name": "PRIMARY_MEMBER_NUMBER",
+   "kind": "db",
+   "label": "Member Number:",
+   "desc": "The trust's member number"
+  },
+  "B2": {
+   "name": "TrustName",
+   "kind": "entry",
+   "label": "Name of Trust:",
+   "desc": "Name of the trust"
+  },
+  "B3": {
+   "name": "TrustName",
+   "kind": "entry",
+   "label": "1. Name of Trust:",
+   "desc": "Name of the trust (repeated)"
+  },
+  "B4": {
+   "name": "TrustCreatedDate",
+   "kind": "entry",
+   "label": "Date:",
+   "desc": "Date the trust was created"
+  },
+  "B5": {
+   "name": "TrustJurisdiction",
+   "kind": "entry",
+   "label": "Jurisdiction:",
+   "desc": "Where the trust was created"
+  },
+  "B6": {
+   "name": "TrustAddress",
+   "kind": "entry",
+   "label": "3. Address of Trust:",
+   "desc": "Address of the trust"
+  },
+  "B8": {
+   "name": "TrusteesActingOther",
+   "kind": "entry",
+   "label": "other:",
+   "desc": "How the trustees act, when 'other'"
+  },
+  "B9": {
+   "name": "Trustee1LegalName",
+   "kind": "entry",
+   "label": "Legal Name:",
+   "desc": "Trustee 1: Legal Name"
+  },
+  "B10": {
+   "name": "Trustee1MemberNumber",
+   "kind": "entry",
+   "label": "Member#",
+   "desc": "Trustee 1: Member#"
+  },
+  "B11": {
+   "name": "Trustee1Address",
+   "kind": "entry",
+   "label": "Address:",
+   "desc": "Trustee 1: Address"
+  },
+  "B12": {
+   "name": "Trustee1DateOfBirth",
+   "kind": "entry",
+   "label": "Date of birth:",
+   "desc": "Trustee 1: Date of birth"
+  },
+  "B13": {
+   "name": "Trustee1LanguagePreference",
+   "kind": "entry",
+   "label": "Language Preference:",
+   "desc": "Trustee 1: Language Preference"
+  },
+  "B14": {
+   "name": "Trustee1Gender",
+   "kind": "entry",
+   "label": "Gender:",
+   "desc": "Trustee 1: Gender"
+  },
+  "B15": {
+   "name": "Trustee1SIN",
+   "kind": "entry",
+   "label": "S.I.N.:",
+   "desc": "Trustee 1: S.I.N."
+  },
+  "B16": {
+   "name": "Trustee1Occupation",
+   "kind": "entry",
+   "label": "Occupation:",
+   "desc": "Trustee 1: Occupation"
+  },
+  "B17": {
+   "name": "Trustee1CanadaTaxProvince",
+   "kind": "entry",
+   "label": "Yes (province):",
+   "desc": "Trustee 1: Yes (province)"
+  },
+  "B18": {
+   "name": "Trustee1ForeignTaxProvince",
+   "kind": "entry",
+   "label": "Yes (province):",
+   "desc": "Trustee 1: Yes (province)"
+  },
+  "B20": {
+   "name": "Trustee2LegalName",
+   "kind": "entry",
+   "label": "Legal Name:",
+   "desc": "Trustee 2: Legal Name"
+  },
+  "B21": {
+   "name": "Trustee2MemberNumber",
+   "kind": "entry",
+   "label": "Member#",
+   "desc": "Trustee 2: Member#"
+  },
+  "B22": {
+   "name": "Trustee2Address",
+   "kind": "entry",
+   "label": "Address:",
+   "desc": "Trustee 2: Address"
+  },
+  "B23": {
+   "name": "Trustee2DateOfBirth",
+   "kind": "entry",
+   "label": "Date of birth:",
+   "desc": "Trustee 2: Date of birth"
+  },
+  "B24": {
+   "name": "Trustee2LanguagePreference",
+   "kind": "entry",
+   "label": "Language Preference:",
+   "desc": "Trustee 2: Language Preference"
+  },
+  "B25": {
+   "name": "Trustee2Gender",
+   "kind": "entry",
+   "label": "Gender:",
+   "desc": "Trustee 2: Gender"
+  },
+  "B26": {
+   "name": "Trustee2SIN",
+   "kind": "entry",
+   "label": "S.I.N.:",
+   "desc": "Trustee 2: S.I.N."
+  },
+  "B27": {
+   "name": "Trustee2Occupation",
+   "kind": "entry",
+   "label": "Occupation:",
+   "desc": "Trustee 2: Occupation"
+  },
+  "B28": {
+   "name": "Trustee2CanadaTaxProvince",
+   "kind": "entry",
+   "label": "Yes (province):",
+   "desc": "Trustee 2: Yes (province)"
+  },
+  "B29": {
+   "name": "Trustee2ForeignTaxProvince",
+   "kind": "entry",
+   "label": "Yes (province):",
+   "desc": "Trustee 2: Yes (province)"
+  },
+  "B30": {
+   "name": "Trustee3LegalName",
+   "kind": "entry",
+   "label": "Legal Name:",
+   "desc": "Trustee 3: Legal Name"
+  },
+  "B31": {
+   "name": "Trustee3MemberNumber",
+   "kind": "entry",
+   "label": "Member#",
+   "desc": "Trustee 3: Member#"
+  },
+  "B32": {
+   "name": "Trustee3Address",
+   "kind": "entry",
+   "label": "Address:",
+   "desc": "Trustee 3: Address"
+  },
+  "B33": {
+   "name": "Trustee3DateOfBirth",
+   "kind": "entry",
+   "label": "Date of birth:",
+   "desc": "Trustee 3: Date of birth"
+  },
+  "B34": {
+   "name": "Trustee3LanguagePreference",
+   "kind": "entry",
+   "label": "Language Preference:",
+   "desc": "Trustee 3: Language Preference"
+  },
+  "B35": {
+   "name": "Trustee3Gender",
+   "kind": "entry",
+   "label": "Gender:",
+   "desc": "Trustee 3: Gender"
+  },
+  "B36": {
+   "name": "Trustee3SIN",
+   "kind": "entry",
+   "label": "S.I.N.:",
+   "desc": "Trustee 3: S.I.N."
+  },
+  "B37": {
+   "name": "Trustee3Occupation",
+   "kind": "entry",
+   "label": "Occupation:",
+   "desc": "Trustee 3: Occupation"
+  },
+  "B38": {
+   "name": "Trustee3CanadaTaxProvince",
+   "kind": "entry",
+   "label": "Yes (province):",
+   "desc": "Trustee 3: Yes (province)"
+  },
+  "B39": {
+   "name": "Trustee3ForeignTaxProvince",
+   "kind": "entry",
+   "label": "Yes (province):",
+   "desc": "Trustee 3: Yes (province)"
+  },
+  "B40": {
+   "name": "Settlor1LegalName",
+   "kind": "entry",
+   "label": "Legal Name:",
+   "desc": "Settlor 1: Legal Name"
+  },
+  "B41": {
+   "name": "Settlor1MemberNumber",
+   "kind": "entry",
+   "label": "Member#",
+   "desc": "Settlor 1: Member#"
+  },
+  "B42": {
+   "name": "Settlor1Address",
+   "kind": "entry",
+   "label": "Address:",
+   "desc": "Settlor 1: Address"
+  },
+  "B44": {
+   "name": "Settlor1DateOfBirth",
+   "kind": "entry",
+   "label": "Date of birth:",
+   "desc": "Settlor 1: Date of birth"
+  },
+  "B45": {
+   "name": "Settlor1LanguagePreference",
+   "kind": "entry",
+   "label": "Language Preference:",
+   "desc": "Settlor 1: Language Preference"
+  },
+  "B46": {
+   "name": "Settlor1Gender",
+   "kind": "entry",
+   "label": "Gender:",
+   "desc": "Settlor 1: Gender"
+  },
+  "B47": {
+   "name": "Settlor1SIN",
+   "kind": "entry",
+   "label": "S.I.N.:",
+   "desc": "Settlor 1: S.I.N."
+  },
+  "B48": {
+   "name": "Settlor1Occupation",
+   "kind": "entry",
+   "label": "Occupation:",
+   "desc": "Settlor 1: Occupation"
+  },
+  "B49": {
+   "name": "Settlor1CanadaTaxProvince",
+   "kind": "entry",
+   "label": "Yes (province):",
+   "desc": "Settlor 1: Yes (province)"
+  },
+  "B50": {
+   "name": "Settlor1ForeignTaxProvince",
+   "kind": "entry",
+   "label": "Yes (province):",
+   "desc": "Settlor 1: Yes (province)"
+  },
+  "B51": {
+   "name": "Beneficiary1LegalName",
+   "kind": "entry",
+   "label": "Legal Name:",
+   "desc": "Beneficiary 1: Legal Name"
+  },
+  "B52": {
+   "name": "Beneficiary1MemberNumber",
+   "kind": "entry",
+   "label": "Member#",
+   "desc": "Beneficiary 1: Member#"
+  },
+  "B53": {
+   "name": "Beneficiary1Address",
+   "kind": "entry",
+   "label": "Address:",
+   "desc": "Beneficiary 1: Address"
+  },
+  "B54": {
+   "name": "Beneficiary1DateOfBirth",
+   "kind": "entry",
+   "label": "Date of birth:",
+   "desc": "Beneficiary 1: Date of birth"
+  },
+  "B55": {
+   "name": "Beneficiary1LanguagePreference",
+   "kind": "entry",
+   "label": "Language Preference:",
+   "desc": "Beneficiary 1: Language Preference"
+  },
+  "B56": {
+   "name": "Beneficiary1Gender",
+   "kind": "entry",
+   "label": "Gender:",
+   "desc": "Beneficiary 1: Gender"
+  },
+  "B57": {
+   "name": "Beneficiary1SIN",
+   "kind": "entry",
+   "label": "S.I.N.:",
+   "desc": "Beneficiary 1: S.I.N."
+  },
+  "B58": {
+   "name": "Beneficiary1Occupation",
+   "kind": "entry",
+   "label": "Occupation:",
+   "desc": "Beneficiary 1: Occupation"
+  },
+  "B59": {
+   "name": "Beneficiary1CanadaTaxProvince",
+   "kind": "entry",
+   "label": "Yes (province):",
+   "desc": "Beneficiary 1: Yes (province)"
+  },
+  "B60": {
+   "name": "Beneficiary1ForeignTaxProvince",
+   "kind": "entry",
+   "label": "Yes (province):",
+   "desc": "Beneficiary 1: Yes (province)"
+  },
+  "B61": {
+   "name": "Beneficiary2Address",
+   "kind": "entry",
+   "label": "Address:",
+   "desc": "Beneficiary 2: Address"
+  },
+  "B62": {
+   "name": "Beneficiary2DateOfBirth",
+   "kind": "entry",
+   "label": "Date of birth:",
+   "desc": "Beneficiary 2: Date of birth"
+  },
+  "B63": {
+   "name": "Beneficiary2LanguagePreference",
+   "kind": "entry",
+   "label": "Language Preference:",
+   "desc": "Beneficiary 2: Language Preference"
+  },
+  "B64": {
+   "name": "Beneficiary2Gender",
+   "kind": "entry",
+   "label": "Gender:",
+   "desc": "Beneficiary 2: Gender"
+  },
+  "B65": {
+   "name": "Beneficiary2SIN",
+   "kind": "entry",
+   "label": "S.I.N.:",
+   "desc": "Beneficiary 2: S.I.N."
+  },
+  "B66": {
+   "name": "Beneficiary2Occupation",
+   "kind": "entry",
+   "label": "Occupation:",
+   "desc": "Beneficiary 2: Occupation"
+  },
+  "B67": {
+   "name": "Beneficiary2CanadaTaxProvince",
+   "kind": "entry",
+   "label": "Yes (province):",
+   "desc": "Beneficiary 2: Yes (province)"
+  },
+  "B68": {
+   "name": "Beneficiary2ForeignTaxProvince",
+   "kind": "entry",
+   "label": "Yes (province):",
+   "desc": "Beneficiary 2: Yes (province)"
+  },
+  "B69": {
+   "name": "Beneficiary3LegalName",
+   "kind": "entry",
+   "label": "Legal Name:",
+   "desc": "Beneficiary 3: Legal Name"
+  },
+  "B70": {
+   "name": "Beneficiary3MemberNumber",
+   "kind": "entry",
+   "label": "Member#",
+   "desc": "Beneficiary 3: Member#"
+  },
+  "B71": {
+   "name": "Beneficiary3Address",
+   "kind": "entry",
+   "label": "Address:",
+   "desc": "Beneficiary 3: Address"
+  },
+  "B72": {
+   "name": "Beneficiary3DateOfBirth",
+   "kind": "entry",
+   "label": "Date of birth:",
+   "desc": "Beneficiary 3: Date of birth"
+  },
+  "B73": {
+   "name": "Beneficiary3LanguagePreference",
+   "kind": "entry",
+   "label": "Language Preference:",
+   "desc": "Beneficiary 3: Language Preference"
+  },
+  "B74": {
+   "name": "Beneficiary3Gender",
+   "kind": "entry",
+   "label": "Gender:",
+   "desc": "Beneficiary 3: Gender"
+  },
+  "B75": {
+   "name": "Beneficiary3SIN",
+   "kind": "entry",
+   "label": "S.I.N.:",
+   "desc": "Beneficiary 3: S.I.N."
+  },
+  "B76": {
+   "name": "Beneficiary3Occupation",
+   "kind": "entry",
+   "label": "Occupation:",
+   "desc": "Beneficiary 3: Occupation"
+  },
+  "B77": {
+   "name": "Beneficiary3CanadaTaxProvince",
+   "kind": "entry",
+   "label": "Yes (province):",
+   "desc": "Beneficiary 3: Yes (province)"
+  },
+  "B78": {
+   "name": "Beneficiary3ForeignTaxProvince",
+   "kind": "entry",
+   "label": "Yes (province):",
+   "desc": "Beneficiary 3: Yes (province)"
+  },
+  "B79": {
+   "name": "Administrator1LegalName",
+   "kind": "entry",
+   "label": "Legal Name:",
+   "desc": "Administrator 1: Legal Name"
+  },
+  "B80": {
+   "name": "Administrator1MemberNumber",
+   "kind": "entry",
+   "label": "Member#",
+   "desc": "Administrator 1: Member#"
+  },
+  "B81": {
+   "name": "Administrator1Address",
+   "kind": "entry",
+   "label": "Address:",
+   "desc": "Administrator 1: Address"
+  },
+  "B82": {
+   "name": "Administrator1DateOfBirth",
+   "kind": "entry",
+   "label": "Date of birth:",
+   "desc": "Administrator 1: Date of birth"
+  },
+  "B83": {
+   "name": "Administrator1LanguagePreference",
+   "kind": "entry",
+   "label": "Language Preference:",
+   "desc": "Administrator 1: Language Preference"
+  },
+  "B84": {
+   "name": "Administrator1Gender",
+   "kind": "entry",
+   "label": "Gender:",
+   "desc": "Administrator 1: Gender"
+  },
+  "B85": {
+   "name": "Administrator1SIN",
+   "kind": "entry",
+   "label": "S.I.N.:",
+   "desc": "Administrator 1: S.I.N."
+  },
+  "B86": {
+   "name": "Administrator1Occupation",
+   "kind": "entry",
+   "label": "Occupation:",
+   "desc": "Administrator 1: Occupation"
+  },
+  "B87": {
+   "name": "Administrator1CanadaTaxProvince",
+   "kind": "entry",
+   "label": "Yes (province):",
+   "desc": "Administrator 1: Yes (province)"
+  },
+  "B88": {
+   "name": "Administrator1ForeignTaxProvince",
+   "kind": "entry",
+   "label": "Yes (province):",
+   "desc": "Administrator 1: Yes (province)"
+  },
+  "B89": {
+   "name": "Administrator2LegalName",
+   "kind": "entry",
+   "label": "Legal Name:",
+   "desc": "Administrator 2: Legal Name"
+  },
+  "B90": {
+   "name": "Administrator2MemberNumber",
+   "kind": "entry",
+   "label": "Member#",
+   "desc": "Administrator 2: Member#"
+  },
+  "B91": {
+   "name": "Administrator2Address",
+   "kind": "entry",
+   "label": "Address:",
+   "desc": "Administrator 2: Address"
+  },
+  "B92": {
+   "name": "Administrator2DateOfBirth",
+   "kind": "entry",
+   "label": "Date of birth:",
+   "desc": "Administrator 2: Date of birth"
+  },
+  "B93": {
+   "name": "Administrator2LanguagePreference",
+   "kind": "entry",
+   "label": "Language Preference:",
+   "desc": "Administrator 2: Language Preference"
+  },
+  "B94": {
+   "name": "Administrator2Gender",
+   "kind": "entry",
+   "label": "Gender:",
+   "desc": "Administrator 2: Gender"
+  },
+  "B95": {
+   "name": "Administrator2SIN",
+   "kind": "entry",
+   "label": "S.I.N.:",
+   "desc": "Administrator 2: S.I.N."
+  },
+  "B96": {
+   "name": "Administrator2Occupation",
+   "kind": "entry",
+   "label": "Occupation:",
+   "desc": "Administrator 2: Occupation"
+  },
+  "B97": {
+   "name": "Administrator2CanadaTaxProvince",
+   "kind": "entry",
+   "label": "Yes (province):",
+   "desc": "Administrator 2: Yes (province)"
+  },
+  "B98": {
+   "name": "Administrator2ForeignTaxProvince",
+   "kind": "entry",
+   "label": "Yes (province):",
+   "desc": "Administrator 2: Yes (province)"
+  },
+  "B99": {
+   "name": "Administrator3LegalName",
+   "kind": "entry",
+   "label": "Legal Name:",
+   "desc": "Administrator 3: Legal Name"
+  },
+  "B100": {
+   "name": "Administrator3MemberNumber",
+   "kind": "entry",
+   "label": "Member#",
+   "desc": "Administrator 3: Member#"
+  },
+  "B101": {
+   "name": "Administrator3Address",
+   "kind": "entry",
+   "label": "Address:",
+   "desc": "Administrator 3: Address"
+  },
+  "B102": {
+   "name": "Administrator3DateOfBirth",
+   "kind": "entry",
+   "label": "Date of birth:",
+   "desc": "Administrator 3: Date of birth"
+  },
+  "B103": {
+   "name": "Administrator3LanguagePreference",
+   "kind": "entry",
+   "label": "Language Preference:",
+   "desc": "Administrator 3: Language Preference"
+  },
+  "B104": {
+   "name": "Administrator3Gender",
+   "kind": "entry",
+   "label": "Gender:",
+   "desc": "Administrator 3: Gender"
+  },
+  "B105": {
+   "name": "Administrator3SIN",
+   "kind": "entry",
+   "label": "S.I.N.:",
+   "desc": "Administrator 3: S.I.N."
+  },
+  "B106": {
+   "name": "Administrator3Occupation",
+   "kind": "entry",
+   "label": "Occupation:",
+   "desc": "Administrator 3: Occupation"
+  },
+  "B107": {
+   "name": "Administrator3CanadaTaxProvince",
+   "kind": "entry",
+   "label": "Yes (province):",
+   "desc": "Administrator 3: Yes (province)"
+  },
+  "B108": {
+   "name": "Administrator3ForeignTaxProvince",
+   "kind": "entry",
+   "label": "Yes (province):",
+   "desc": "Administrator 3: Yes (province)"
+  },
+  "B109": {
+   "name": "Protector1LegalName",
+   "kind": "entry",
+   "label": "Legal Name:",
+   "desc": "Protector 1: Legal Name"
+  },
+  "B110": {
+   "name": "Protector1MemberNumber",
+   "kind": "entry",
+   "label": "Member#",
+   "desc": "Protector 1: Member#"
+  },
+  "B111": {
+   "name": "Protector1Address",
+   "kind": "entry",
+   "label": "Address:",
+   "desc": "Protector 1: Address"
+  },
+  "B112": {
+   "name": "Protector1DateOfBirth",
+   "kind": "entry",
+   "label": "Date of birth:",
+   "desc": "Protector 1: Date of birth"
+  },
+  "B113": {
+   "name": "Protector1LanguagePreference",
+   "kind": "entry",
+   "label": "Language Preference:",
+   "desc": "Protector 1: Language Preference"
+  },
+  "B114": {
+   "name": "Protector1Gender",
+   "kind": "entry",
+   "label": "Gender:",
+   "desc": "Protector 1: Gender"
+  },
+  "B115": {
+   "name": "Protector1SIN",
+   "kind": "entry",
+   "label": "S.I.N.:",
+   "desc": "Protector 1: S.I.N."
+  },
+  "B116": {
+   "name": "Protector1Occupation",
+   "kind": "entry",
+   "label": "Occupation:",
+   "desc": "Protector 1: Occupation"
+  },
+  "B117": {
+   "name": "Protector1CanadaTaxProvince",
+   "kind": "entry",
+   "label": "Yes (province):",
+   "desc": "Protector 1: Yes (province)"
+  },
+  "B118": {
+   "name": "Protector1ForeignTaxProvince",
+   "kind": "entry",
+   "label": "Yes (province):",
+   "desc": "Protector 1: Yes (province)"
+  },
+  "B119": {
+   "name": "Protector2LegalName",
+   "kind": "entry",
+   "label": "Legal Name:",
+   "desc": "Protector 2: Legal Name"
+  },
+  "B120": {
+   "name": "Protector2MemberNumber",
+   "kind": "entry",
+   "label": "Member#",
+   "desc": "Protector 2: Member#"
+  },
+  "B121": {
+   "name": "Protector2Address",
+   "kind": "entry",
+   "label": "Address:",
+   "desc": "Protector 2: Address"
+  },
+  "B122": {
+   "name": "Protector2DateOfBirth",
+   "kind": "entry",
+   "label": "Date of birth:",
+   "desc": "Protector 2: Date of birth"
+  },
+  "B123": {
+   "name": "Protector2LanguagePreference",
+   "kind": "entry",
+   "label": "Language Preference:",
+   "desc": "Protector 2: Language Preference"
+  },
+  "B124": {
+   "name": "Protector2Gender",
+   "kind": "entry",
+   "label": "Gender:",
+   "desc": "Protector 2: Gender"
+  },
+  "B125": {
+   "name": "Protector2SIN",
+   "kind": "entry",
+   "label": "S.I.N.:",
+   "desc": "Protector 2: S.I.N."
+  },
+  "B126": {
+   "name": "Protector2Occupation",
+   "kind": "entry",
+   "label": "Occupation:",
+   "desc": "Protector 2: Occupation"
+  },
+  "B127": {
+   "name": "Protector2CanadaTaxProvince",
+   "kind": "entry",
+   "label": "Yes (province):",
+   "desc": "Protector 2: Yes (province)"
+  },
+  "B128": {
+   "name": "Protector2ForeignTaxProvince",
+   "kind": "entry",
+   "label": "Yes (province):",
+   "desc": "Protector 2: Yes (province)"
+  },
+  "B129": {
+   "name": "Protector3LegalName",
+   "kind": "entry",
+   "label": "Legal Name:",
+   "desc": "Protector 3: Legal Name"
+  },
+  "B130": {
+   "name": "Protector3MemberNumber",
+   "kind": "entry",
+   "label": "Member#",
+   "desc": "Protector 3: Member#"
+  },
+  "B131": {
+   "name": "Protector3Address",
+   "kind": "entry",
+   "label": "Address:",
+   "desc": "Protector 3: Address"
+  },
+  "B132": {
+   "name": "Protector3DateOfBirth",
+   "kind": "entry",
+   "label": "Date of birth:",
+   "desc": "Protector 3: Date of birth"
+  },
+  "B133": {
+   "name": "Protector3LanguagePreference",
+   "kind": "entry",
+   "label": "Language Preference:",
+   "desc": "Protector 3: Language Preference"
+  },
+  "B134": {
+   "name": "Protector3Gender",
+   "kind": "entry",
+   "label": "Gender:",
+   "desc": "Protector 3: Gender"
+  },
+  "B135": {
+   "name": "Protector3SIN",
+   "kind": "entry",
+   "label": "S.I.N.:",
+   "desc": "Protector 3: S.I.N."
+  },
+  "B136": {
+   "name": "Protector3Occupation",
+   "kind": "entry",
+   "label": "Occupation:",
+   "desc": "Protector 3: Occupation"
+  },
+  "B137": {
+   "name": "Protector3CanadaTaxProvince",
+   "kind": "entry",
+   "label": "Yes (province):",
+   "desc": "Protector 3: Yes (province)"
+  },
+  "B138": {
+   "name": "Protector3ForeignTaxProvince",
+   "kind": "entry",
+   "label": "Yes (province):",
+   "desc": "Protector 3: Yes (province)"
+  },
+  "B139": {
+   "name": "SignedDate",
+   "kind": "entry",
+   "label": "Date:",
+   "desc": "Date the form is signed"
+  },
+  "B140": {
+   "name": "Trustee1LegalName",
+   "kind": "entry",
+   "label": "",
+   "desc": "First trustee signing, named in the confirmation"
+  },
+  "B141": {
+   "name": "Trustee2LegalName",
+   "kind": "entry",
+   "label": "and",
+   "desc": "Second trustee signing, named in the confirmation"
+  },
+  "B142": {
+   "name": "Member1Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "trustee 1 name"
+  },
+  "B143": {
+   "name": "Member1Signature",
+   "kind": "special",
+   "label": "Signature",
+   "desc": "trustee 1 signature"
+  },
+  "B144": {
+   "name": "Member1SignDate",
+   "kind": "special",
+   "label": "SignDate",
+   "desc": "trustee 1 signdate"
+  },
+  "B145": {
+   "name": "Member2Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "trustee 2 name"
+  },
+  "B146": {
+   "name": "Member2Signature",
+   "kind": "special",
+   "label": "Signature",
+   "desc": "trustee 2 signature"
+  },
+  "B147": {
+   "name": "Member2SignDate",
+   "kind": "special",
+   "label": "SignDate",
+   "desc": "trustee 2 signdate"
+  },
+  "B148": {
+   "name": "REQUESTUSER",
+   "kind": "db",
+   "label": "Authorizing Staff Member",
+   "desc": "staff member"
+  },
+  "B149": {
+   "name": "PRIMARY_SIGN_DATE",
+   "kind": "db",
+   "label": "Date",
+   "desc": "staff sign date"
+  }
+ },
+ "drop": [
+  "B7",
+  "B19",
+  "B43"
+ ],
+ "skip": {},
+ "add": [
+  {
+   "page": 2,
+   "rect": [
+    105,
+    383,
+    315,
+    394.5
+   ],
+   "name": "Beneficiary2LegalName",
+   "kind": "entry",
+   "label": "Legal Name:",
+   "desc": "Beneficiary 2: Legal Name",
+   "type": "text"
+  },
+  {
+   "page": 2,
+   "rect": [
+    380,
+    383,
+    504,
+    394.5
+   ],
+   "name": "Beneficiary2MemberNumber",
+   "kind": "entry",
+   "label": "Member#",
+   "desc": "Beneficiary 2: Member#",
+   "type": "text"
+  },
+  {
+   "page": 0,
+   "rect": [
+    63.44991683959961,
+    571.2440795898438,
+    72.44991302490234,
+    580.2440795898438
+   ],
+   "name": "TrusteesActing",
+   "kind": "entry",
+   "option": "Severally",
+   "label": "The following person(s) will be the Trustee(s) and are acting",
+   "desc": "How the trustees act: pick one",
+   "type": "checkbox",
+   "save": true
+  },
+  {
+   "page": 0,
+   "rect": [
+    63.44991683959961,
+    594.9921264648438,
+    72.44991302490234,
+    603.9921264648438
+   ],
+   "name": "TrusteesActing",
+   "kind": "entry",
+   "option": "Jointly",
+   "label": "The following person(s) will be the Trustee(s) and are acting",
+   "desc": "How the trustees act: pick one",
+   "type": "checkbox",
+   "save": true
+  },
+  {
+   "page": 0,
+   "rect": [
+    63.44991683959961,
+    620.0399169921875,
+    72.44991302490234,
+    629.0399169921875
+   ],
+   "name": "TrusteesActing",
+   "kind": "entry",
+   "option": "Other",
+   "label": "The following person(s) will be the Trustee(s) and are acting",
+   "desc": "How the trustees act: pick one",
+   "type": "checkbox",
+   "save": true
+  },
+  {
+   "page": 0,
+   "rect": [
+    298.64990234375,
+    867.4974975585938,
+    307.64990234375,
+    876.4974975585938
+   ],
+   "name": "Trustee1CanadaTaxResident",
+   "kind": "entry",
+   "option": "No",
+   "label": "Are you a resident of Canada for tax purposes?",
+   "desc": "Trustee1: tax resident (No)",
+   "type": "checkbox"
+  },
+  {
+   "page": 0,
+   "rect": [
+    329.98974609375,
+    867.4974975585938,
+    338.98974609375,
+    876.4974975585938
+   ],
+   "name": "Trustee1CanadaTaxResident",
+   "kind": "entry",
+   "option": "Yes",
+   "label": "Are you a resident of Canada for tax purposes?",
+   "desc": "Trustee1: tax resident (Yes)",
+   "type": "checkbox"
+  },
+  {
+   "page": 0,
+   "rect": [
+    344.44989013671875,
+    894.3204956054688,
+    353.44989013671875,
+    903.3204956054688
+   ],
+   "name": "Trustee1ForeignTaxResident",
+   "kind": "entry",
+   "option": "No",
+   "label": "Are you a resident of any foreign country for tax purposes?",
+   "desc": "Trustee1: tax resident (No)",
+   "type": "checkbox"
+  },
+  {
+   "page": 0,
+   "rect": [
+    375.78973388671875,
+    894.3204956054688,
+    384.78973388671875,
+    903.3204956054688
+   ],
+   "name": "Trustee1ForeignTaxResident",
+   "kind": "entry",
+   "option": "Yes",
+   "label": "Are you a resident of any foreign country for tax purposes?",
+   "desc": "Trustee1: tax resident (Yes)",
+   "type": "checkbox"
+  },
+  {
+   "page": 1,
+   "rect": [
+    298.64990234375,
+    309.2392578125,
+    307.64990234375,
+    318.2392578125
+   ],
+   "name": "Trustee2CanadaTaxResident",
+   "kind": "entry",
+   "option": "No",
+   "label": "Are you a resident of Canada for tax purposes?",
+   "desc": "Trustee2: tax resident (No)",
+   "type": "checkbox"
+  },
+  {
+   "page": 1,
+   "rect": [
+    329.98974609375,
+    309.2392578125,
+    338.98974609375,
+    318.2392578125
+   ],
+   "name": "Trustee2CanadaTaxResident",
+   "kind": "entry",
+   "option": "Yes",
+   "label": "Are you a resident of Canada for tax purposes?",
+   "desc": "Trustee2: tax resident (Yes)",
+   "type": "checkbox"
+  },
+  {
+   "page": 1,
+   "rect": [
+    344.44989013671875,
+    336.062255859375,
+    353.44989013671875,
+    345.062255859375
+   ],
+   "name": "Trustee2ForeignTaxResident",
+   "kind": "entry",
+   "option": "No",
+   "label": "Are you a resident of any foreign country for tax purposes?",
+   "desc": "Trustee2: tax resident (No)",
+   "type": "checkbox"
+  },
+  {
+   "page": 1,
+   "rect": [
+    375.78973388671875,
+    336.062255859375,
+    384.78973388671875,
+    345.062255859375
+   ],
+   "name": "Trustee2ForeignTaxResident",
+   "kind": "entry",
+   "option": "Yes",
+   "label": "Are you a resident of any foreign country for tax purposes?",
+   "desc": "Trustee2: tax resident (Yes)",
+   "type": "checkbox"
+  },
+  {
+   "page": 1,
+   "rect": [
+    298.64990234375,
+    596.8178100585938,
+    307.64990234375,
+    605.8178100585938
+   ],
+   "name": "Trustee3CanadaTaxResident",
+   "kind": "entry",
+   "option": "No",
+   "label": "Are you a resident of Canada for tax purposes?",
+   "desc": "Trustee3: tax resident (No)",
+   "type": "checkbox"
+  },
+  {
+   "page": 1,
+   "rect": [
+    329.98974609375,
+    596.8178100585938,
+    338.98974609375,
+    605.8178100585938
+   ],
+   "name": "Trustee3CanadaTaxResident",
+   "kind": "entry",
+   "option": "Yes",
+   "label": "Are you a resident of Canada for tax purposes?",
+   "desc": "Trustee3: tax resident (Yes)",
+   "type": "checkbox"
+  },
+  {
+   "page": 1,
+   "rect": [
+    344.44989013671875,
+    623.6408081054688,
+    353.44989013671875,
+    632.6408081054688
+   ],
+   "name": "Trustee3ForeignTaxResident",
+   "kind": "entry",
+   "option": "No",
+   "label": "Are you a resident of any foreign country for tax purposes?",
+   "desc": "Trustee3: tax resident (No)",
+   "type": "checkbox"
+  },
+  {
+   "page": 1,
+   "rect": [
+    375.78973388671875,
+    623.6408081054688,
+    384.78973388671875,
+    632.6408081054688
+   ],
+   "name": "Trustee3ForeignTaxResident",
+   "kind": "entry",
+   "option": "Yes",
+   "label": "Are you a resident of any foreign country for tax purposes?",
+   "desc": "Trustee3: tax resident (Yes)",
+   "type": "checkbox"
+  },
+  {
+   "page": 1,
+   "rect": [
+    298.64990234375,
+    881.4223022460938,
+    307.64990234375,
+    890.4223022460938
+   ],
+   "name": "Settlor1CanadaTaxResident",
+   "kind": "entry",
+   "option": "No",
+   "label": "Are you a resident of Canada for tax purposes?",
+   "desc": "Settlor1: tax resident (No)",
+   "type": "checkbox"
+  },
+  {
+   "page": 1,
+   "rect": [
+    329.98974609375,
+    881.4223022460938,
+    338.98974609375,
+    890.4223022460938
+   ],
+   "name": "Settlor1CanadaTaxResident",
+   "kind": "entry",
+   "option": "Yes",
+   "label": "Are you a resident of Canada for tax purposes?",
+   "desc": "Settlor1: tax resident (Yes)",
+   "type": "checkbox"
+  },
+  {
+   "page": 1,
+   "rect": [
+    344.44989013671875,
+    908.2453002929688,
+    353.44989013671875,
+    917.2453002929688
+   ],
+   "name": "Settlor1ForeignTaxResident",
+   "kind": "entry",
+   "option": "No",
+   "label": "Are you a resident of any foreign country for tax purposes?",
+   "desc": "Settlor1: tax resident (No)",
+   "type": "checkbox"
+  },
+  {
+   "page": 1,
+   "rect": [
+    375.78973388671875,
+    908.2453002929688,
+    384.78973388671875,
+    917.2453002929688
+   ],
+   "name": "Settlor1ForeignTaxResident",
+   "kind": "entry",
+   "option": "Yes",
+   "label": "Are you a resident of any foreign country for tax purposes?",
+   "desc": "Settlor1: tax resident (Yes)",
+   "type": "checkbox"
+  },
+  {
+   "page": 2,
+   "rect": [
+    298.64990234375,
+    309.4892578125,
+    307.64990234375,
+    318.4892578125
+   ],
+   "name": "Beneficiary1CanadaTaxResident",
+   "kind": "entry",
+   "option": "No",
+   "label": "Are you a resident of Canada for tax purposes?",
+   "desc": "Beneficiary1: tax resident (No)",
+   "type": "checkbox"
+  },
+  {
+   "page": 2,
+   "rect": [
+    329.98974609375,
+    309.4892578125,
+    338.98974609375,
+    318.4892578125
+   ],
+   "name": "Beneficiary1CanadaTaxResident",
+   "kind": "entry",
+   "option": "Yes",
+   "label": "Are you a resident of Canada for tax purposes?",
+   "desc": "Beneficiary1: tax resident (Yes)",
+   "type": "checkbox"
+  },
+  {
+   "page": 2,
+   "rect": [
+    344.44989013671875,
+    336.312255859375,
+    353.44989013671875,
+    345.312255859375
+   ],
+   "name": "Beneficiary1ForeignTaxResident",
+   "kind": "entry",
+   "option": "No",
+   "label": "Are you a resident of any foreign country for tax purposes?",
+   "desc": "Beneficiary1: tax resident (No)",
+   "type": "checkbox"
+  },
+  {
+   "page": 2,
+   "rect": [
+    375.78973388671875,
+    336.312255859375,
+    384.78973388671875,
+    345.312255859375
+   ],
+   "name": "Beneficiary1ForeignTaxResident",
+   "kind": "entry",
+   "option": "Yes",
+   "label": "Are you a resident of any foreign country for tax purposes?",
+   "desc": "Beneficiary1: tax resident (Yes)",
+   "type": "checkbox"
+  },
+  {
+   "page": 2,
+   "rect": [
+    298.64990234375,
+    559.7206420898438,
+    307.64990234375,
+    568.7206420898438
+   ],
+   "name": "Beneficiary2CanadaTaxResident",
+   "kind": "entry",
+   "option": "No",
+   "label": "Are you a resident of Canada for tax purposes?",
+   "desc": "Beneficiary2: tax resident (No)",
+   "type": "checkbox"
+  },
+  {
+   "page": 2,
+   "rect": [
+    329.98974609375,
+    559.7206420898438,
+    338.98974609375,
+    568.7206420898438
+   ],
+   "name": "Beneficiary2CanadaTaxResident",
+   "kind": "entry",
+   "option": "Yes",
+   "label": "Are you a resident of Canada for tax purposes?",
+   "desc": "Beneficiary2: tax resident (Yes)",
+   "type": "checkbox"
+  },
+  {
+   "page": 2,
+   "rect": [
+    344.44989013671875,
+    586.5436401367188,
+    353.44989013671875,
+    595.5436401367188
+   ],
+   "name": "Beneficiary2ForeignTaxResident",
+   "kind": "entry",
+   "option": "No",
+   "label": "Are you a resident of any foreign country for tax purposes?",
+   "desc": "Beneficiary2: tax resident (No)",
+   "type": "checkbox"
+  },
+  {
+   "page": 2,
+   "rect": [
+    375.78973388671875,
+    586.5436401367188,
+    384.78973388671875,
+    595.5436401367188
+   ],
+   "name": "Beneficiary2ForeignTaxResident",
+   "kind": "entry",
+   "option": "Yes",
+   "label": "Are you a resident of any foreign country for tax purposes?",
+   "desc": "Beneficiary2: tax resident (Yes)",
+   "type": "checkbox"
+  },
+  {
+   "page": 2,
+   "rect": [
+    298.64990234375,
+    812.0519409179688,
+    307.64990234375,
+    821.0519409179688
+   ],
+   "name": "Beneficiary3CanadaTaxResident",
+   "kind": "entry",
+   "option": "No",
+   "label": "Are you a resident of Canada for tax purposes?",
+   "desc": "Beneficiary3: tax resident (No)",
+   "type": "checkbox"
+  },
+  {
+   "page": 2,
+   "rect": [
+    329.98974609375,
+    812.0519409179688,
+    338.98974609375,
+    821.0519409179688
+   ],
+   "name": "Beneficiary3CanadaTaxResident",
+   "kind": "entry",
+   "option": "Yes",
+   "label": "Are you a resident of Canada for tax purposes?",
+   "desc": "Beneficiary3: tax resident (Yes)",
+   "type": "checkbox"
+  },
+  {
+   "page": 2,
+   "rect": [
+    344.44989013671875,
+    838.875,
+    353.44989013671875,
+    847.875
+   ],
+   "name": "Beneficiary3ForeignTaxResident",
+   "kind": "entry",
+   "option": "No",
+   "label": "Are you a resident of any foreign country for tax purposes?",
+   "desc": "Beneficiary3: tax resident (No)",
+   "type": "checkbox"
+  },
+  {
+   "page": 2,
+   "rect": [
+    375.78973388671875,
+    838.875,
+    384.78973388671875,
+    847.875
+   ],
+   "name": "Beneficiary3ForeignTaxResident",
+   "kind": "entry",
+   "option": "Yes",
+   "label": "Are you a resident of any foreign country for tax purposes?",
+   "desc": "Beneficiary3: tax resident (Yes)",
+   "type": "checkbox"
+  },
+  {
+   "page": 3,
+   "rect": [
+    298.64990234375,
+    381.4609375,
+    307.64990234375,
+    390.4609375
+   ],
+   "name": "Administrator1CanadaTaxResident",
+   "kind": "entry",
+   "option": "No",
+   "label": "Are you a resident of Canada for tax purposes?",
+   "desc": "Administrator1: tax resident (No)",
+   "type": "checkbox"
+  },
+  {
+   "page": 3,
+   "rect": [
+    329.98974609375,
+    381.4609375,
+    338.98974609375,
+    390.4609375
+   ],
+   "name": "Administrator1CanadaTaxResident",
+   "kind": "entry",
+   "option": "Yes",
+   "label": "Are you a resident of Canada for tax purposes?",
+   "desc": "Administrator1: tax resident (Yes)",
+   "type": "checkbox"
+  },
+  {
+   "page": 3,
+   "rect": [
+    344.44989013671875,
+    408.283935546875,
+    353.44989013671875,
+    417.283935546875
+   ],
+   "name": "Administrator1ForeignTaxResident",
+   "kind": "entry",
+   "option": "No",
+   "label": "Are you a resident of any foreign country for tax purposes?",
+   "desc": "Administrator1: tax resident (No)",
+   "type": "checkbox"
+  },
+  {
+   "page": 3,
+   "rect": [
+    375.78973388671875,
+    408.283935546875,
+    384.78973388671875,
+    417.283935546875
+   ],
+   "name": "Administrator1ForeignTaxResident",
+   "kind": "entry",
+   "option": "Yes",
+   "label": "Are you a resident of any foreign country for tax purposes?",
+   "desc": "Administrator1: tax resident (Yes)",
+   "type": "checkbox"
+  },
+  {
+   "page": 3,
+   "rect": [
+    298.64990234375,
+    642.642333984375,
+    307.64990234375,
+    651.642333984375
+   ],
+   "name": "Administrator2CanadaTaxResident",
+   "kind": "entry",
+   "option": "No",
+   "label": "Are you a resident of Canada for tax purposes?",
+   "desc": "Administrator2: tax resident (No)",
+   "type": "checkbox"
+  },
+  {
+   "page": 3,
+   "rect": [
+    329.98974609375,
+    642.642333984375,
+    338.98974609375,
+    651.642333984375
+   ],
+   "name": "Administrator2CanadaTaxResident",
+   "kind": "entry",
+   "option": "Yes",
+   "label": "Are you a resident of Canada for tax purposes?",
+   "desc": "Administrator2: tax resident (Yes)",
+   "type": "checkbox"
+  },
+  {
+   "page": 3,
+   "rect": [
+    344.44989013671875,
+    669.46533203125,
+    353.44989013671875,
+    678.46533203125
+   ],
+   "name": "Administrator2ForeignTaxResident",
+   "kind": "entry",
+   "option": "No",
+   "label": "Are you a resident of any foreign country for tax purposes?",
+   "desc": "Administrator2: tax resident (No)",
+   "type": "checkbox"
+  },
+  {
+   "page": 3,
+   "rect": [
+    375.78973388671875,
+    669.46533203125,
+    384.78973388671875,
+    678.46533203125
+   ],
+   "name": "Administrator2ForeignTaxResident",
+   "kind": "entry",
+   "option": "Yes",
+   "label": "Are you a resident of any foreign country for tax purposes?",
+   "desc": "Administrator2: tax resident (Yes)",
+   "type": "checkbox"
+  },
+  {
+   "page": 3,
+   "rect": [
+    298.64990234375,
+    899.4735717773438,
+    307.64990234375,
+    908.4735717773438
+   ],
+   "name": "Administrator3CanadaTaxResident",
+   "kind": "entry",
+   "option": "No",
+   "label": "Are you a resident of Canada for tax purposes?",
+   "desc": "Administrator3: tax resident (No)",
+   "type": "checkbox"
+  },
+  {
+   "page": 3,
+   "rect": [
+    329.98974609375,
+    899.4735717773438,
+    338.98974609375,
+    908.4735717773438
+   ],
+   "name": "Administrator3CanadaTaxResident",
+   "kind": "entry",
+   "option": "Yes",
+   "label": "Are you a resident of Canada for tax purposes?",
+   "desc": "Administrator3: tax resident (Yes)",
+   "type": "checkbox"
+  },
+  {
+   "page": 3,
+   "rect": [
+    344.44989013671875,
+    926.2965698242188,
+    353.44989013671875,
+    935.2965698242188
+   ],
+   "name": "Administrator3ForeignTaxResident",
+   "kind": "entry",
+   "option": "No",
+   "label": "Are you a resident of any foreign country for tax purposes?",
+   "desc": "Administrator3: tax resident (No)",
+   "type": "checkbox"
+  },
+  {
+   "page": 3,
+   "rect": [
+    375.78973388671875,
+    926.2965698242188,
+    384.78973388671875,
+    935.2965698242188
+   ],
+   "name": "Administrator3ForeignTaxResident",
+   "kind": "entry",
+   "option": "Yes",
+   "label": "Are you a resident of any foreign country for tax purposes?",
+   "desc": "Administrator3: tax resident (Yes)",
+   "type": "checkbox"
+  },
+  {
+   "page": 4,
+   "rect": [
+    298.64990234375,
+    375.70361328125,
+    307.64990234375,
+    384.70361328125
+   ],
+   "name": "Protector1CanadaTaxResident",
+   "kind": "entry",
+   "option": "No",
+   "label": "Are you a resident of Canada for tax purposes?",
+   "desc": "Protector1: tax resident (No)",
+   "type": "checkbox"
+  },
+  {
+   "page": 4,
+   "rect": [
+    329.98974609375,
+    375.70361328125,
+    338.98974609375,
+    384.70361328125
+   ],
+   "name": "Protector1CanadaTaxResident",
+   "kind": "entry",
+   "option": "Yes",
+   "label": "Are you a resident of Canada for tax purposes?",
+   "desc": "Protector1: tax resident (Yes)",
+   "type": "checkbox"
+  },
+  {
+   "page": 4,
+   "rect": [
+    344.44989013671875,
+    402.526611328125,
+    353.44989013671875,
+    411.526611328125
+   ],
+   "name": "Protector1ForeignTaxResident",
+   "kind": "entry",
+   "option": "No",
+   "label": "Are you a resident of any foreign country for tax purposes?",
+   "desc": "Protector1: tax resident (No)",
+   "type": "checkbox"
+  },
+  {
+   "page": 4,
+   "rect": [
+    375.78973388671875,
+    402.526611328125,
+    384.78973388671875,
+    411.526611328125
+   ],
+   "name": "Protector1ForeignTaxResident",
+   "kind": "entry",
+   "option": "Yes",
+   "label": "Are you a resident of any foreign country for tax purposes?",
+   "desc": "Protector1: tax resident (Yes)",
+   "type": "checkbox"
+  },
+  {
+   "page": 4,
+   "rect": [
+    298.64990234375,
+    619.385986328125,
+    307.64990234375,
+    628.385986328125
+   ],
+   "name": "Protector2CanadaTaxResident",
+   "kind": "entry",
+   "option": "No",
+   "label": "Are you a resident of Canada for tax purposes?",
+   "desc": "Protector2: tax resident (No)",
+   "type": "checkbox"
+  },
+  {
+   "page": 4,
+   "rect": [
+    329.98974609375,
+    619.385986328125,
+    338.98974609375,
+    628.385986328125
+   ],
+   "name": "Protector2CanadaTaxResident",
+   "kind": "entry",
+   "option": "Yes",
+   "label": "Are you a resident of Canada for tax purposes?",
+   "desc": "Protector2: tax resident (Yes)",
+   "type": "checkbox"
+  },
+  {
+   "page": 4,
+   "rect": [
+    344.44989013671875,
+    646.2089233398438,
+    353.44989013671875,
+    655.2089233398438
+   ],
+   "name": "Protector2ForeignTaxResident",
+   "kind": "entry",
+   "option": "No",
+   "label": "Are you a resident of any foreign country for tax purposes?",
+   "desc": "Protector2: tax resident (No)",
+   "type": "checkbox"
+  },
+  {
+   "page": 4,
+   "rect": [
+    375.78973388671875,
+    646.2089233398438,
+    384.78973388671875,
+    655.2089233398438
+   ],
+   "name": "Protector2ForeignTaxResident",
+   "kind": "entry",
+   "option": "Yes",
+   "label": "Are you a resident of any foreign country for tax purposes?",
+   "desc": "Protector2: tax resident (Yes)",
+   "type": "checkbox"
+  },
+  {
+   "page": 4,
+   "rect": [
+    298.64990234375,
+    863.2685546875,
+    307.64990234375,
+    872.2685546875
+   ],
+   "name": "Protector3CanadaTaxResident",
+   "kind": "entry",
+   "option": "No",
+   "label": "Are you a resident of Canada for tax purposes?",
+   "desc": "Protector3: tax resident (No)",
+   "type": "checkbox"
+  },
+  {
+   "page": 4,
+   "rect": [
+    329.98974609375,
+    863.2685546875,
+    338.98974609375,
+    872.2685546875
+   ],
+   "name": "Protector3CanadaTaxResident",
+   "kind": "entry",
+   "option": "Yes",
+   "label": "Are you a resident of Canada for tax purposes?",
+   "desc": "Protector3: tax resident (Yes)",
+   "type": "checkbox"
+  },
+  {
+   "page": 4,
+   "rect": [
+    344.44989013671875,
+    890.091552734375,
+    353.44989013671875,
+    899.091552734375
+   ],
+   "name": "Protector3ForeignTaxResident",
+   "kind": "entry",
+   "option": "No",
+   "label": "Are you a resident of any foreign country for tax purposes?",
+   "desc": "Protector3: tax resident (No)",
+   "type": "checkbox"
+  },
+  {
+   "page": 4,
+   "rect": [
+    375.78973388671875,
+    890.091552734375,
+    384.78973388671875,
+    899.091552734375
+   ],
+   "name": "Protector3ForeignTaxResident",
+   "kind": "entry",
+   "option": "Yes",
+   "label": "Are you a resident of any foreign country for tax purposes?",
+   "desc": "Protector3: tax resident (Yes)",
+   "type": "checkbox"
+  },
+  {
+   "page": 3,
+   "rect": [
+    205.4,
+    110.9,
+    214.4,
+    119.9
+   ],
+   "name": "AdministratorsNotApplicable",
+   "kind": "entry",
+   "label": "Not applicable",
+   "desc": "No administrator/manager",
+   "type": "checkbox"
+  },
+  {
+   "page": 4,
+   "rect": [
+    185.4,
+    122.5,
+    194.4,
+    131.5
+   ],
+   "name": "ProtectorsNotApplicable",
+   "kind": "entry",
+   "label": "Not applicable",
+   "desc": "No protector/enforcer",
+   "type": "checkbox"
+  }
+ ],
+ "notes": [],
+ "as_is": true
+}

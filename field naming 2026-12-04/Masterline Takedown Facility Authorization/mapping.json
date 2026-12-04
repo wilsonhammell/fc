@@ -1,0 +1,158 @@
+{
+ "as_is": true,
+ "items": {
+  "F1": {
+   "name": "CommitmentLetterDate",
+   "kind": "entry",
+   "label": "as outlined in the Commitment Letter dated",
+   "desc": "Commitment letter dated",
+   "save": true
+  },
+  "F2": {
+   "name": "TakedownFundingDate",
+   "kind": "entry",
+   "label": "Requested Funding Date:",
+   "desc": "Requested funding date",
+   "save": true
+  },
+  "F3": {
+   "name": "TakedownPurpose",
+   "kind": "entry",
+   "label": "Purpose of Funds:",
+   "desc": "Purpose of funds",
+   "save": true
+  },
+  "F4": {
+   "name": "TakedownPrincipalAmount",
+   "kind": "entry",
+   "label": "Principal Amount:",
+   "desc": "Principal amount of the takedown",
+   "save": true
+  },
+  "F5": {
+   "name": "TakedownAmortization",
+   "kind": "entry",
+   "label": "Amortization:(if applicable)",
+   "desc": "Amortization (if applicable)"
+  },
+  "F6": {
+   "name": "TakedownTerm",
+   "kind": "entry",
+   "label": "Term:",
+   "desc": "Term",
+   "save": true
+  },
+  "F7": {
+   "name": "TakedownInterestRate",
+   "kind": "entry",
+   "label": "Interest Rate:",
+   "desc": "Interest rate",
+   "save": true
+  },
+  "F8": {
+   "name": "SecurityOption",
+   "kind": "entry",
+   "label": "the Libro form of Specific Security Agreement; or (2) new",
+   "desc": "Security: (1) Libro form specific security agreement, or (2) new ... (dropdown)",
+   "save": true
+  },
+  "F9": {
+   "name": "TakedownRepaymentDetails",
+   "kind": "entry",
+   "label": "All loan and repayment details will be disclosed in the Disclosure Letter which will be provided to the",
+   "desc": "Loan and repayment details",
+   "save": true
+  },
+  "F10": {
+   "name": "PRIMARY_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "Borrower:",
+   "desc": "Member's full name"
+  },
+  "F11": {
+   "name": "PRIMARY_MEMBER_NUMBER",
+   "kind": "db",
+   "label": "Member",
+   "desc": "Member number"
+  },
+  "F12": {
+   "name": "Member1Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "Signer 1"
+  },
+  "F13": {
+   "name": "Member1Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Signer 1"
+  },
+  "F14": {
+   "name": "Member1SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Signer 1"
+  },
+  "F15": {
+   "name": "Member2Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "Signer 2"
+  },
+  "F16": {
+   "name": "Member2Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Signer 2"
+  },
+  "F17": {
+   "name": "Member2SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Signer 2"
+  },
+  "F18": {
+   "name": "Member3Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "Signer 3"
+  },
+  "F19": {
+   "name": "Member3Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Signer 3"
+  },
+  "F20": {
+   "name": "Member3SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Signer 3"
+  },
+  "F21": {
+   "name": "PRIMARY_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "",
+   "desc": "The borrower (corporation) named in the officers' certification"
+  },
+  "F22": {
+   "name": "REQUESTUSER",
+   "kind": "db",
+   "label": "Authorizing Staff Member",
+   "desc": "Authorizing staff member"
+  },
+  "F23": {
+   "name": "PRIMARY_SIGN_DATE",
+   "kind": "db",
+   "label": "Date",
+   "desc": "Staff date"
+  }
+ },
+ "skip": {},
+ "drop": [
+  "B1",
+  "B2"
+ ],
+ "notes": [],
+ "reviewed copy": "field naming\\Masterline Takedown Facility Authorization"
+}

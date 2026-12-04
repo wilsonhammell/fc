@@ -1,0 +1,180 @@
+{
+ "items": {
+  "F1": {
+   "name": "PRIMARY_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "The undersigned hereby appoint(s) as agent for",
+   "desc": "Lessee the agent is appointed for"
+  },
+  "F2": {
+   "name": "Lessee2Name",
+   "kind": "entry",
+   "label": ",",
+   "desc": "Second lessee the agent is appointed for (if any)"
+  },
+  "F3": {
+   "name": "Member1Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "Signer 1 name"
+  },
+  "F5": {
+   "name": "Member2Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "Signer 2 name"
+  },
+  "F7": {
+   "name": "AgentName",
+   "kind": "entry",
+   "label": "Appointed Agent:",
+   "desc": "Appointed agent",
+   "save": true
+  },
+  "F8": {
+   "name": "AgentAddress",
+   "kind": "entry",
+   "label": "Address of Agent:",
+   "desc": "Address of the agent",
+   "save": true
+  },
+  "F9": {
+   "name": "RevocationDate",
+   "kind": "entry",
+   "label": "Date:",
+   "desc": "Date the appointment is revoked (filled in only when revoking)"
+  },
+  "F10": {
+   "name": "Revoke1Name",
+   "kind": "entry",
+   "label": "Name",
+   "desc": "Revocation: signer 1 name",
+   "custom": "Required when RevocationDate is filled in"
+  },
+  "F11": {
+   "name": "Revoke1Signature",
+   "kind": "entry",
+   "label": "Authorized Signature",
+   "desc": "Revocation: signer 1 signature"
+  },
+  "F12": {
+   "name": "Revoke2Name",
+   "kind": "entry",
+   "label": "Name",
+   "desc": "Revocation: signer 2 name"
+  },
+  "F13": {
+   "name": "Revoke2Signature",
+   "kind": "entry",
+   "label": "Authorized Signature",
+   "desc": "Revocation: signer 2 signature"
+  },
+  "B1": {
+   "name": "REQUESTUSER",
+   "kind": "db",
+   "label": "Authorizing Staff Member",
+   "desc": "Authorizing staff member"
+  },
+  "B2": {
+   "name": "PRIMARY_SIGN_DATE",
+   "kind": "db",
+   "label": "Date",
+   "desc": "Staff date"
+  },
+  "B3": {
+   "name": "Revoke1SignDate",
+   "kind": "entry",
+   "label": "Date",
+   "desc": "Revocation: signer 1 date",
+   "custom": "Required when RevocationDate is filled in"
+  },
+  "B4": {
+   "name": "Revoke2SignDate",
+   "kind": "entry",
+   "label": "Date",
+   "desc": "Revocation: signer 2 date"
+  },
+  "B5": {
+   "name": "RevokeStaff",
+   "kind": "entry",
+   "label": "Authorizing Staff Member",
+   "desc": "Revocation: authorizing staff member",
+   "custom": "Required when RevocationDate is filled in"
+  },
+  "B6": {
+   "name": "RevokeStaffDate",
+   "kind": "entry",
+   "label": "Date",
+   "desc": "Revocation: staff date",
+   "custom": "Required when RevocationDate is filled in"
+  }
+ },
+ "drop": [
+  "F4",
+  "F6"
+ ],
+ "skip": {},
+ "add": [
+  {
+   "page": 0,
+   "rect": [
+    256,
+    206,
+    447,
+    220
+   ],
+   "name": "Member1Signature",
+   "label": "",
+   "desc": "Signer 1 signature",
+   "type": "text",
+   "kind": "special"
+  },
+  {
+   "page": 0,
+   "rect": [
+    467,
+    206,
+    558,
+    220
+   ],
+   "name": "Member1SignDate",
+   "label": "",
+   "desc": "Signer 1 date",
+   "type": "text",
+   "kind": "special"
+  },
+  {
+   "page": 0,
+   "rect": [
+    256,
+    244,
+    447,
+    258
+   ],
+   "name": "Member2Signature",
+   "label": "",
+   "desc": "Signer 2 signature",
+   "type": "text",
+   "kind": "special"
+  },
+  {
+   "page": 0,
+   "rect": [
+    467,
+    244,
+    558,
+    258
+   ],
+   "name": "Member2SignDate",
+   "label": "",
+   "desc": "Signer 2 date",
+   "type": "text",
+   "kind": "special"
+  }
+ ],
+ "notes": [
+  "The form's two signature fields each ran across the signature AND date lines; replaced by a signature and a date field on each line.",
+  "The Revocation block is filled in later, when the appointment is revoked: its fields are their own (Revoke*), not the appointment's signers, and are required only once a revocation date is entered."
+ ],
+ "as_is": true
+}

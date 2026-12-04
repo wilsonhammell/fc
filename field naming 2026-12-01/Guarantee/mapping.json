@@ -1,0 +1,103 @@
+{
+ "as_is": true,
+ "items": {
+  "F1": {
+   "name": "GuaranteeLimitAmount",
+   "kind": "entry",
+   "label": "Limited to the principal sum of $",
+   "desc": "Guarantee limited to the principal sum of $",
+   "custom": "Required when the guarantee is limited to a principal sum (the limited option is initialled)"
+  },
+  "F2": {
+   "name": "PRIMARY_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "(the Borrower)",
+   "desc": "The borrower whose debt is guaranteed"
+  },
+  "F3": {
+   "name": "GuarantorName",
+   "kind": "entry",
+   "label": "",
+   "desc": "The guarantor's name, above the signing block (unlabelled)",
+   "save": true
+  },
+  "F4": {
+   "name": "Member1Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "Guarantor signer 1"
+  },
+  "F5": {
+   "name": "Member1Signature",
+   "kind": "special",
+   "label": "Authorized Signature Date",
+   "desc": "Guarantor signer 1"
+  },
+  "F6": {
+   "name": "Member1SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Guarantor signer 1"
+  },
+  "F7": {
+   "name": "Member2Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "Guarantor signer 2"
+  },
+  "F8": {
+   "name": "Member2Signature",
+   "kind": "special",
+   "label": "Authorized Signature Date",
+   "desc": "Guarantor signer 2"
+  },
+  "F9": {
+   "name": "Member2SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Guarantor signer 2"
+  },
+  "F10": {
+   "name": "Member3Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "Guarantor signer 3"
+  },
+  "F11": {
+   "name": "Member3Signature",
+   "kind": "special",
+   "label": "Authorized Signature Date",
+   "desc": "Guarantor signer 3"
+  },
+  "F12": {
+   "name": "Member3SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Guarantor signer 3"
+  },
+  "F13": {
+   "name": "REQUESTUSER",
+   "kind": "db",
+   "label": "Authorizing Staff Member",
+   "desc": "Authorizing staff member"
+  },
+  "F14": {
+   "name": "PRIMARY_SIGN_DATE",
+   "kind": "db",
+   "label": "Date",
+   "desc": "Staff date"
+  },
+  "F15": {
+   "name": "PRIMARY_MEMBER_NUMBER",
+   "kind": "db",
+   "label": "Member Number:",
+   "desc": "Member number"
+  }
+ },
+ "skip": {},
+ "drop": [],
+ "notes": [
+  "The guarantor signs, not the borrower: Member1-3 rows are the guarantor's signers. CHECK whether the guarantor is in DNA's signer list for the borrower's account."
+ ],
+ "reviewed copy": "field naming\\Guarantee"
+}

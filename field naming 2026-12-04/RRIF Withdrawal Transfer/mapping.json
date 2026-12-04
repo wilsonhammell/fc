@@ -1,0 +1,572 @@
+{
+ "as_is": true,
+ "items": {
+  "F1": {
+   "name": "PRIMARY_BRANCH_NAME",
+   "kind": "db",
+   "label": "Branch:",
+   "desc": "Member's branch. CHECK: name or number (PRIMARY_BRANCH)"
+  },
+  "F2": {
+   "name": "RSP_ACCOUNT_CONTRACT",
+   "kind": "db",
+   "label": "Contract Number:",
+   "desc": "RRIF contract number. CHECK: is this plan in the RSP_ tables"
+  },
+  "F3": {
+   "name": "PRIMARY_SIN",
+   "kind": "db",
+   "label": "Annuitant's SIN:",
+   "desc": "Member's SIN"
+  },
+  "F4": {
+   "name": "PRIMARY_MAIL_FULL_LINE",
+   "kind": "db",
+   "label": "Address",
+   "desc": "Member's mailing address, in full on one line (the form prints one box for it)"
+  },
+  "F5": {
+   "name": "SPOUSE_FULL_NAME",
+   "kind": "db",
+   "label": "Spousal Contributor's Name",
+   "desc": "Spousal contributor's name"
+  },
+  "F6": {
+   "name": "SPOUSE_SIN",
+   "kind": "candidate",
+   "label": "and SIN (if applicable)",
+   "desc": "Spousal contributor's SIN (if applicable)"
+  },
+  "F7": {
+   "name": "TransactionType.Withdrawal",
+   "kind": "entry",
+   "label": "CHECK",
+   "desc": "Tick: withdrawal (w, to, oc)",
+   "save": true
+  },
+  "F8": {
+   "name": "TransactionType.TransferToOtherFI",
+   "kind": "entry",
+   "label": "Transfer to Another Financial Institution RRIF or RRSP (oct)",
+   "desc": "Tick: transfer to another financial institution RRIF or RRSP",
+   "save": true
+  },
+  "F9": {
+   "name": "TransactionType.TransferToAnotherRRIF",
+   "kind": "entry",
+   "label": "Transfer to another RRIF",
+   "desc": "Tick: transfer to another RRIF",
+   "save": true
+  },
+  "F10": {
+   "name": "RRIFContract",
+   "kind": "entry",
+   "label": "Institution",
+   "desc": "Another RRIF: new",
+   "custom": "Required when TransactionType.TransferToAnotherRRIF is ticked",
+   "option": "New"
+  },
+  "F11": {
+   "name": "RRIFContract",
+   "kind": "entry",
+   "label": "RRSP",
+   "desc": "Another RRIF: existing",
+   "custom": "Required when TransactionType.TransferToAnotherRRIF is ticked",
+   "option": "Existing"
+  },
+  "F12": {
+   "name": "TransferRRIFContract",
+   "kind": "entry",
+   "label": "RRIF Contract #",
+   "desc": "RRIF contract #",
+   "custom": "Required when RRIFContract is Existing"
+  },
+  "F13": {
+   "name": "TransactionType.TransferToRRSP",
+   "kind": "entry",
+   "label": "Transfer RRIF to RRSP",
+   "desc": "Tick: transfer RRIF to RRSP",
+   "save": true
+  },
+  "F14": {
+   "name": "RRSPContract",
+   "kind": "entry",
+   "label": "New",
+   "desc": "RRSP: new",
+   "custom": "Required when TransactionType.TransferToRRSP is ticked",
+   "option": "New"
+  },
+  "F15": {
+   "name": "RRSPContract",
+   "kind": "entry",
+   "label": "Existing",
+   "desc": "RRSP: existing",
+   "custom": "Required when TransactionType.TransferToRRSP is ticked",
+   "option": "Existing"
+  },
+  "F16": {
+   "name": "TransferRRSPContract",
+   "kind": "entry",
+   "label": "RRSP Contract #",
+   "desc": "RRSP contract #",
+   "custom": "Required when RRSPContract is Existing"
+  },
+  "F17": {
+   "name": "TransactionType.Death",
+   "kind": "entry",
+   "label": "Death",
+   "desc": "Tick: death",
+   "save": true
+  },
+  "F18": {
+   "name": "DeathDetail1",
+   "kind": "entry",
+   "label": "Partial Contract Termination",
+   "desc": "Line after Death, unlabelled - CHECK what it asks for",
+   "custom": "Required when TransactionType.Death is ticked"
+  },
+  "F19": {
+   "name": "DeathDetail2",
+   "kind": "entry",
+   "label": "",
+   "desc": "Line after Death, unlabelled"
+  },
+  "F20": {
+   "name": "DeathDetail3",
+   "kind": "entry",
+   "label": "",
+   "desc": "Line after Death, unlabelled"
+  },
+  "F21": {
+   "name": "DeathDetail4",
+   "kind": "entry",
+   "label": "",
+   "desc": "Line after Death, unlabelled"
+  },
+  "F22": {
+   "name": "ContractTermination",
+   "kind": "entry",
+   "label": "Full Contract Termination OR",
+   "desc": "Tick: full contract termination",
+   "save": true,
+   "option": "Full"
+  },
+  "F23": {
+   "name": "ContractTermination",
+   "kind": "entry",
+   "label": "Partial Contract Termination",
+   "desc": "Tick: partial contract termination",
+   "save": true,
+   "option": "Partial"
+  },
+  "F24": {
+   "name": "AutoTransferChange",
+   "kind": "entry",
+   "label": "Yes",
+   "desc": "Change to automatic transfer required: No",
+   "save": true,
+   "option": "No"
+  },
+  "F25": {
+   "name": "AutoTransferChange",
+   "kind": "entry",
+   "label": "Sub#",
+   "desc": "Change to automatic transfer required: Yes",
+   "save": true,
+   "option": "Yes"
+  },
+  "F26": {
+   "name": "AutoTransferSub",
+   "kind": "entry",
+   "label": "Sub#",
+   "desc": "Automatic transfer: sub #",
+   "custom": "Required when AutoTransferChange is Yes"
+  },
+  "F27": {
+   "name": "Withdrawal1RRIFSub",
+   "kind": "entry",
+   "label": "",
+   "desc": "Withdrawal row 1: RRIF (sub) #",
+   "save": true
+  },
+  "F28": {
+   "name": "Withdrawal1ExpiryDate",
+   "kind": "entry",
+   "label": "(dd/mm/yy)",
+   "desc": "Withdrawal row 1: expiry date",
+   "save": true
+  },
+  "F29": {
+   "name": "Withdrawal1Type",
+   "kind": "entry",
+   "label": "S=Specified Amt.",
+   "desc": "Withdrawal row 1: A principal + interest / S specified amount",
+   "save": true
+  },
+  "F30": {
+   "name": "Withdrawal1Amount",
+   "kind": "entry",
+   "label": "Amt. Amount",
+   "desc": "Withdrawal row 1: withdrawal/transfer amount",
+   "save": true
+  },
+  "F31": {
+   "name": "Withdrawal1AccruedInterest",
+   "kind": "entry",
+   "label": "",
+   "desc": "Withdrawal row 1: accrued interest",
+   "save": true
+  },
+  "F32": {
+   "name": "Withdrawal1Total",
+   "kind": "entry",
+   "label": "",
+   "desc": "Withdrawal row 1: total",
+   "save": true
+  },
+  "F33": {
+   "name": "Withdrawal2RRIFSub",
+   "kind": "entry",
+   "label": "",
+   "desc": "Withdrawal row 2: RRIF (sub) #",
+   "custom": "Row Withdrawal2: all or nothing - required when any of Withdrawal2RRIFSub, Withdrawal2ExpiryDate, Withdrawal2Type, Withdrawal2Amount, Withdrawal2AccruedInterest, Withdrawal2Total is filled in"
+  },
+  "F34": {
+   "name": "Withdrawal2ExpiryDate",
+   "kind": "entry",
+   "label": "",
+   "desc": "Withdrawal row 2: expiry date",
+   "custom": "Row Withdrawal2: all or nothing - required when any of Withdrawal2RRIFSub, Withdrawal2ExpiryDate, Withdrawal2Type, Withdrawal2Amount, Withdrawal2AccruedInterest, Withdrawal2Total is filled in"
+  },
+  "F35": {
+   "name": "Withdrawal2Type",
+   "kind": "entry",
+   "label": "",
+   "desc": "Withdrawal row 2: A principal + interest / S specified amount",
+   "custom": "Row Withdrawal2: all or nothing - required when any of Withdrawal2RRIFSub, Withdrawal2ExpiryDate, Withdrawal2Type, Withdrawal2Amount, Withdrawal2AccruedInterest, Withdrawal2Total is filled in"
+  },
+  "F36": {
+   "name": "Withdrawal2Amount",
+   "kind": "entry",
+   "label": "",
+   "desc": "Withdrawal row 2: withdrawal/transfer amount",
+   "custom": "Row Withdrawal2: all or nothing - required when any of Withdrawal2RRIFSub, Withdrawal2ExpiryDate, Withdrawal2Type, Withdrawal2Amount, Withdrawal2AccruedInterest, Withdrawal2Total is filled in"
+  },
+  "F37": {
+   "name": "Withdrawal2AccruedInterest",
+   "kind": "entry",
+   "label": "",
+   "desc": "Withdrawal row 2: accrued interest",
+   "custom": "Row Withdrawal2: all or nothing - required when any of Withdrawal2RRIFSub, Withdrawal2ExpiryDate, Withdrawal2Type, Withdrawal2Amount, Withdrawal2AccruedInterest, Withdrawal2Total is filled in"
+  },
+  "F38": {
+   "name": "Withdrawal2Total",
+   "kind": "entry",
+   "label": "",
+   "desc": "Withdrawal row 2: total",
+   "custom": "Row Withdrawal2: all or nothing - required when any of Withdrawal2RRIFSub, Withdrawal2ExpiryDate, Withdrawal2Type, Withdrawal2Amount, Withdrawal2AccruedInterest, Withdrawal2Total is filled in"
+  },
+  "F39": {
+   "name": "Withdrawal3RRIFSub",
+   "kind": "entry",
+   "label": "",
+   "desc": "Withdrawal row 3: RRIF (sub) #",
+   "custom": "Row Withdrawal3: all or nothing - required when any of Withdrawal3RRIFSub, Withdrawal3ExpiryDate, Withdrawal3Type, Withdrawal3Amount, Withdrawal3AccruedInterest, Withdrawal3Total is filled in"
+  },
+  "F40": {
+   "name": "Withdrawal3ExpiryDate",
+   "kind": "entry",
+   "label": "",
+   "desc": "Withdrawal row 3: expiry date",
+   "custom": "Row Withdrawal3: all or nothing - required when any of Withdrawal3RRIFSub, Withdrawal3ExpiryDate, Withdrawal3Type, Withdrawal3Amount, Withdrawal3AccruedInterest, Withdrawal3Total is filled in"
+  },
+  "F41": {
+   "name": "Withdrawal3Type",
+   "kind": "entry",
+   "label": "",
+   "desc": "Withdrawal row 3: A principal + interest / S specified amount",
+   "custom": "Row Withdrawal3: all or nothing - required when any of Withdrawal3RRIFSub, Withdrawal3ExpiryDate, Withdrawal3Type, Withdrawal3Amount, Withdrawal3AccruedInterest, Withdrawal3Total is filled in"
+  },
+  "F42": {
+   "name": "Withdrawal3Amount",
+   "kind": "entry",
+   "label": "",
+   "desc": "Withdrawal row 3: withdrawal/transfer amount",
+   "custom": "Row Withdrawal3: all or nothing - required when any of Withdrawal3RRIFSub, Withdrawal3ExpiryDate, Withdrawal3Type, Withdrawal3Amount, Withdrawal3AccruedInterest, Withdrawal3Total is filled in"
+  },
+  "F43": {
+   "name": "Withdrawal3AccruedInterest",
+   "kind": "entry",
+   "label": "",
+   "desc": "Withdrawal row 3: accrued interest",
+   "custom": "Row Withdrawal3: all or nothing - required when any of Withdrawal3RRIFSub, Withdrawal3ExpiryDate, Withdrawal3Type, Withdrawal3Amount, Withdrawal3AccruedInterest, Withdrawal3Total is filled in"
+  },
+  "F44": {
+   "name": "Withdrawal3Total",
+   "kind": "entry",
+   "label": "",
+   "desc": "Withdrawal row 3: total",
+   "custom": "Row Withdrawal3: all or nothing - required when any of Withdrawal3RRIFSub, Withdrawal3ExpiryDate, Withdrawal3Type, Withdrawal3Amount, Withdrawal3AccruedInterest, Withdrawal3Total is filled in"
+  },
+  "F45": {
+   "name": "Withdrawal4RRIFSub",
+   "kind": "entry",
+   "label": "",
+   "desc": "Withdrawal row 4: RRIF (sub) #",
+   "custom": "Row Withdrawal4: all or nothing - required when any of Withdrawal4RRIFSub, Withdrawal4ExpiryDate, Withdrawal4Type, Withdrawal4Amount, Withdrawal4AccruedInterest, Withdrawal4Total is filled in"
+  },
+  "F46": {
+   "name": "Withdrawal4ExpiryDate",
+   "kind": "entry",
+   "label": "",
+   "desc": "Withdrawal row 4: expiry date",
+   "custom": "Row Withdrawal4: all or nothing - required when any of Withdrawal4RRIFSub, Withdrawal4ExpiryDate, Withdrawal4Type, Withdrawal4Amount, Withdrawal4AccruedInterest, Withdrawal4Total is filled in"
+  },
+  "F47": {
+   "name": "Withdrawal4Type",
+   "kind": "entry",
+   "label": "",
+   "desc": "Withdrawal row 4: A principal + interest / S specified amount",
+   "custom": "Row Withdrawal4: all or nothing - required when any of Withdrawal4RRIFSub, Withdrawal4ExpiryDate, Withdrawal4Type, Withdrawal4Amount, Withdrawal4AccruedInterest, Withdrawal4Total is filled in"
+  },
+  "F48": {
+   "name": "Withdrawal4Amount",
+   "kind": "entry",
+   "label": "",
+   "desc": "Withdrawal row 4: withdrawal/transfer amount",
+   "custom": "Row Withdrawal4: all or nothing - required when any of Withdrawal4RRIFSub, Withdrawal4ExpiryDate, Withdrawal4Type, Withdrawal4Amount, Withdrawal4AccruedInterest, Withdrawal4Total is filled in"
+  },
+  "F49": {
+   "name": "Withdrawal4AccruedInterest",
+   "kind": "entry",
+   "label": "",
+   "desc": "Withdrawal row 4: accrued interest",
+   "custom": "Row Withdrawal4: all or nothing - required when any of Withdrawal4RRIFSub, Withdrawal4ExpiryDate, Withdrawal4Type, Withdrawal4Amount, Withdrawal4AccruedInterest, Withdrawal4Total is filled in"
+  },
+  "F50": {
+   "name": "Withdrawal4Total",
+   "kind": "entry",
+   "label": "",
+   "desc": "Withdrawal row 4: total",
+   "custom": "Row Withdrawal4: all or nothing - required when any of Withdrawal4RRIFSub, Withdrawal4ExpiryDate, Withdrawal4Type, Withdrawal4Amount, Withdrawal4AccruedInterest, Withdrawal4Total is filled in"
+  },
+  "F51": {
+   "name": "Withdrawal5RRIFSub",
+   "kind": "entry",
+   "label": "Withholding",
+   "desc": "Withdrawal row 5: RRIF (sub) #",
+   "custom": "Row Withdrawal5: all or nothing - required when any of Withdrawal5RRIFSub, Withdrawal5ExpiryDate, Withdrawal5Type, Withdrawal5Amount, Withdrawal5AccruedInterest is filled in"
+  },
+  "F52": {
+   "name": "Withdrawal5ExpiryDate",
+   "kind": "entry",
+   "label": "Withholding Tax Rates:",
+   "desc": "Withdrawal row 5: expiry date",
+   "custom": "Row Withdrawal5: all or nothing - required when any of Withdrawal5RRIFSub, Withdrawal5ExpiryDate, Withdrawal5Type, Withdrawal5Amount, Withdrawal5AccruedInterest is filled in"
+  },
+  "F53": {
+   "name": "Withdrawal5Type",
+   "kind": "entry",
+   "label": "",
+   "desc": "Withdrawal row 5: A principal + interest / S specified amount",
+   "custom": "Row Withdrawal5: all or nothing - required when any of Withdrawal5RRIFSub, Withdrawal5ExpiryDate, Withdrawal5Type, Withdrawal5Amount, Withdrawal5AccruedInterest is filled in"
+  },
+  "F54": {
+   "name": "Withdrawal5Amount",
+   "kind": "entry",
+   "label": "",
+   "desc": "Withdrawal row 5: withdrawal/transfer amount",
+   "custom": "Row Withdrawal5: all or nothing - required when any of Withdrawal5RRIFSub, Withdrawal5ExpiryDate, Withdrawal5Type, Withdrawal5Amount, Withdrawal5AccruedInterest is filled in"
+  },
+  "F55": {
+   "name": "Withdrawal5AccruedInterest",
+   "kind": "entry",
+   "label": "Total",
+   "desc": "Withdrawal row 5: accrued interest",
+   "custom": "Row Withdrawal5: all or nothing - required when any of Withdrawal5RRIFSub, Withdrawal5ExpiryDate, Withdrawal5Type, Withdrawal5Amount, Withdrawal5AccruedInterest is filled in"
+  },
+  "F56": {
+   "name": "WithdrawalTotal",
+   "kind": "entry",
+   "label": "Total",
+   "desc": "Total withdrawal",
+   "save": true
+  },
+  "F57": {
+   "name": "WithdrawalFee",
+   "kind": "entry",
+   "label": "Less Fee (if any)",
+   "desc": "Less fee (if any)"
+  },
+  "F58": {
+   "name": "WithdrawalSubtotal",
+   "kind": "entry",
+   "label": "Subtotal",
+   "desc": "Subtotal",
+   "save": true
+  },
+  "F59": {
+   "name": "OfficeDateProcessed",
+   "kind": "entry",
+   "label": "Date Processed",
+   "desc": "Office use: date processed (dd/mm/yy)"
+  },
+  "F60": {
+   "name": "OfficeProcessedBy",
+   "kind": "entry",
+   "label": "Processed By",
+   "desc": "Office use: processed by"
+  },
+  "F61": {
+   "name": "WithdrawalTaxRate",
+   "kind": "entry",
+   "label": "Less Withholding Tax at",
+   "desc": "Withholding tax rate, %",
+   "custom": "Required when TransactionType.Withdrawal is ticked"
+  },
+  "F62": {
+   "name": "WithdrawalTaxAmount",
+   "kind": "entry",
+   "label": "%",
+   "desc": "Withholding tax amount"
+  },
+  "F63": {
+   "name": "WithdrawalTotalProceeds",
+   "kind": "entry",
+   "label": "TOTAL PROCEEDS",
+   "desc": "Total proceeds",
+   "save": true
+  },
+  "F64": {
+   "name": "PRIMARY_MEMBER_NUMBER",
+   "kind": "db",
+   "label": "Member Number:",
+   "desc": "Member number"
+  },
+  "F65": {
+   "name": "PRIMARY_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "Name",
+   "desc": "Member's full legal name"
+  },
+  "F66": {
+   "name": "PaymentMethod",
+   "kind": "entry",
+   "label": "Please deposit to my account",
+   "desc": "Tick: deposit to my account - was a small text box",
+   "save": true,
+   "option": "Deposit"
+  },
+  "F67": {
+   "name": "DepositDemandProduct",
+   "kind": "entry",
+   "label": "Please deposit to my account",
+   "desc": "Deposit to: demand product (could load from DMD_PRODNBR)",
+   "custom": "Required when PaymentMethod is Deposit"
+  },
+  "F68": {
+   "name": "DepositSub",
+   "kind": "entry",
+   "label": "Please deposit to my account",
+   "desc": "Deposit to: sub #",
+   "custom": "Required when PaymentMethod is Deposit"
+  },
+  "F69": {
+   "name": "PaymentMethod",
+   "kind": "entry",
+   "label": "Please send cheque to",
+   "desc": "Tick: send cheque to another financial institution - was a small text box",
+   "save": true,
+   "option": "ChequeToFI"
+  },
+  "F70": {
+   "name": "OtherFINameAddress",
+   "kind": "entry",
+   "label": "Please send cheque to",
+   "desc": "Name and address of the financial institution, line 1",
+   "custom": "Required when PaymentMethod is ChequeToFI"
+  },
+  "F71": {
+   "name": "OtherFINameAddress2",
+   "kind": "entry",
+   "label": "the following Financial",
+   "desc": "Name and address of the financial institution, line 2",
+   "custom": "Required when PaymentMethod is ChequeToFI"
+  },
+  "F72": {
+   "name": "ChequeNumber",
+   "kind": "entry",
+   "label": "Cheque Number",
+   "desc": "Cheque number",
+   "custom": "Required when PaymentMethod is ChequeToFI"
+  },
+  "F73": {
+   "name": "Member1Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "Signer 1"
+  },
+  "F74": {
+   "name": "Member1Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Signer 1"
+  },
+  "F75": {
+   "name": "Member1SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Signer 1 - was a signature box across the signature and date lines"
+  },
+  "F76": {
+   "name": "PRIMARY_MEMBER_NUMBER",
+   "kind": "db",
+   "label": "Please deposit to my account",
+   "desc": "Deposit to: member #"
+  },
+  "F77": {
+   "name": "REQUESTUSER",
+   "kind": "db",
+   "label": "Authorizing Staff Member",
+   "desc": "Authorizing staff member"
+  },
+  "F78": {
+   "name": "PRIMARY_SIGN_DATE",
+   "kind": "db",
+   "label": "Date",
+   "desc": "Staff date"
+  },
+  "B6": {
+   "name": "Member2Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "signing row: Member2Name"
+  },
+  "B7": {
+   "name": "Member2Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "signing row: Member2Signature"
+  },
+  "B8": {
+   "name": "Member2SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "signing row: Member2SignDate"
+  }
+ },
+ "skip": {},
+ "drop": [
+  "B1",
+  "B2",
+  "B3",
+  "B4",
+  "B5",
+  "B9"
+ ],
+ "notes": [
+  "Four unlabelled lines follow the Death tick box (DEATH_DETAIL_1-4) - what they ask for is not printed.",
+  "An unlabelled box (old Text1) under Date Processed was dropped."
+ ],
+ "reviewed copy": "field naming\\RRIF Withdrawal Transfer"
+}

@@ -1,0 +1,384 @@
+{
+ "items": {
+  "F1": {
+   "name": "PRIMARY_BRANCH_NAME",
+   "kind": "db",
+   "label": "Branch:",
+   "desc": "Branch:"
+  },
+  "F2": {
+   "name": "RSP_ACCOUNT_CONTRACT",
+   "kind": "db",
+   "label": "Contract Number:",
+   "desc": "Contract Number:"
+  },
+  "F3": {
+   "name": "PRIMARY_SURNAME",
+   "kind": "db",
+   "label": "(Surname first and at least one Given Name):",
+   "desc": "(Surname first and at least one Given Name):"
+  },
+  "F4": {
+   "name": "PRIMARY_NAME",
+   "kind": "db",
+   "label": "(Surname first and at least one Given Name):",
+   "desc": "(Surname first and at least one Given Name):"
+  },
+  "F5": {
+   "name": "Designation",
+   "kind": "entry",
+   "label": "first and",
+   "desc": "first and",
+   "type": "checkbox",
+   "option": "New",
+   "save": true
+  },
+  "F6": {
+   "name": "Designation",
+   "kind": "entry",
+   "label": "least",
+   "desc": "least",
+   "type": "checkbox",
+   "option": "Change",
+   "save": true
+  },
+  "F7": {
+   "name": "PRIMARY_LEGAL_CTY",
+   "kind": "db",
+   "label": "of",
+   "desc": "of"
+  },
+  "F8": {
+   "name": "SPOUSE_FULL_NAME",
+   "kind": "db",
+   "label": "Name",
+   "desc": "Name"
+  },
+  "F9": {
+   "name": "SPOUSE_MEMBER_NUMBER",
+   "kind": "candidate",
+   "label": "Acct #",
+   "desc": "Acct #"
+  },
+  "F10": {
+   "name": "SpouseRelationship",
+   "kind": "entry",
+   "label": "Relationship",
+   "desc": "Relationship"
+  },
+  "F11": {
+   "name": "SPOUSE_SIN",
+   "kind": "candidate",
+   "label": "SIN",
+   "desc": "Spouse's SIN"
+  },
+  "F12": {
+   "name": "PRIMARY_LEGAL_CTY",
+   "kind": "db",
+   "label": ", of",
+   "desc": ", of"
+  },
+  "F13": {
+   "name": "Beneficiary1Name",
+   "kind": "entry",
+   "label": "Name",
+   "desc": "Name"
+  },
+  "F14": {
+   "name": "Beneficiary1Account",
+   "kind": "entry",
+   "label": "Acct #",
+   "desc": "Acct #"
+  },
+  "F15": {
+   "name": "Beneficiary1Relationship",
+   "kind": "entry",
+   "label": "Relationship",
+   "desc": "Relationship"
+  },
+  "F16": {
+   "name": "Beneficiary1DateOfBirth",
+   "kind": "entry",
+   "label": "Date of Birth",
+   "desc": "Date of Birth"
+  },
+  "F17": {
+   "name": "Beneficiary1SIN",
+   "kind": "entry",
+   "label": "SIN",
+   "desc": "SIN"
+  },
+  "F18": {
+   "name": "Beneficiary1Percent",
+   "kind": "entry",
+   "label": "%",
+   "desc": "%"
+  },
+  "F19": {
+   "name": "Beneficiary2Name",
+   "kind": "entry",
+   "label": "Name",
+   "desc": "Name"
+  },
+  "F20": {
+   "name": "Beneficiary2Account",
+   "kind": "entry",
+   "label": "Acct #",
+   "desc": "Acct #"
+  },
+  "F21": {
+   "name": "Beneficiary2Relationship",
+   "kind": "entry",
+   "label": "Relationship",
+   "desc": "Relationship"
+  },
+  "F22": {
+   "name": "Beneficiary2DateOfBirth",
+   "kind": "entry",
+   "label": "Date of Birth",
+   "desc": "Date of Birth"
+  },
+  "F23": {
+   "name": "Beneficiary2SIN",
+   "kind": "entry",
+   "label": "SIN",
+   "desc": "SIN"
+  },
+  "F24": {
+   "name": "Beneficiary2Percent",
+   "kind": "entry",
+   "label": "%",
+   "desc": "%"
+  },
+  "F25": {
+   "name": "Beneficiary3Name",
+   "kind": "entry",
+   "label": "Name",
+   "desc": "Name"
+  },
+  "F26": {
+   "name": "Beneficiary3Account",
+   "kind": "entry",
+   "label": "Acct #",
+   "desc": "Acct #"
+  },
+  "F27": {
+   "name": "Beneficiary3Relationship",
+   "kind": "entry",
+   "label": "Relationship",
+   "desc": "Relationship"
+  },
+  "F28": {
+   "name": "Beneficiary3DateOfBirth",
+   "kind": "entry",
+   "label": "Date of Birth",
+   "desc": "Date of Birth"
+  },
+  "F29": {
+   "name": "Beneficiary3SIN",
+   "kind": "entry",
+   "label": "SIN",
+   "desc": "SIN"
+  },
+  "F30": {
+   "name": "Beneficiary3Percent",
+   "kind": "entry",
+   "label": "%",
+   "desc": "%"
+  },
+  "F31": {
+   "name": "AlternateBeneficiary1Name",
+   "kind": "entry",
+   "label": "Name",
+   "desc": "Name"
+  },
+  "F32": {
+   "name": "AlternateBeneficiary1Account",
+   "kind": "entry",
+   "label": "Acct #",
+   "desc": "Acct #"
+  },
+  "F33": {
+   "name": "AlternateBeneficiary1Relationship",
+   "kind": "entry",
+   "label": "Relationship",
+   "desc": "Relationship"
+  },
+  "F34": {
+   "name": "AlternateBeneficiary1DateOfBirth",
+   "kind": "entry",
+   "label": "Date of Birth",
+   "desc": "Date of Birth"
+  },
+  "F35": {
+   "name": "AlternateBeneficiary1SIN",
+   "kind": "entry",
+   "label": "SIN",
+   "desc": "SIN"
+  },
+  "F36": {
+   "name": "AlternateBeneficiary1Percent",
+   "kind": "entry",
+   "label": "%",
+   "desc": "%"
+  },
+  "F37": {
+   "name": "AlternateBeneficiary2Name",
+   "kind": "entry",
+   "label": "Name",
+   "desc": "Name"
+  },
+  "F38": {
+   "name": "AlternateBeneficiary2Account",
+   "kind": "entry",
+   "label": "Acct #",
+   "desc": "Acct #"
+  },
+  "F39": {
+   "name": "AlternateBeneficiary2Relationship",
+   "kind": "entry",
+   "label": "Relationship",
+   "desc": "Relationship"
+  },
+  "F40": {
+   "name": "AlternateBeneficiary2DateOfBirth",
+   "kind": "entry",
+   "label": "Date of Birth",
+   "desc": "Date of Birth"
+  },
+  "F41": {
+   "name": "AlternateBeneficiary2SIN",
+   "kind": "entry",
+   "label": "SIN",
+   "desc": "SIN"
+  },
+  "F42": {
+   "name": "AlternateBeneficiary2Percent",
+   "kind": "entry",
+   "label": "%",
+   "desc": "%"
+  },
+  "F43": {
+   "name": "AlternateBeneficiary3Name",
+   "kind": "entry",
+   "label": "Name",
+   "desc": "Name"
+  },
+  "F44": {
+   "name": "AlternateBeneficiary3Account",
+   "kind": "entry",
+   "label": "Acct #",
+   "desc": "Acct #"
+  },
+  "F45": {
+   "name": "AlternateBeneficiary3Relationship",
+   "kind": "entry",
+   "label": "Relationship",
+   "desc": "Relationship"
+  },
+  "F46": {
+   "name": "AlternateBeneficiary3DateOfBirth",
+   "kind": "entry",
+   "label": "Date of Birth",
+   "desc": "Date of Birth"
+  },
+  "F47": {
+   "name": "AlternateBeneficiary3SIN",
+   "kind": "entry",
+   "label": "SIN",
+   "desc": "SIN"
+  },
+  "F48": {
+   "name": "AlternateBeneficiary3Percent",
+   "kind": "entry",
+   "label": "%",
+   "desc": "%"
+  },
+  "F49": {
+   "name": "SignedAtCity",
+   "kind": "entry",
+   "label": "Dated at",
+   "desc": "Dated at"
+  },
+  "F50": {
+   "name": "Member1Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "Name"
+  },
+  "F51": {
+   "name": "Member1Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Signer 1"
+  },
+  "F52": {
+   "name": "Member1SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Date"
+  },
+  "F53": {
+   "name": "Member2SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Signer 2"
+  },
+  "F54": {
+   "name": "PRIMARY_MEMBER_NUMBER",
+   "kind": "db",
+   "label": "Member Number:",
+   "desc": "Member Number:"
+  },
+  "F55": {
+   "name": "PRIMARY_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "I,",
+   "desc": "I,"
+  },
+  "F56": {
+   "name": "PRIMARY_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "I,",
+   "desc": "I,"
+  },
+  "F57": {
+   "name": "PRIMARY_SIGN_DATE",
+   "kind": "db",
+   "label": ", in the Province of Ontario, on",
+   "desc": ", in the Province of Ontario, on"
+  },
+  "F58": {
+   "name": "REQUESTUSER",
+   "kind": "db",
+   "label": "Authorizing Staff Member",
+   "desc": "Authorizing staff member"
+  },
+  "B1": {
+   "name": "Member2Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "signing row: Member2Name"
+  },
+  "B2": {
+   "name": "Member2Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "signing row: Member2Signature"
+  },
+  "B3": {
+   "name": "PRIMARY_SIGN_DATE",
+   "kind": "db",
+   "label": "Date",
+   "desc": "signing row: PRIMARY_SIGN_DATE"
+  }
+ },
+ "drop": [
+  "B4",
+  "B5"
+ ],
+ "skip": {},
+ "add": [],
+ "notes": [],
+ "as_is": true
+}

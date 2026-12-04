@@ -1,0 +1,299 @@
+{
+ "as_is": true,
+ "items": {
+  "B1": {
+   "name": "PRIMARY_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "of:",
+   "desc": "The deceased's name"
+  },
+  "B2": {
+   "name": "PRIMARY_SIN",
+   "kind": "db",
+   "label": "S.I.N.:",
+   "desc": "The deceased's SIN"
+  },
+  "B3": {
+   "name": "PRIMARY_MAIL_FULL_LINE",
+   "kind": "db",
+   "label": "Late of:",
+   "desc": "The deceased's address (late of)"
+  },
+  "B4": {
+   "name": "EstateTrusteeNames",
+   "kind": "entry",
+   "label": "I/We",
+   "desc": "Estate trustee name(s) (I/We)",
+   "save": true
+  },
+  "B5": {
+   "name": "EstateTrusteeCity",
+   "kind": "entry",
+   "label": ", of",
+   "desc": "Trustee's city (of ___)",
+   "save": true
+  },
+  "B6": {
+   "name": "EstateTrusteeRelationship",
+   "kind": "entry",
+   "label": "THAT I/We am/are the",
+   "desc": "Trustee is the ___ of the estate",
+   "save": true
+  },
+  "B7": {
+   "name": "PRIMARY_DEATH_YEAR",
+   "kind": "candidate",
+   "label": ",",
+   "desc": "Year of the member's death",
+   "save": true
+  },
+  "B8": {
+   "name": "WillDatedDay",
+   "kind": "entry",
+   "label": "day of",
+   "desc": "Will dated: day",
+   "save": true
+  },
+  "B9": {
+   "name": "WillDatedMonthYear",
+   "kind": "entry",
+   "label": "day of",
+   "desc": "Will dated: month and year",
+   "save": true
+  },
+  "B10": {
+   "name": "SDB_NUMBER",
+   "kind": "candidate",
+   "label": "Libro Credit Union Limited release to the contents of safe",
+   "desc": "Safe deposit box # (release to the contents of safe ___)",
+   "save": true
+  },
+  "B11": {
+   "name": "SDBBranch",
+   "kind": "entry",
+   "label": "leased deposit box #",
+   "desc": "Second blank of the release line (before 'leased deposit box #'): branch the box is at",
+   "save": true
+  },
+  "B12": {
+   "name": "Member1Name",
+   "kind": "special",
+   "label": "Trustee Name",
+   "desc": "Trustee 1 name"
+  },
+  "B13": {
+   "name": "Member1Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Trustee 1 signature"
+  },
+  "B14": {
+   "name": "Member1SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Trustee 1 date"
+  },
+  "B15": {
+   "name": "REQUESTUSER",
+   "kind": "db",
+   "label": "Authorizing Staff Member",
+   "desc": "Authorizing staff member"
+  },
+  "B16": {
+   "name": "PRIMARY_SIGN_DATE",
+   "kind": "db",
+   "label": "Date",
+   "desc": "Staff date"
+  },
+  "B20": {
+   "name": "PRIMARY_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "of:",
+   "desc": "The deceased's name (release page)"
+  },
+  "B21": {
+   "name": "PRIMARY_SIN",
+   "kind": "db",
+   "label": "SIN:",
+   "desc": "The deceased's SIN (release page)"
+  },
+  "B22": {
+   "name": "SDB_NUMBER",
+   "kind": "candidate",
+   "label": "All contents of Box #",
+   "desc": "Safe deposit box # (release)"
+  },
+  "B23": {
+   "name": "SDBReleaseDay",
+   "kind": "entry",
+   "label": "this",
+   "desc": "Contents released: day"
+  },
+  "B24": {
+   "name": "SDBReleaseMonth",
+   "kind": "entry",
+   "label": "day of",
+   "desc": "Contents released: month"
+  },
+  "B25": {
+   "name": "SDBReleaseYear",
+   "kind": "entry",
+   "label": ", 20",
+   "desc": "Contents released: year"
+  },
+  "B26": {
+   "name": "Member1Name",
+   "kind": "special",
+   "label": "Trustee Name",
+   "desc": "Release: trustee 1 name"
+  },
+  "B27": {
+   "name": "Member1Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Release: trustee 1 signature"
+  },
+  "B28": {
+   "name": "Member1SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Release: trustee 1 date"
+  },
+  "B29": {
+   "name": "Member2Name",
+   "kind": "special",
+   "label": "Trustee Name",
+   "desc": "Release: trustee 2 name"
+  },
+  "B30": {
+   "name": "Member2Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Release: trustee 2 signature"
+  },
+  "B31": {
+   "name": "Member2SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Release: trustee 2 date"
+  },
+  "B32": {
+   "name": "Member3Name",
+   "kind": "special",
+   "label": "Trustee Name",
+   "desc": "Release: trustee 3 name"
+  },
+  "B33": {
+   "name": "Member3Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Release: trustee 3 signature"
+  },
+  "B34": {
+   "name": "Member3SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Release: trustee 3 date"
+  },
+  "B35": {
+   "name": "Member4Name",
+   "kind": "special",
+   "label": "Trustee Name",
+   "desc": "Release: trustee 4 name"
+  },
+  "B36": {
+   "name": "Member4Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Release: trustee 4 signature"
+  },
+  "B37": {
+   "name": "Member4SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Release: trustee 4 date"
+  },
+  "B38": {
+   "name": "REQUESTUSER",
+   "kind": "db",
+   "label": "Authorizing Staff Member",
+   "desc": "Release: authorizing staff member"
+  },
+  "B39": {
+   "name": "PRIMARY_SIGN_DATE",
+   "kind": "db",
+   "label": "Date",
+   "desc": "Release: staff date"
+  },
+  "B40": {
+   "name": "Staff2Name",
+   "kind": "entry",
+   "label": "Authorizing Staff Member",
+   "desc": "Release: second authorizing staff member"
+  },
+  "B41": {
+   "name": "Staff2Date",
+   "kind": "entry",
+   "label": "Date",
+   "desc": "Release: second staff member's date"
+  }
+ },
+ "skip": {},
+ "drop": [
+  "B17",
+  "B18",
+  "B19"
+ ],
+ "notes": [
+  "This copy came with no fields and a reworked layout (2 pages, not 3): named field by field against the reviewed copy's names.",
+  "Line 5 reads 'release to the contents of safe ___. / ___ leased deposit box #' - the two blanks are taken as the box number and the branch (SDB_NUMBER, SDBBranch), as on the reviewed copy; the wording looks garbled, worth a check.",
+  "The trustees signing the release are the same estate trustees (Member1-4), as on the reviewed copy."
+ ],
+ "reviewed copy": "field naming\\Safe Deposit Box - Statutory Declaration - Estates",
+ "add": [
+  {
+   "page": 0,
+   "rect": [
+    236,
+    346,
+    290,
+    358
+   ],
+   "name": "PRIMARY_DEATH_DAY",
+   "label": "",
+   "desc": "Day of the member's death",
+   "type": "text",
+   "save": true,
+   "kind": "candidate"
+  },
+  {
+   "page": 0,
+   "rect": [
+    322,
+    346,
+    385,
+    358
+   ],
+   "name": "PRIMARY_DEATH_MONTH",
+   "label": "",
+   "desc": "Month of the member's death",
+   "type": "text",
+   "save": true,
+   "kind": "candidate"
+  },
+  {
+   "page": 1,
+   "rect": [
+    92,
+    220,
+    551,
+    231
+   ],
+   "name": "PRIMARY_MAIL_FULL_LINE",
+   "label": "",
+   "desc": "The deceased's address (late of, release page)",
+   "type": "text",
+   "kind": "db"
+  }
+ ]
+}

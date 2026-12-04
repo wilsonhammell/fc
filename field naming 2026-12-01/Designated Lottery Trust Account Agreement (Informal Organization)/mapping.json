@@ -1,0 +1,387 @@
+{
+ "items": {
+  "B2": {
+   "name": "DMD_ACCOUNT_NUMBER",
+   "kind": "db",
+   "label": "Account Number:",
+   "desc": "Account Number:"
+  },
+  "B3": {
+   "name": "PRIMARY_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "",
+   "desc": "(no label found)"
+  },
+  "B4": {
+   "name": "LicenseeAddress",
+   "kind": "entry",
+   "label": "Address:",
+   "desc": "Address:"
+  },
+  "B5": {
+   "name": "LicenseePhone",
+   "kind": "entry",
+   "label": "Phone:",
+   "desc": "Phone:"
+  },
+  "B6": {
+   "name": "LicenseeEmail",
+   "kind": "entry",
+   "label": "Email:",
+   "desc": "Email:"
+  },
+  "B7": {
+   "name": "OwnersAsOfDay",
+   "kind": "entry",
+   "label": "(minimum of two required): As of this date, being the",
+   "desc": "(minimum of two required): As of this date, being the"
+  },
+  "B8": {
+   "name": "LibroOwner1Name",
+   "kind": "entry",
+   "label": "",
+   "desc": "(no label found)"
+  },
+  "B9": {
+   "name": "LibroOwner1Position",
+   "kind": "entry",
+   "label": "",
+   "desc": "(no label found)"
+  },
+  "B10": {
+   "name": "LibroOwner2Name",
+   "kind": "entry",
+   "label": "",
+   "desc": "(no label found)"
+  },
+  "B11": {
+   "name": "LibroOwner2Position",
+   "kind": "entry",
+   "label": "",
+   "desc": "(no label found)"
+  },
+  "B12": {
+   "name": "LibroOwner3Name",
+   "kind": "entry",
+   "label": "",
+   "desc": "(no label found)"
+  },
+  "B13": {
+   "name": "LibroOwner3Position",
+   "kind": "entry",
+   "label": "",
+   "desc": "(no label found)"
+  },
+  "B14": {
+   "name": "LibroOwner4Name",
+   "kind": "entry",
+   "label": "",
+   "desc": "(no label found)"
+  },
+  "B15": {
+   "name": "LibroOwner4Position",
+   "kind": "entry",
+   "label": "",
+   "desc": "(no label found)"
+  },
+  "B16": {
+   "name": "LibroOwner5Name",
+   "kind": "entry",
+   "label": "",
+   "desc": "(no label found)"
+  },
+  "B17": {
+   "name": "LibroOwner5Position",
+   "kind": "entry",
+   "label": "",
+   "desc": "(no label found)"
+  },
+  "B18": {
+   "name": "SigningOfficersAsOfDay",
+   "kind": "entry",
+   "label": "Signing Officers: As of this date, being the",
+   "desc": "Signing Officers: As of this date, being the"
+  },
+  "B19": {
+   "name": "SigningOfficersAsOfMonth",
+   "kind": "entry",
+   "label": "day of",
+   "desc": "day of"
+  },
+  "B20": {
+   "name": "SigningOfficersAsOfYear",
+   "kind": "entry",
+   "label": ",",
+   "desc": ","
+  },
+  "B22": {
+   "name": "SigningOfficer1Name",
+   "kind": "entry",
+   "label": "",
+   "desc": "(no label found)"
+  },
+  "B23": {
+   "name": "SigningOfficer1Position",
+   "kind": "entry",
+   "label": "",
+   "desc": "(no label found)"
+  },
+  "B24": {
+   "name": "SigningOfficer2Name",
+   "kind": "entry",
+   "label": "",
+   "desc": "(no label found)"
+  },
+  "B25": {
+   "name": "SigningOfficer2Position",
+   "kind": "entry",
+   "label": "",
+   "desc": "(no label found)"
+  },
+  "B26": {
+   "name": "SigningOfficer3Name",
+   "kind": "entry",
+   "label": "",
+   "desc": "(no label found)"
+  },
+  "B27": {
+   "name": "SigningOfficer3Position",
+   "kind": "entry",
+   "label": "",
+   "desc": "(no label found)"
+  },
+  "B28": {
+   "name": "SigningOfficer4Name",
+   "kind": "entry",
+   "label": "",
+   "desc": "(no label found)"
+  },
+  "B29": {
+   "name": "SigningOfficer4Position",
+   "kind": "entry",
+   "label": "",
+   "desc": "(no label found)"
+  },
+  "B30": {
+   "name": "SigningOfficer5Name",
+   "kind": "entry",
+   "label": "",
+   "desc": "(no label found)"
+  },
+  "B31": {
+   "name": "SigningOfficer5Position",
+   "kind": "entry",
+   "label": "",
+   "desc": "(no label found)"
+  },
+  "B32": {
+   "name": "SignedDay",
+   "kind": "entry",
+   "label": "This agreement is being signed on the",
+   "desc": "This agreement is being signed on the"
+  },
+  "B33": {
+   "name": "SignedMonth",
+   "kind": "entry",
+   "label": "day of",
+   "desc": "day of"
+  },
+  "B34": {
+   "name": "SignedYear",
+   "kind": "entry",
+   "label": ",",
+   "desc": ","
+  },
+  "B35": {
+   "name": "Member1Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "signer 1 name"
+  },
+  "B36": {
+   "name": "Member1Signature",
+   "kind": "special",
+   "label": "Signature",
+   "desc": "signer 1 signature"
+  },
+  "B37": {
+   "name": "Member1SignDate",
+   "kind": "special",
+   "label": "SignDate",
+   "desc": "signer 1 signdate"
+  },
+  "B38": {
+   "name": "Member2Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "signer 2 name"
+  },
+  "B39": {
+   "name": "Member2Signature",
+   "kind": "special",
+   "label": "Signature",
+   "desc": "signer 2 signature"
+  },
+  "B40": {
+   "name": "Member2SignDate",
+   "kind": "special",
+   "label": "SignDate",
+   "desc": "signer 2 signdate"
+  },
+  "B41": {
+   "name": "Member3Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "signer 3 name"
+  },
+  "B42": {
+   "name": "Member3Signature",
+   "kind": "special",
+   "label": "Signature",
+   "desc": "signer 3 signature"
+  },
+  "B43": {
+   "name": "Member3SignDate",
+   "kind": "special",
+   "label": "SignDate",
+   "desc": "signer 3 signdate"
+  },
+  "B44": {
+   "name": "Member4Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "signer 4 name"
+  },
+  "B45": {
+   "name": "Member4Signature",
+   "kind": "special",
+   "label": "Signature",
+   "desc": "signer 4 signature"
+  },
+  "B46": {
+   "name": "Member4SignDate",
+   "kind": "special",
+   "label": "SignDate",
+   "desc": "signer 4 signdate"
+  },
+  "B47": {
+   "name": "REQUESTUSER",
+   "kind": "db",
+   "label": "Authorizing Staff Member",
+   "desc": "staff member"
+  },
+  "B48": {
+   "name": "PRIMARY_SIGN_DATE",
+   "kind": "db",
+   "label": "Date",
+   "desc": "staff sign date"
+  }
+ },
+ "drop": [
+  "B1",
+  "B21"
+ ],
+ "skip": {},
+ "add": [
+  {
+   "page": 0,
+   "rect": [
+    82,
+    397,
+    143,
+    409.5
+   ],
+   "name": "OwnersAsOfMonth",
+   "kind": "entry",
+   "label": "day of",
+   "desc": "Month of the owners clause",
+   "type": "text"
+  },
+  {
+   "page": 0,
+   "rect": [
+    149,
+    397,
+    188,
+    409.5
+   ],
+   "name": "OwnersAsOfYear",
+   "kind": "entry",
+   "label": ",",
+   "desc": "Year of the owners clause",
+   "type": "text"
+  },
+  {
+   "page": 0,
+   "rect": [
+    295,
+    397,
+    320,
+    409.5
+   ],
+   "name": "OwnersCount",
+   "kind": "entry",
+   "label": "there are (2-minimum)",
+   "desc": "How many Libro Owners are involved",
+   "type": "text"
+  },
+  {
+   "page": 2,
+   "rect": [
+    72,
+    350,
+    161,
+    362.5
+   ],
+   "name": "SignedAtCity",
+   "kind": "entry",
+   "label": "in the city/town/village of",
+   "desc": "City where signed",
+   "type": "text"
+  },
+  {
+   "page": 2,
+   "rect": [
+    166,
+    350,
+    245,
+    362.5
+   ],
+   "name": "SignedAtProvince",
+   "kind": "entry",
+   "label": ",",
+   "desc": "Province where signed",
+   "type": "text"
+  },
+  {
+   "page": 0,
+   "rect": [
+    212,
+    164.5,
+    226,
+    178.5
+   ],
+   "name": "AccountCurrency",
+   "kind": "entry",
+   "label": "CAD",
+   "desc": "Cdn Dollar Chequing Account",
+   "type": "text"
+  },
+  {
+   "page": 0,
+   "rect": [
+    379,
+    164.5,
+    393,
+    178.5
+   ],
+   "name": "AccountCurrency",
+   "kind": "entry",
+   "label": "USD",
+   "desc": "U.S. Dollar Chequing Account",
+   "type": "text"
+  }
+ ],
+ "notes": [],
+ "as_is": true
+}

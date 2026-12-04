@@ -1,0 +1,513 @@
+{
+ "items": {
+  "B2": {
+   "name": "SignedDate",
+   "kind": "entry",
+   "label": "This agreement is being signed on",
+   "desc": "The date the agreement is signed"
+  },
+  "B3": {
+   "name": "SignedAtCity",
+   "kind": "entry",
+   "label": "In the city/town/village of",
+   "desc": "City, town or village where it is signed"
+  },
+  "B4": {
+   "name": "SignedAtProvince",
+   "kind": "entry",
+   "label": ",",
+   "desc": "Province where it is signed"
+  },
+  "B5": {
+   "name": "Settlor1Signature",
+   "kind": "entry",
+   "label": "Signature of Settlor/Contributor (Creator of Trust)",
+   "desc": "First settlor's signature"
+  },
+  "B6": {
+   "name": "Witness1Signature",
+   "kind": "entry",
+   "label": "Libro Witness",
+   "desc": "Libro witness to the first settlor"
+  },
+  "B7": {
+   "name": "Settlor2Signature",
+   "kind": "entry",
+   "label": "Signature of Settlor/Contributor (Creator of Trust)",
+   "desc": "Second settlor's signature"
+  },
+  "B8": {
+   "name": "Witness2Signature",
+   "kind": "entry",
+   "label": "Libro Witness",
+   "desc": "Libro witness to the second settlor"
+  },
+  "B9": {
+   "name": "Member1Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "Signer 1"
+  },
+  "B10": {
+   "name": "Member1Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Signer 1"
+  },
+  "B11": {
+   "name": "Member1SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Signer 1"
+  },
+  "B12": {
+   "name": "Member2Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "Signer 2"
+  },
+  "B13": {
+   "name": "Member2Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Signer 2"
+  },
+  "B14": {
+   "name": "Member2SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Signer 2"
+  },
+  "B15": {
+   "name": "Member3Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "Signer 3"
+  },
+  "B16": {
+   "name": "Member3Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Signer 3"
+  },
+  "B17": {
+   "name": "Member3SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Signer 3"
+  },
+  "B18": {
+   "name": "REQUESTUSER",
+   "kind": "db",
+   "label": "Authorizing Staff Member",
+   "desc": "Authorizing staff member"
+  },
+  "B19": {
+   "name": "PRIMARY_SIGN_DATE",
+   "kind": "db",
+   "label": "Date",
+   "desc": "Staff date"
+  }
+ },
+ "drop": [
+  "B1"
+ ],
+ "skip": {},
+ "add": [
+  {
+   "page": 0,
+   "rect": [
+    100.7,
+    190.0,
+    267.8,
+    205.9
+   ],
+   "name": "Settlor1Name",
+   "kind": "entry",
+   "label": "Name:",
+   "desc": "Settlor1 Name",
+   "type": "text"
+  },
+  {
+   "page": 0,
+   "rect": [
+    299.2,
+    190.0,
+    388.4,
+    205.9
+   ],
+   "name": "Settlor1SIN",
+   "kind": "entry",
+   "label": "SIN",
+   "desc": "Settlor1 SIN",
+   "type": "text"
+  },
+  {
+   "page": 0,
+   "rect": [
+    448.1,
+    190.0,
+    542.6,
+    205.9
+   ],
+   "name": "Settlor1MemberNumber",
+   "kind": "entry",
+   "label": "Member #",
+   "desc": "Settlor1 Member #",
+   "type": "text"
+  },
+  {
+   "page": 0,
+   "rect": [
+    100.7,
+    208.9,
+    267.8,
+    225.0
+   ],
+   "name": "Settlor2Name",
+   "kind": "entry",
+   "label": "Name:",
+   "desc": "Settlor2 Name",
+   "type": "text"
+  },
+  {
+   "page": 0,
+   "rect": [
+    299.2,
+    208.9,
+    388.4,
+    225.0
+   ],
+   "name": "Settlor2SIN",
+   "kind": "entry",
+   "label": "SIN",
+   "desc": "Settlor2 SIN",
+   "type": "text"
+  },
+  {
+   "page": 0,
+   "rect": [
+    448.1,
+    208.9,
+    542.6,
+    225.0
+   ],
+   "name": "Settlor2MemberNumber",
+   "kind": "entry",
+   "label": "Member #",
+   "desc": "Settlor2 Member #",
+   "type": "text"
+  },
+  {
+   "page": 0,
+   "rect": [
+    100.7,
+    297.8,
+    267.8,
+    313.9
+   ],
+   "name": "Trustee1Name",
+   "kind": "entry",
+   "label": "Name:",
+   "desc": "Trustee1 Name",
+   "type": "text"
+  },
+  {
+   "page": 0,
+   "rect": [
+    302.3,
+    297.8,
+    388.4,
+    313.9
+   ],
+   "name": "Trustee1SIN",
+   "kind": "entry",
+   "label": "SIN",
+   "desc": "Trustee1 SIN",
+   "type": "text"
+  },
+  {
+   "page": 0,
+   "rect": [
+    448.1,
+    297.8,
+    542.6,
+    313.9
+   ],
+   "name": "Trustee1MemberNumber",
+   "kind": "entry",
+   "label": "Member #",
+   "desc": "Trustee1 Member #",
+   "type": "text"
+  },
+  {
+   "page": 0,
+   "rect": [
+    100.7,
+    316.9,
+    267.8,
+    332.8
+   ],
+   "name": "Trustee2Name",
+   "kind": "entry",
+   "label": "Name:",
+   "desc": "Trustee2 Name",
+   "type": "text"
+  },
+  {
+   "page": 0,
+   "rect": [
+    302.3,
+    316.9,
+    388.4,
+    332.8
+   ],
+   "name": "Trustee2SIN",
+   "kind": "entry",
+   "label": "SIN",
+   "desc": "Trustee2 SIN",
+   "type": "text"
+  },
+  {
+   "page": 0,
+   "rect": [
+    448.1,
+    316.9,
+    542.6,
+    332.8
+   ],
+   "name": "Trustee2MemberNumber",
+   "kind": "entry",
+   "label": "Member #",
+   "desc": "Trustee2 Member #",
+   "type": "text"
+  },
+  {
+   "page": 0,
+   "rect": [
+    100.7,
+    335.8,
+    267.8,
+    351.8
+   ],
+   "name": "Trustee3Name",
+   "kind": "entry",
+   "label": "Name:",
+   "desc": "Trustee3 Name",
+   "type": "text"
+  },
+  {
+   "page": 0,
+   "rect": [
+    302.3,
+    335.8,
+    388.4,
+    351.8
+   ],
+   "name": "Trustee3SIN",
+   "kind": "entry",
+   "label": "SIN",
+   "desc": "Trustee3 SIN",
+   "type": "text"
+  },
+  {
+   "page": 0,
+   "rect": [
+    448.1,
+    335.8,
+    542.6,
+    351.8
+   ],
+   "name": "Trustee3MemberNumber",
+   "kind": "entry",
+   "label": "Member #",
+   "desc": "Trustee3 Member #",
+   "type": "text"
+  },
+  {
+   "page": 0,
+   "rect": [
+    100.7,
+    435.4,
+    267.8,
+    451.4
+   ],
+   "name": "AlternateTrustee1Name",
+   "kind": "entry",
+   "label": "Name:",
+   "desc": "AlternateTrustee1 Name",
+   "type": "text"
+  },
+  {
+   "page": 0,
+   "rect": [
+    299.2,
+    435.4,
+    388.4,
+    451.4
+   ],
+   "name": "AlternateTrustee1SIN",
+   "kind": "entry",
+   "label": "SIN",
+   "desc": "AlternateTrustee1 SIN",
+   "type": "text"
+  },
+  {
+   "page": 0,
+   "rect": [
+    448.1,
+    435.4,
+    542.6,
+    451.4
+   ],
+   "name": "AlternateTrustee1MemberNumber",
+   "kind": "entry",
+   "label": "Member #",
+   "desc": "AlternateTrustee1 Member #",
+   "type": "text"
+  },
+  {
+   "page": 0,
+   "rect": [
+    100.7,
+    454.4,
+    267.8,
+    470.5
+   ],
+   "name": "AlternateTrustee2Name",
+   "kind": "entry",
+   "label": "Name:",
+   "desc": "AlternateTrustee2 Name",
+   "type": "text"
+  },
+  {
+   "page": 0,
+   "rect": [
+    299.2,
+    454.4,
+    388.4,
+    470.5
+   ],
+   "name": "AlternateTrustee2SIN",
+   "kind": "entry",
+   "label": "SIN",
+   "desc": "AlternateTrustee2 SIN",
+   "type": "text"
+  },
+  {
+   "page": 0,
+   "rect": [
+    448.1,
+    454.4,
+    542.6,
+    470.5
+   ],
+   "name": "AlternateTrustee2MemberNumber",
+   "kind": "entry",
+   "label": "Member #",
+   "desc": "AlternateTrustee2 Member #",
+   "type": "text"
+  },
+  {
+   "page": 0,
+   "rect": [
+    109.0,
+    509.0,
+    275.8,
+    525.0
+   ],
+   "name": "BeneficiaryName",
+   "kind": "entry",
+   "label": "Name:",
+   "desc": "The minor beneficiary's name",
+   "type": "text"
+  },
+  {
+   "page": 0,
+   "rect": [
+    307.1,
+    509.0,
+    396.2,
+    525.0
+   ],
+   "name": "BeneficiarySIN",
+   "kind": "entry",
+   "label": "SIN",
+   "desc": "The beneficiary's SIN",
+   "type": "text"
+  },
+  {
+   "page": 0,
+   "rect": [
+    455.9,
+    509.0,
+    542.2,
+    525.0
+   ],
+   "name": "BeneficiaryDateOfBirth",
+   "kind": "entry",
+   "label": "Birthdate",
+   "desc": "The beneficiary's date of birth (under 18)",
+   "type": "text"
+  },
+  {
+   "page": 0,
+   "rect": [
+    109.0,
+    528.0,
+    542.2,
+    544.0
+   ],
+   "name": "BeneficiaryAddress",
+   "kind": "entry",
+   "label": "Address:",
+   "desc": "The beneficiary's address",
+   "type": "text"
+  },
+  {
+   "page": 0,
+   "rect": [
+    236.0,
+    110.5,
+    420.0,
+    124.8
+   ],
+   "name": "AccountNumber",
+   "kind": "entry",
+   "label": "Informal Trust Agreement Account #:",
+   "desc": "The informal trust account number",
+   "type": "text",
+   "maxlen": 12
+  },
+  {
+   "page": 0,
+   "rect": [
+    71.6,
+    267.6,
+    81.4,
+    276.7
+   ],
+   "name": "TrusteeMajority",
+   "kind": "entry",
+   "label": "if there are three or more trustees, a majority of trustees must endorse all transactions",
+   "desc": "Trustees need not act jointly: a majority endorses",
+   "type": "checkbox"
+  },
+  {
+   "page": 0,
+   "rect": [
+    71.6,
+    405.0,
+    81.4,
+    414.2
+   ],
+   "name": "AlternateTrusteeMajority",
+   "kind": "entry",
+   "label": "if there are three or more trustees, a majority of trustees must endorse all transactions",
+   "desc": "Alternate trustees need not act jointly: a majority endorses",
+   "type": "checkbox"
+  }
+ ],
+ "notes": [],
+ "as_is": true
+}

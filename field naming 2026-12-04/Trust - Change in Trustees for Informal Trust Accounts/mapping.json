@@ -1,0 +1,409 @@
+{
+ "items": {
+  "F1": {
+   "name": "PRIMARY_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "",
+   "desc": "Name of the account held in trust"
+  },
+  "F2": {
+   "name": "DMD_ACCOUNT_NUMBER",
+   "kind": "db",
+   "label": "",
+   "desc": "Account number"
+  },
+  "F3": {
+   "name": "RemoveTrustee1Name",
+   "kind": "entry",
+   "label": "☐",
+   "desc": "Current trustee 1 being removed: name",
+   "custom": "Required unless AddTrustee1Name is filled in (the form makes a change); Row RemoveTrustee1: all or nothing - required when any of RemoveTrustee1Name, RemoveTrustee1 is filled in"
+  },
+  "F4": {
+   "name": "RemoveTrustee2Name",
+   "kind": "entry",
+   "label": "☐",
+   "desc": "Current trustee 2 being removed: name",
+   "custom": "Row RemoveTrustee2: all or nothing - required when any of RemoveTrustee2Name, RemoveTrustee2 is filled in"
+  },
+  "F5": {
+   "name": "RemoveTrustee3Name",
+   "kind": "entry",
+   "label": "☐",
+   "desc": "Current trustee 3 being removed: name",
+   "custom": "Row RemoveTrustee3: all or nothing - required when any of RemoveTrustee3Name, RemoveTrustee3 is filled in"
+  },
+  "F6": {
+   "name": "RemoveTrustee4Name",
+   "kind": "entry",
+   "label": "☐",
+   "desc": "Current trustee 4 being removed: name",
+   "custom": "Row RemoveTrustee4: all or nothing - required when any of RemoveTrustee4Name, RemoveTrustee4 is filled in"
+  },
+  "F8": {
+   "name": "AddTrustee1Name",
+   "kind": "entry",
+   "label": "☐",
+   "desc": "Replacement trustee 1: name",
+   "custom": "Row AddTrustee1: all or nothing - required when any of AddTrustee1Name, AddTrustee1 is filled in"
+  },
+  "F9": {
+   "name": "AddTrustee2Name",
+   "kind": "entry",
+   "label": "☐",
+   "desc": "Replacement trustee 2: name",
+   "custom": "Row AddTrustee2: all or nothing - required when any of AddTrustee2Name, AddTrustee2 is filled in"
+  },
+  "F10": {
+   "name": "AddTrustee3Name",
+   "kind": "entry",
+   "label": "☐",
+   "desc": "Replacement trustee 3: name",
+   "custom": "Row AddTrustee3: all or nothing - required when any of AddTrustee3Name, AddTrustee3 is filled in"
+  },
+  "F11": {
+   "name": "AddTrustee4Name",
+   "kind": "entry",
+   "label": "☐",
+   "desc": "Replacement trustee 4: name",
+   "custom": "Row AddTrustee4: all or nothing - required when any of AddTrustee4Name, AddTrustee4 is filled in"
+  },
+  "F12": {
+   "name": "AddTrustee5Name",
+   "kind": "entry",
+   "label": "☐",
+   "desc": "Replacement trustee 5: name",
+   "custom": "Row AddTrustee5: all or nothing - required when any of AddTrustee5Name, AddTrustee5 is filled in"
+  },
+  "F17": {
+   "name": "RemoveTrustee1",
+   "kind": "entry",
+   "label": "☐",
+   "desc": "Remove trustee 1 (tick)",
+   "type": "checkbox",
+   "custom": "Row RemoveTrustee1: all or nothing - required when any of RemoveTrustee1Name, RemoveTrustee1 is filled in"
+  },
+  "F18": {
+   "name": "RemoveTrustee2",
+   "kind": "entry",
+   "label": "☐",
+   "desc": "Remove trustee 2 (tick)",
+   "type": "checkbox",
+   "custom": "Row RemoveTrustee2: all or nothing - required when any of RemoveTrustee2Name, RemoveTrustee2 is filled in"
+  },
+  "F19": {
+   "name": "RemoveTrustee3",
+   "kind": "entry",
+   "label": "",
+   "desc": "Remove trustee 3 (tick)",
+   "type": "checkbox",
+   "custom": "Row RemoveTrustee3: all or nothing - required when any of RemoveTrustee3Name, RemoveTrustee3 is filled in"
+  },
+  "F20": {
+   "name": "RemoveTrustee4",
+   "kind": "entry",
+   "label": "",
+   "desc": "Remove trustee 4 (tick)",
+   "type": "checkbox",
+   "custom": "Row RemoveTrustee4: all or nothing - required when any of RemoveTrustee4Name, RemoveTrustee4 is filled in"
+  },
+  "F21": {
+   "name": "AddTrustee1",
+   "kind": "entry",
+   "label": "☐",
+   "desc": "Add trustee 1 (tick)",
+   "type": "checkbox",
+   "custom": "Row AddTrustee1: all or nothing - required when any of AddTrustee1Name, AddTrustee1 is filled in"
+  },
+  "F22": {
+   "name": "AddTrustee2",
+   "kind": "entry",
+   "label": "",
+   "desc": "Add trustee 2 (tick)",
+   "type": "checkbox",
+   "custom": "Row AddTrustee2: all or nothing - required when any of AddTrustee2Name, AddTrustee2 is filled in"
+  },
+  "F23": {
+   "name": "AddTrustee3",
+   "kind": "entry",
+   "label": "☐",
+   "desc": "Add trustee 3 (tick)",
+   "type": "checkbox",
+   "custom": "Row AddTrustee3: all or nothing - required when any of AddTrustee3Name, AddTrustee3 is filled in"
+  },
+  "F24": {
+   "name": "AddTrustee4",
+   "kind": "entry",
+   "label": "",
+   "desc": "Add trustee 4 (tick)",
+   "type": "checkbox",
+   "custom": "Row AddTrustee4: all or nothing - required when any of AddTrustee4Name, AddTrustee4 is filled in"
+  },
+  "F25": {
+   "name": "AddTrustee5",
+   "kind": "entry",
+   "label": "",
+   "desc": "Add trustee 5 (tick)",
+   "type": "checkbox",
+   "custom": "Row AddTrustee5: all or nothing - required when any of AddTrustee5Name, AddTrustee5 is filled in"
+  },
+  "F26": {
+   "name": "SignedDay",
+   "kind": "entry",
+   "label": "",
+   "desc": "Agreement signed: day",
+   "save": true
+  },
+  "F27": {
+   "name": "SignedMonth",
+   "kind": "entry",
+   "label": "",
+   "desc": "Agreement signed: month",
+   "save": true
+  },
+  "F28": {
+   "name": "SignedYear",
+   "kind": "entry",
+   "label": "",
+   "desc": "Agreement signed: year",
+   "save": true
+  },
+  "F29": {
+   "name": "SignedAtCity",
+   "kind": "entry",
+   "label": "",
+   "desc": "Agreement signed: city/town/village",
+   "save": true
+  },
+  "F30": {
+   "name": "SignedAtProvince",
+   "kind": "entry",
+   "label": "",
+   "desc": "Agreement signed: province",
+   "save": true
+  },
+  "F32": {
+   "name": "Member1Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Signer 1 (trustee/signer being removed) signature"
+  },
+  "F33": {
+   "name": "Member1SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Signer 1 date"
+  },
+  "F35": {
+   "name": "Member2Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Signer 2 (trustee/signer being removed) signature"
+  },
+  "F36": {
+   "name": "Member2SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Signer 2 date"
+  },
+  "F38": {
+   "name": "Member3Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Signer 3 (trustee/signer being removed) signature"
+  },
+  "F39": {
+   "name": "Member3SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Signer 3 date"
+  },
+  "F41": {
+   "name": "Member4Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Signer 4 (replacement trustee/signer) signature"
+  },
+  "F42": {
+   "name": "Member4SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Signer 4 date"
+  },
+  "F44": {
+   "name": "Member5Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Signer 5 (replacement trustee/signer) signature"
+  },
+  "F45": {
+   "name": "Member5SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Signer 5 date"
+  },
+  "F47": {
+   "name": "Member6Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Signer 6 (replacement trustee/signer) signature"
+  },
+  "F48": {
+   "name": "Member6SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Signer 6 date"
+  },
+  "F49": {
+   "name": "REQUESTUSER",
+   "kind": "db",
+   "label": "Authorizing Staff Member",
+   "desc": "Authorizing staff member"
+  },
+  "F50": {
+   "name": "PRIMARY_SIGN_DATE",
+   "kind": "db",
+   "label": "Date",
+   "desc": "Staff date"
+  }
+ },
+ "drop": [
+  "B1",
+  "B2",
+  "B3",
+  "B4",
+  "F13",
+  "F14",
+  "F15",
+  "F16",
+  "F31",
+  "F34",
+  "F37",
+  "F40",
+  "F43",
+  "F46",
+  "F7"
+ ],
+ "skip": {},
+ "add": [
+  {
+   "page": 0,
+   "rect": [
+    72,
+    218,
+    537,
+    231
+   ],
+   "name": "PRIMARY_MAIL_FULL_LINE",
+   "label": "Address",
+   "desc": "Address of the account held in trust",
+   "type": "text",
+   "kind": "db"
+  },
+  {
+   "page": 0,
+   "rect": [
+    72,
+    245,
+    537,
+    258
+   ],
+   "name": "AddressLine2",
+   "label": "",
+   "desc": "Address, second line",
+   "type": "text",
+   "kind": "entry"
+  },
+  {
+   "page": 1,
+   "rect": [
+    90,
+    408,
+    243,
+    437
+   ],
+   "name": "Member1Name",
+   "label": "Trustee/Signer being removed",
+   "desc": "Signer 1 name",
+   "type": "text",
+   "kind": "special"
+  },
+  {
+   "page": 1,
+   "rect": [
+    90,
+    451,
+    243,
+    480
+   ],
+   "name": "Member2Name",
+   "label": "Trustee/Signer being removed",
+   "desc": "Signer 2 name",
+   "type": "text",
+   "kind": "special"
+  },
+  {
+   "page": 1,
+   "rect": [
+    90,
+    495,
+    243,
+    524
+   ],
+   "name": "Member3Name",
+   "label": "Trustee/Signer being removed",
+   "desc": "Signer 3 name",
+   "type": "text",
+   "kind": "special"
+  },
+  {
+   "page": 1,
+   "rect": [
+    90,
+    539,
+    243,
+    568
+   ],
+   "name": "Member4Name",
+   "label": "Replacement Trustee/Signer",
+   "desc": "Signer 4 name",
+   "type": "text",
+   "kind": "special"
+  },
+  {
+   "page": 1,
+   "rect": [
+    90,
+    582,
+    243,
+    611
+   ],
+   "name": "Member5Name",
+   "label": "Replacement Trustee/Signer",
+   "desc": "Signer 5 name",
+   "type": "text",
+   "kind": "special"
+  },
+  {
+   "page": 1,
+   "rect": [
+    90,
+    626,
+    243,
+    655
+   ],
+   "name": "Member6Name",
+   "label": "Replacement Trustee/Signer",
+   "desc": "Signer 6 name",
+   "type": "text",
+   "kind": "special"
+  }
+ ],
+ "notes": [
+  "The address was four short fields across two printed lines (care-of and address-line merge tags); now one field per line.",
+  "The six signers' name fields were signature-type fields; replaced by text fields on the same lines (Member1-3: trustees being removed, Member4-6: replacements).",
+  "At least one trustee is removed or added: Remove/AddTrustee1Name, one or the other, is required; each table row is all or nothing.",
+  "A text field sitting in the Add column's heading was taken off."
+ ],
+ "as_is": true
+}

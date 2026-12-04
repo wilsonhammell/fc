@@ -1,0 +1,290 @@
+{
+ "items": {
+  "F1": {
+   "name": "PRIMARY_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "",
+   "desc": "Name of the property management company"
+  },
+  "F2": {
+   "name": "Enterprise1Name",
+   "kind": "entry",
+   "label": "",
+   "desc": "Enterprise/account managed 1: condo corporation",
+   "save": true
+  },
+  "F3": {
+   "name": "Enterprise1Account",
+   "kind": "entry",
+   "label": "",
+   "desc": "Enterprise/account managed 1: member/account number",
+   "save": true
+  },
+  "F4": {
+   "name": "Enterprise2Name",
+   "kind": "entry",
+   "label": "",
+   "desc": "Enterprise/account managed 2: condo corporation",
+   "custom": "Row Enterprise2: all or nothing - required when any of Enterprise2Name, Enterprise2Account is filled in"
+  },
+  "F5": {
+   "name": "Enterprise2Account",
+   "kind": "entry",
+   "label": "",
+   "desc": "Enterprise/account managed 2: member/account number",
+   "custom": "Row Enterprise2: all or nothing - required when any of Enterprise2Name, Enterprise2Account is filled in"
+  },
+  "F6": {
+   "name": "Enterprise3Name",
+   "kind": "entry",
+   "label": "",
+   "desc": "Enterprise/account managed 3: condo corporation",
+   "custom": "Row Enterprise3: all or nothing - required when any of Enterprise3Name, Enterprise3Account is filled in"
+  },
+  "F7": {
+   "name": "Enterprise3Account",
+   "kind": "entry",
+   "label": "",
+   "desc": "Enterprise/account managed 3: member/account number",
+   "custom": "Row Enterprise3: all or nothing - required when any of Enterprise3Name, Enterprise3Account is filled in"
+  },
+  "F8": {
+   "name": "Enterprise4Name",
+   "kind": "entry",
+   "label": "",
+   "desc": "Enterprise/account managed 4: condo corporation",
+   "custom": "Row Enterprise4: all or nothing - required when any of Enterprise4Name, Enterprise4Account is filled in"
+  },
+  "F9": {
+   "name": "Enterprise4Account",
+   "kind": "entry",
+   "label": "",
+   "desc": "Enterprise/account managed 4: member/account number",
+   "custom": "Row Enterprise4: all or nothing - required when any of Enterprise4Name, Enterprise4Account is filled in"
+  },
+  "F10": {
+   "name": "SigningAuthority1Name",
+   "kind": "entry",
+   "label": "",
+   "desc": "Signing authority 1: name",
+   "save": true
+  },
+  "F11": {
+   "name": "SigningAuthority1Position",
+   "kind": "entry",
+   "label": "",
+   "desc": "Signing authority 1: position",
+   "save": true
+  },
+  "F12": {
+   "name": "SigningAuthority1Conditions",
+   "kind": "entry",
+   "label": "",
+   "desc": "Signing authority 1: specific conditions",
+   "custom": "Row SigningAuthority1: all or nothing - required when any of SigningAuthority1Name, SigningAuthority1Position, SigningAuthority1Conditions is filled in"
+  },
+  "F13": {
+   "name": "SigningAuthority2Name",
+   "kind": "entry",
+   "label": "",
+   "desc": "Signing authority 2: name",
+   "custom": "Row SigningAuthority2: all or nothing - required when any of SigningAuthority2Name, SigningAuthority2Position, SigningAuthority2Conditions is filled in"
+  },
+  "F14": {
+   "name": "SigningAuthority2Position",
+   "kind": "entry",
+   "label": "",
+   "desc": "Signing authority 2: position",
+   "custom": "Row SigningAuthority2: all or nothing - required when any of SigningAuthority2Name, SigningAuthority2Position, SigningAuthority2Conditions is filled in"
+  },
+  "F15": {
+   "name": "SigningAuthority2Conditions",
+   "kind": "entry",
+   "label": "",
+   "desc": "Signing authority 2: specific conditions",
+   "custom": "Row SigningAuthority2: all or nothing - required when any of SigningAuthority2Name, SigningAuthority2Position, SigningAuthority2Conditions is filled in"
+  },
+  "F16": {
+   "name": "SigningAuthority3Name",
+   "kind": "entry",
+   "label": "",
+   "desc": "Signing authority 3: name",
+   "custom": "Row SigningAuthority3: all or nothing - required when any of SigningAuthority3Name, SigningAuthority3Position, SigningAuthority3Conditions is filled in"
+  },
+  "F17": {
+   "name": "SigningAuthority3Position",
+   "kind": "entry",
+   "label": "",
+   "desc": "Signing authority 3: position",
+   "custom": "Row SigningAuthority3: all or nothing - required when any of SigningAuthority3Name, SigningAuthority3Position, SigningAuthority3Conditions is filled in"
+  },
+  "F18": {
+   "name": "SigningAuthority3Conditions",
+   "kind": "entry",
+   "label": "",
+   "desc": "Signing authority 3: specific conditions",
+   "custom": "Row SigningAuthority3: all or nothing - required when any of SigningAuthority3Name, SigningAuthority3Position, SigningAuthority3Conditions is filled in"
+  },
+  "F19": {
+   "name": "SigningAuthority4Name",
+   "kind": "entry",
+   "label": "",
+   "desc": "Signing authority 4: name",
+   "custom": "Row SigningAuthority4: all or nothing - required when any of SigningAuthority4Name, SigningAuthority4Position, SigningAuthority4Conditions is filled in"
+  },
+  "F20": {
+   "name": "SigningAuthority4Position",
+   "kind": "entry",
+   "label": "",
+   "desc": "Signing authority 4: position",
+   "custom": "Row SigningAuthority4: all or nothing - required when any of SigningAuthority4Name, SigningAuthority4Position, SigningAuthority4Conditions is filled in"
+  },
+  "F21": {
+   "name": "SigningAuthority4Conditions",
+   "kind": "entry",
+   "label": "",
+   "desc": "Signing authority 4: specific conditions",
+   "custom": "Row SigningAuthority4: all or nothing - required when any of SigningAuthority4Name, SigningAuthority4Position, SigningAuthority4Conditions is filled in"
+  },
+  "F22": {
+   "name": "AdminAuthority1Name",
+   "kind": "entry",
+   "label": "",
+   "desc": "Administrative authority 1: name",
+   "custom": "Row AdminAuthority1: all or nothing - required when any of AdminAuthority1Name, AdminAuthority1Position, AdminAuthority1Conditions is filled in"
+  },
+  "F23": {
+   "name": "AdminAuthority1Position",
+   "kind": "entry",
+   "label": "",
+   "desc": "Administrative authority 1: position",
+   "custom": "Row AdminAuthority1: all or nothing - required when any of AdminAuthority1Name, AdminAuthority1Position, AdminAuthority1Conditions is filled in"
+  },
+  "F24": {
+   "name": "AdminAuthority1Conditions",
+   "kind": "entry",
+   "label": "",
+   "desc": "Administrative authority 1: specific conditions",
+   "custom": "Row AdminAuthority1: all or nothing - required when any of AdminAuthority1Name, AdminAuthority1Position, AdminAuthority1Conditions is filled in"
+  },
+  "F25": {
+   "name": "AdminAuthority2Name",
+   "kind": "entry",
+   "label": "",
+   "desc": "Administrative authority 2: name",
+   "custom": "Row AdminAuthority2: all or nothing - required when any of AdminAuthority2Name, AdminAuthority2Position, AdminAuthority2Conditions is filled in"
+  },
+  "F26": {
+   "name": "AdminAuthority2Position",
+   "kind": "entry",
+   "label": "",
+   "desc": "Administrative authority 2: position",
+   "custom": "Row AdminAuthority2: all or nothing - required when any of AdminAuthority2Name, AdminAuthority2Position, AdminAuthority2Conditions is filled in"
+  },
+  "F27": {
+   "name": "AdminAuthority2Conditions",
+   "kind": "entry",
+   "label": "",
+   "desc": "Administrative authority 2: specific conditions",
+   "custom": "Row AdminAuthority2: all or nothing - required when any of AdminAuthority2Name, AdminAuthority2Position, AdminAuthority2Conditions is filled in"
+  },
+  "F28": {
+   "name": "AdminAuthority3Name",
+   "kind": "entry",
+   "label": "",
+   "desc": "Administrative authority 3: name",
+   "custom": "Row AdminAuthority3: all or nothing - required when any of AdminAuthority3Name, AdminAuthority3Position, AdminAuthority3Conditions is filled in"
+  },
+  "F29": {
+   "name": "AdminAuthority3Position",
+   "kind": "entry",
+   "label": "",
+   "desc": "Administrative authority 3: position",
+   "custom": "Row AdminAuthority3: all or nothing - required when any of AdminAuthority3Name, AdminAuthority3Position, AdminAuthority3Conditions is filled in"
+  },
+  "F30": {
+   "name": "AdminAuthority3Conditions",
+   "kind": "entry",
+   "label": "",
+   "desc": "Administrative authority 3: specific conditions",
+   "custom": "Row AdminAuthority3: all or nothing - required when any of AdminAuthority3Name, AdminAuthority3Position, AdminAuthority3Conditions is filled in"
+  },
+  "F31": {
+   "name": "AdminAuthority4Name",
+   "kind": "entry",
+   "label": "It’s the responsibility of the Property Management",
+   "desc": "Administrative authority 4: name",
+   "custom": "Row AdminAuthority4: all or nothing - required when any of AdminAuthority4Name, AdminAuthority4Position, AdminAuthority4Conditions is filled in"
+  },
+  "F32": {
+   "name": "AdminAuthority4Position",
+   "kind": "entry",
+   "label": "Management Company to inform Libro",
+   "desc": "Administrative authority 4: position",
+   "custom": "Row AdminAuthority4: all or nothing - required when any of AdminAuthority4Name, AdminAuthority4Position, AdminAuthority4Conditions is filled in"
+  },
+  "F33": {
+   "name": "AdminAuthority4Conditions",
+   "kind": "entry",
+   "label": "Libro as the above authorities",
+   "desc": "Administrative authority 4: specific conditions",
+   "custom": "Row AdminAuthority4: all or nothing - required when any of AdminAuthority4Name, AdminAuthority4Position, AdminAuthority4Conditions is filled in"
+  },
+  "F34": {
+   "name": "Member1Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "Signer 1 name"
+  },
+  "F35": {
+   "name": "Member1Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Signer 1 signature"
+  },
+  "F36": {
+   "name": "Member1SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Signer 1 date"
+  },
+  "F37": {
+   "name": "Member2Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "Signer 2 name"
+  },
+  "F38": {
+   "name": "Member2Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Signer 2 signature"
+  },
+  "F39": {
+   "name": "Member2SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Signer 2 date"
+  },
+  "F40": {
+   "name": "REQUESTUSER",
+   "kind": "db",
+   "label": "Authorizing Staff Member",
+   "desc": "Authorizing staff member"
+  },
+  "F41": {
+   "name": "PRIMARY_SIGN_DATE",
+   "kind": "db",
+   "label": "Date",
+   "desc": "Staff date"
+  }
+ },
+ "drop": [
+  "B1",
+  "B2"
+ ],
+ "skip": {},
+ "add": [],
+ "notes": [],
+ "as_is": true
+}

@@ -1,0 +1,243 @@
+{
+ "items": {
+  "F1": {
+   "name": "LeaseDate",
+   "kind": "entry",
+   "label": "",
+   "desc": "Date of the lease",
+   "save": true
+  },
+  "F2": {
+   "name": "PRIMARY_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "",
+   "desc": "Renter name"
+  },
+  "F3": {
+   "name": "Lessee2Name",
+   "kind": "entry",
+   "label": "",
+   "desc": "Second renter name (if any)"
+  },
+  "F4": {
+   "name": "SDBAccountNumber",
+   "kind": "entry",
+   "label": "",
+   "desc": "Account number",
+   "save": true
+  },
+  "F5": {
+   "name": "BoxNumber",
+   "kind": "entry",
+   "label": "",
+   "desc": "Safe deposit box number",
+   "save": true
+  },
+  "F6": {
+   "name": "KeyNumber",
+   "kind": "entry",
+   "label": "",
+   "desc": "Key number",
+   "save": true
+  },
+  "F7": {
+   "name": "Member1Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "Signer 1 name"
+  },
+  "F8": {
+   "name": "Member1Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Signer 1 signature"
+  },
+  "F9": {
+   "name": "Member2Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "Signer 2 name"
+  },
+  "F10": {
+   "name": "Member2Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Signer 2 signature"
+  },
+  "F11": {
+   "name": "REQUESTUSER",
+   "kind": "db",
+   "label": "Authorizing Staff Member",
+   "desc": "Authorizing staff member"
+  },
+  "F12": {
+   "name": "JointTenantsToSign",
+   "kind": "entry",
+   "label": "",
+   "desc": "Joint tenants: how many renters may exercise the rights",
+   "custom": "Required when Tenancy is JointTenant"
+  },
+  "F13": {
+   "name": "TenantsInCommonToSign",
+   "kind": "entry",
+   "label": "",
+   "desc": "Tenants in common: how many renters may exercise the rights",
+   "custom": "Required when Tenancy is TenantInCommon"
+  },
+  "F14": {
+   "name": "Member1SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Signer 1 date"
+  },
+  "F15": {
+   "name": "Member2SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Signer 2 date"
+  },
+  "F16": {
+   "name": "PRIMARY_SIGN_DATE",
+   "kind": "db",
+   "label": "Date",
+   "desc": "Staff date"
+  },
+  "F17": {
+   "name": "Tenancy",
+   "kind": "entry",
+   "label": "Joint Tenants: Rights may be exercised by any",
+   "desc": "Joint tenants: rights may be exercised by any ___ of the renters",
+   "type": "checkbox",
+   "option": "JointTenant",
+   "save": true
+  },
+  "F18": {
+   "name": "Tenancy",
+   "kind": "entry",
+   "label": "Tenants in Common: Rights may be exercised by any",
+   "desc": "Tenants in common: rights may be exercised by any ___ of the renters",
+   "type": "checkbox",
+   "option": "TenantInCommon",
+   "save": true
+  },
+  "F19": {
+   "name": "CorporationName",
+   "kind": "entry",
+   "label": "Corporation Name and Business Name",
+   "desc": "Corporations: corporation name and business name"
+  },
+  "F20": {
+   "name": "OFFICER1_NAME",
+   "kind": "db",
+   "label": "Name",
+   "desc": "Corporations: officer 1 name",
+   "custom": "Required when CorporationName is filled in"
+  },
+  "F21": {
+   "name": "Officer1Signature",
+   "kind": "entry",
+   "label": "Authorized Signature",
+   "desc": "Corporations: officer 1 signature"
+  },
+  "F22": {
+   "name": "Officer1SignDate",
+   "kind": "entry",
+   "label": "Date",
+   "desc": "Corporations: officer 1 date",
+   "custom": "Required when CorporationName is filled in"
+  },
+  "F23": {
+   "name": "OFFICER2_NAME",
+   "kind": "db",
+   "label": "Name",
+   "desc": "Corporations: officer 2 name"
+  },
+  "F24": {
+   "name": "Officer2Signature",
+   "kind": "entry",
+   "label": "Authorized Signature",
+   "desc": "Corporations: officer 2 signature"
+  },
+  "F25": {
+   "name": "Officer2SignDate",
+   "kind": "entry",
+   "label": "Date",
+   "desc": "Corporations: officer 2 date"
+  },
+  "F26": {
+   "name": "REQUESTUSER",
+   "kind": "db",
+   "label": "Authorizing Staff Member",
+   "desc": "Corporations: authorizing staff member (same staff member)"
+  },
+  "F27": {
+   "name": "PRIMARY_SIGN_DATE",
+   "kind": "db",
+   "label": "Date",
+   "desc": "Corporations: staff date"
+  },
+  "F28": {
+   "name": "Surrender1Name",
+   "kind": "entry",
+   "label": "Name",
+   "desc": "Surrender: signer 1 name",
+   "custom": "Required when any Surrender field is filled in"
+  },
+  "F29": {
+   "name": "Surrender1Signature",
+   "kind": "entry",
+   "label": "Authorized Signature",
+   "desc": "Surrender: signer 1 signature"
+  },
+  "F30": {
+   "name": "Surrender1SignDate",
+   "kind": "entry",
+   "label": "Date",
+   "desc": "Surrender: signer 1 date",
+   "custom": "Required when any Surrender field is filled in"
+  },
+  "F31": {
+   "name": "Surrender2Name",
+   "kind": "entry",
+   "label": "Name",
+   "desc": "Surrender: signer 2 name"
+  },
+  "F32": {
+   "name": "Surrender2Signature",
+   "kind": "entry",
+   "label": "Authorized Signature",
+   "desc": "Surrender: signer 2 signature"
+  },
+  "F33": {
+   "name": "Surrender2SignDate",
+   "kind": "entry",
+   "label": "Date",
+   "desc": "Surrender: signer 2 date"
+  },
+  "F34": {
+   "name": "SurrenderStaff",
+   "kind": "entry",
+   "label": "Authorizing Staff Member",
+   "desc": "Surrender: authorizing staff member",
+   "custom": "Required when any Surrender field is filled in"
+  },
+  "F35": {
+   "name": "SurrenderStaffDate",
+   "kind": "entry",
+   "label": "Date",
+   "desc": "Surrender: staff date",
+   "custom": "Required when any Surrender field is filled in"
+  }
+ },
+ "drop": [
+  "B1",
+  "B2"
+ ],
+ "skip": {},
+ "add": [],
+ "notes": [
+  "The Corporations block signs for a corporate renter: its signers are the officers (OFFICER1/2_NAME, as on Consolidated Designated Trust), not the individual renters.",
+  "The Surrender block is filled in later, when the box is given up: its fields are their own (Surrender*), required only once it is started."
+ ],
+ "as_is": true
+}

@@ -1,0 +1,336 @@
+{
+ "items": {
+  "F1": {
+   "name": "DMD_ACCOUNT_NUMBER",
+   "kind": "db",
+   "label": "Account Number:",
+   "desc": "Account number"
+  },
+  "F2": {
+   "name": "PRIMARY_FULL_LEGAL_NAME",
+   "kind": "db",
+   "label": "",
+   "desc": "Name of the registrant (travel agent / wholesaler)"
+  },
+  "F3": {
+   "name": "PRIMARY_MAIL_FULL_LINE",
+   "kind": "db",
+   "label": "Address:",
+   "desc": "Registrant's address"
+  },
+  "F4": {
+   "name": "PRIMARY_WORK_PHONE",
+   "kind": "db",
+   "label": "Phone:",
+   "desc": "Registrant's phone"
+  },
+  "F5": {
+   "name": "PRIMARY_EMAIL",
+   "kind": "db",
+   "label": "Email:",
+   "desc": "Registrant's email"
+  },
+  "F6": {
+   "name": "SigningOfficersAsOfDay",
+   "kind": "entry",
+   "label": "or corporation, Signing Officer(s): As of this date, being t",
+   "desc": "Signing officers as of: day"
+  },
+  "F7": {
+   "name": "SigningOfficer1Name",
+   "kind": "entry",
+   "label": "",
+   "desc": "Signing officer 1: name",
+   "custom": "Row SigningOfficer1: all or nothing - required when any of SigningOfficer1Name, SigningOfficer1Position is filled in"
+  },
+  "F8": {
+   "name": "SigningOfficer2Name",
+   "kind": "entry",
+   "label": "2",
+   "desc": "Signing officer 2: name",
+   "custom": "Row SigningOfficer2: all or nothing - required when any of SigningOfficer2Name, SigningOfficer2Position is filled in"
+  },
+  "F9": {
+   "name": "SigningOfficer1Position",
+   "kind": "entry",
+   "label": "",
+   "desc": "Signing officer 1: position within the registrant",
+   "custom": "Row SigningOfficer1: all or nothing - required when any of SigningOfficer1Name, SigningOfficer1Position is filled in"
+  },
+  "F10": {
+   "name": "SigningOfficer2Position",
+   "kind": "entry",
+   "label": "2",
+   "desc": "Signing officer 2: position within the registrant",
+   "custom": "Row SigningOfficer2: all or nothing - required when any of SigningOfficer2Name, SigningOfficer2Position is filled in"
+  },
+  "F11": {
+   "name": "SigningOfficer3Name",
+   "kind": "entry",
+   "label": "",
+   "desc": "Signing officer 3: name",
+   "custom": "Row SigningOfficer3: all or nothing - required when any of SigningOfficer3Name, SigningOfficer3Position is filled in"
+  },
+  "F12": {
+   "name": "SigningOfficer4Name",
+   "kind": "entry",
+   "label": "4",
+   "desc": "Signing officer 4: name",
+   "custom": "Row SigningOfficer4: all or nothing - required when any of SigningOfficer4Name, SigningOfficer4Position is filled in"
+  },
+  "F13": {
+   "name": "SigningOfficer5Name",
+   "kind": "entry",
+   "label": "",
+   "desc": "Signing officer 5: name",
+   "custom": "Row SigningOfficer5: all or nothing - required when any of SigningOfficer5Name, SigningOfficer5Position is filled in"
+  },
+  "F14": {
+   "name": "SigningOfficer3Position",
+   "kind": "entry",
+   "label": "",
+   "desc": "Signing officer 3: position within the registrant",
+   "custom": "Row SigningOfficer3: all or nothing - required when any of SigningOfficer3Name, SigningOfficer3Position is filled in"
+  },
+  "F15": {
+   "name": "SigningOfficer4Position",
+   "kind": "entry",
+   "label": "4",
+   "desc": "Signing officer 4: position within the registrant",
+   "custom": "Row SigningOfficer4: all or nothing - required when any of SigningOfficer4Name, SigningOfficer4Position is filled in"
+  },
+  "F16": {
+   "name": "SigningOfficer5Position",
+   "kind": "entry",
+   "label": "",
+   "desc": "Signing officer 5: position within the registrant",
+   "custom": "Row SigningOfficer5: all or nothing - required when any of SigningOfficer5Name, SigningOfficer5Position is filled in"
+  },
+  "F17": {
+   "name": "AccountDesignation",
+   "kind": "entry",
+   "label": "Designated as: 1) General Account:",
+   "desc": "Designated as: general account",
+   "type": "checkbox",
+   "option": "General",
+   "save": true
+  },
+  "F18": {
+   "name": "AccountDesignation",
+   "kind": "entry",
+   "label": "1) General Account: or 2) Travel Industry Act Trust Account:",
+   "desc": "Designated as: Travel Industry Act trust account",
+   "type": "checkbox",
+   "option": "TravelTrust",
+   "save": true
+  },
+  "F19": {
+   "name": "AccountCurrency",
+   "kind": "entry",
+   "label": "Cdn Dollar Chequing Account:",
+   "desc": "Cdn dollar chequing account",
+   "type": "checkbox",
+   "option": "CAD",
+   "save": true
+  },
+  "F20": {
+   "name": "AccountCurrency",
+   "kind": "entry",
+   "label": "U.S. Dollar Chequing Account:",
+   "desc": "U.S. dollar chequing account",
+   "type": "checkbox",
+   "option": "USD",
+   "save": true
+  },
+  "F21": {
+   "name": "SigningOfficersAsOfMonth",
+   "kind": "entry",
+   "label": "",
+   "desc": "Signing officers as of: month"
+  },
+  "F22": {
+   "name": "SigningOfficersAsOfYear",
+   "kind": "entry",
+   "label": ",",
+   "desc": "Signing officers as of: year"
+  },
+  "F23": {
+   "name": "SignedDay",
+   "kind": "entry",
+   "label": "This Agreement is being signed on the",
+   "desc": "Agreement signed on: day",
+   "save": true
+  },
+  "F24": {
+   "name": "SignedMonth",
+   "kind": "entry",
+   "label": "day of",
+   "desc": "Agreement signed on: month",
+   "save": true
+  },
+  "F25": {
+   "name": "SignedYear",
+   "kind": "entry",
+   "label": ",",
+   "desc": "Agreement signed on: year",
+   "save": true
+  },
+  "F26": {
+   "name": "SignedAtCity",
+   "kind": "entry",
+   "label": "city/town/village of",
+   "desc": "Signed in the city/town/village of",
+   "save": true
+  },
+  "F27": {
+   "name": "SignedAtProvince",
+   "kind": "entry",
+   "label": ",",
+   "desc": "Signed in the province of",
+   "save": true
+  },
+  "F28": {
+   "name": "Member1Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "Signer 1 name"
+  },
+  "F29": {
+   "name": "Member1Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Signer 1 signature"
+  },
+  "F30": {
+   "name": "Member1SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Signer 1 date"
+  },
+  "F31": {
+   "name": "Member2Name",
+   "kind": "special",
+   "label": "Name",
+   "desc": "Signer 2 name"
+  },
+  "F32": {
+   "name": "Member2Signature",
+   "kind": "special",
+   "label": "Authorized Signature",
+   "desc": "Signer 2 signature"
+  },
+  "F33": {
+   "name": "Member2SignDate",
+   "kind": "special",
+   "label": "Date",
+   "desc": "Signer 2 date"
+  },
+  "F34": {
+   "name": "REQUESTUSER",
+   "kind": "db",
+   "label": "Authorizing Staff Member",
+   "desc": "Authorizing staff member"
+  },
+  "F35": {
+   "name": "PRIMARY_SIGN_DATE",
+   "kind": "db",
+   "label": "Date",
+   "desc": "Staff date"
+  },
+  "F36": {
+   "name": "OFFICER1_NAME",
+   "kind": "db",
+   "label": "Name",
+   "desc": "Partnership/corporation: officer 1 name"
+  },
+  "F37": {
+   "name": "OFFICER2_NAME",
+   "kind": "db",
+   "label": "Name",
+   "desc": "Partnership/corporation: officer 2 name"
+  },
+  "F38": {
+   "name": "OFFICER3_NAME",
+   "kind": "db",
+   "label": "Name",
+   "desc": "Partnership/corporation: officer 3 name"
+  },
+  "F39": {
+   "name": "Officer4Name",
+   "kind": "entry",
+   "label": "Name",
+   "desc": "Partnership/corporation: officer 4 name"
+  },
+  "F40": {
+   "name": "REQUESTUSER",
+   "kind": "db",
+   "label": "Authorizing Staff Member",
+   "desc": "Authorizing staff member (partnership/corporation rows: same staff member)"
+  },
+  "F41": {
+   "name": "Officer1Signature",
+   "kind": "entry",
+   "label": "Authorized Signature",
+   "desc": "Partnership/corporation: officer 1 signature"
+  },
+  "F42": {
+   "name": "Officer2Signature",
+   "kind": "entry",
+   "label": "Authorized Signature",
+   "desc": "Partnership/corporation: officer 2 signature"
+  },
+  "F43": {
+   "name": "Officer3Signature",
+   "kind": "entry",
+   "label": "Authorized Signature",
+   "desc": "Partnership/corporation: officer 3 signature"
+  },
+  "F44": {
+   "name": "Officer4Signature",
+   "kind": "entry",
+   "label": "Authorized Signature",
+   "desc": "Partnership/corporation: officer 4 signature"
+  },
+  "F45": {
+   "name": "Officer1SignDate",
+   "kind": "entry",
+   "label": "Date",
+   "desc": "Partnership/corporation: officer 1 date"
+  },
+  "F46": {
+   "name": "Officer2SignDate",
+   "kind": "entry",
+   "label": "Date",
+   "desc": "Partnership/corporation: officer 2 date"
+  },
+  "F47": {
+   "name": "Officer3SignDate",
+   "kind": "entry",
+   "label": "Date",
+   "desc": "Partnership/corporation: officer 3 date"
+  },
+  "F48": {
+   "name": "Officer4SignDate",
+   "kind": "entry",
+   "label": "Date",
+   "desc": "Partnership/corporation: officer 4 date"
+  },
+  "F49": {
+   "name": "PRIMARY_SIGN_DATE",
+   "kind": "db",
+   "label": "Date",
+   "desc": "Staff date (partnership/corporation rows)"
+  }
+ },
+ "drop": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "skip": {},
+ "add": [],
+ "notes": [
+  "The partnership/corporation signing rows are the registrant's officers (OFFICER1-3_NAME from the DB, Officer4Name typed), as on Consolidated Designated Trust; the individual rows above are Member1/2."
+ ],
+ "as_is": true
+}
