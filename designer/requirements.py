@@ -81,12 +81,17 @@ TALL = 26.0                  # two lines at 10pt and more is a box written in se
 # the Remote eSign one last, since its label and code box run on to its right
 # (SaveButton too: the workbook's Save Only column turns it on, and left off
 #  this list it was dropped without a word - 8 forms of the 2026-12-01 batch)
-BUTTON_ORDER = ["PhoneAuthButton", "DigitalSignatureButton", "PrintButton",
-                "SubmitForProcessingButton", "SaveButton", "RemoteESignButton"]
+# The user's order (2026-12-05): the signing channels together - phone,
+# branch, remote eSign - then save, print, processing. (Forms built before
+# then keep the old order: Save and Print sat between Branch and Remote.)
+BUTTON_ORDER = ["PhoneAuthButton", "DigitalSignatureButton", "RemoteESignButton",
+                "SaveButton", "PrintButton", "SubmitForProcessingButton"]
 BUTTON_W = {"SubmitForProcessingButton": 112}
 BUTTON_LEFT, BUTTON_GAP, BUTTON_TOP, BUTTON_H = 151.0, 5.0, 3.0, 18.0
 SLIVER = 2.5
-ESIGN_RUN = 93 + 86          # eSignLBL and eSign_Code, flush to its right
+# eSignLBL (97 wide, as the designer now draws it) and eSign_Code (86), flush
+# to Remote eSign's right: the buttons after it start past them
+ESIGN_RUN = 97 + 86
 
 
 # the names the business's coded forms give these in their error messages
@@ -316,6 +321,8 @@ def button_rects(buttons, page):
         w = BUTTON_W.get(b, 80)
         out[b] = {"x": x, "y": page.rect.height - top - BUTTON_H, "width": w, "height": BUTTON_H}
         x += w + BUTTON_GAP
+        if b == "RemoteESignButton":
+            x += ESIGN_RUN       # its label and code box, butted against it, come next
     clash = []
     if on:
         if left + width > page.rect.width - 6:
