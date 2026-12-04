@@ -1182,6 +1182,37 @@ def merge_tags_to_fields(rows, taken, notes, added):
     return rows
 
 
+def replace_words(rows, pairs, notes):
+    """Swap whole words wherever they are set, sentences included: a defined
+    term the client renamed (Collabria's "Owner", 2026-12-01). Each word keeps
+    its weight and slant; a word's quotes and punctuation stay round it."""
+    subs = []
+    for pair in pairs:
+        old, _, new = pair.partition("=")
+        if old and new:
+            subs.append((re.compile(r"\b%s\b" % re.escape(old)), new, old))
+    for row in rows:
+        for item in row:
+            if item["what"] != "text":
+                continue
+            text = item["text"]
+            changed = text
+            for rx, new, old in subs:
+                changed = rx.sub(new, changed)
+            if changed == text:
+                continue
+            notes.append(("word_replaced", f"{text[:60]!r} -> {changed[:60]!r}"))
+            if item.get("runs"):
+                runs = []
+                for w, *style in item["runs"]:
+                    for rx, new, old in subs:
+                        w = rx.sub(new, w)
+                    runs.append((w, *style))
+                item["runs"] = runs
+            item["text"] = changed
+    return rows
+
+
 def relabel_rows(rows, table, notes, page_no=0, before=None, declared=False):
     """Swap whole labels for the house wording, the way the restyle does.
 
@@ -1372,6 +1403,8 @@ LIST_MARK = re.compile(r"^(?:\(?[a-zA-Z0-9]{1,3}[.)](?![\w.)])"
 
 GRID_TOL = 2.5
 
+LEFT_BLANK = re.compile(r"intentionally\s+(been\s+)?left\s+blank", re.I)
+
 
 def snap(values, tol):
     """Collapse values that are the same line drawn twice. A form rules a
@@ -1432,6 +1465,33 @@ def rules_of(page, merged=True):
     return (run(hs), run(vs)) if merged else (hs, vs)
 
 
+def frame_parts(page):
+    """The strips of a border drawn round the whole sheet, if the page has one:
+    two uprights nearly the page's height, and whatever thin shapes run along
+    the box they make. The Trust forms (2026-11-27 batch) frame every page.
+    The rebuild sets the page out again on its own margins, so a frame is
+    left behind - carried, its pieces ran across the rows that moved under
+    them."""
+    W, H = page.rect.width, page.rect.height
+    drawn = R.printed(page).get_drawings()
+    ups = [fitz.Rect(d["rect"]) for d in drawn
+           if fitz.Rect(d["rect"]).width <= 3 and fitz.Rect(d["rect"]).height > 0.7 * H]
+    if len(ups) < 2:
+        return []
+    box = fitz.Rect(min(u.x0 for u in ups), min(u.y0 for u in ups),
+                    max(u.x1 for u in ups), max(u.y1 for u in ups))
+    if box.width < 0.85 * W:
+        return []
+    out = []
+    for d in drawn:
+        r = fitz.Rect(d["rect"])
+        upright = r.width <= 3 and r.height > 0.3 * H and (abs(r.x0 - box.x0) <= 3 or abs(r.x1 - box.x1) <= 3)
+        level = r.height <= 3 and r.width > 0.6 * W and (abs(r.y0 - box.y0) <= 3 or abs(r.y1 - box.y1) <= 3)
+        if upright or level:
+            out.append(r)
+    return out
+
+
 def form_grids(page, min_bands=1):
     """The tables the form drew, read from its own lines.
 
@@ -1481,6 +1541,12 @@ def form_grids(page, min_bands=1):
                 continue
         left = min(hs[k][1] for k in band)
         right = max(hs[k][2] for k in band)
+        # a border round the whole sheet is not a table: the Trust forms
+        # (2026-11-27 batch) frame every page, and read as one cell the whole
+        # page was set inside it, its lines running off the edge
+        if (len(edges) == 2 and right - left > 0.85 * page.rect.width
+                and edges[-1] - edges[0] > 0.7 * page.rect.height):
+            continue
         bands = []
         for top, foot in zip(edges, edges[1:]):
             cuts = snap([v[0] for v in (vs[c] for c in crossing)
@@ -3406,6 +3472,7 @@ class KeepShape:
         # height on its second, and came down through a witness's phone
         # number there.
         moved = sorted((m for m in self.moved if m[3] == page.number), key=lambda m: m[0])
+        frame = {tuple(round(v, 1) for v in r) for r in frame_parts(page)}
         if not moved:
             for d in R.printed(page).get_drawings():
                 r = fitz.Rect(d["rect"])
@@ -3477,6 +3544,8 @@ class KeepShape:
         for d in R.printed(page).get_drawings():
             r = fitz.Rect(d["rect"])
             if not d["items"] or any(touches(r, fitz.Rect(z)) for z in skip):
+                continue
+            if tuple(round(v, 1) for v in r) in frame:
                 continue
             if tuple(round(v, 1) for v in r) in SEPARATORS.get(page.number, ()):
                 before = [k for k, o in enumerate(olds) if o <= r.y0]
@@ -4558,6 +4627,14 @@ def main():
     ap.add_argument("--merge-fields", action="store_true",
                     help="take mail-merge tags out of the text and put a text "
                          "box in each one's place")
+    ap.add_argument("--single-space", action="store_true",
+                    help="close up a form set double-spaced: consecutive lines of "
+                         "plain text no more than two lines apart are set one under "
+                         "the other (the client, 2026-12-01, of the Collabria forms)")
+    ap.add_argument("--replace-word", action="append", default=[], metavar="OLD=NEW",
+                    help="swap a whole word everywhere it is set, in sentences too - "
+                         "for a defined term the client asked to rename (Collabria: "
+                         "Owner=Member). Listed in the report and on the proof")
     ap.add_argument("--relabel", action="store_true",
                     help="swap whole standalone labels for the house wording in "
                          "relabel.txt (Witness -> Authorizing Staff Member, ...). "
@@ -4624,6 +4701,11 @@ def main():
             final = fitz.open(args.input)
             final.delete_pages(k, len(theirs_) - 1)
             final.insert_pdf(fitz.open(rest_out), widgets=True)
+            # the issuer's own pages were not rebuilt, but their fields type
+            # at the same size as the rest
+            R.fields_off_auto(final)
+            for p, n in R.fields_at_auto(final):
+                say(f"FIELD_AUTO_LEFT: p{p} {n} still at auto")
             final.save(args.output, garbage=3, deflate=True)
             was = sum(1 for p in whole for _w in p.widgets())
             now = sum(1 for p in fitz.open(args.output) for _w in p.widgets())
@@ -4831,6 +4913,7 @@ def main():
                 sheet.handled.add(image_key(p, info))
                 sheet.image_log["repeated on every sheet"] += 1
     read, seen_title = [], ""
+    last_plain = False
     for page in doc:
         # (a lattice of nothing but fields is their boxes, not a table)
         grids = field_boxes(page, form_grids(page))[0]
@@ -5019,6 +5102,7 @@ def main():
         if started and here["opens"]:
             sheet.new_page()
             last_base = None
+            last_plain = False
             # another document starts here, and it starts with its letterhead
             if not sheet.heads:
                 set_letterhead(page)
@@ -5158,6 +5242,22 @@ def main():
             merge_tags_to_fields(laid, TAKEN, notes, ADDED)
         if table:
             relabel_rows(laid, table, notes, page.number, before, declared_doc[page.number])
+        if args.replace_word:
+            replace_words(laid, args.replace_word, notes)
+        # how far apart this page sets the lines of its sentences: the gap
+        # that --single-space closes, and takes out of the paragraph breaks
+        line_gap = None
+        if args.single_space:
+            said_ = lambda r: sum(len(i["text"]) for i in r if i["what"] == "text") >= 30
+            seen_ = []
+            for a, b in zip(laid, laid[1:]):
+                if said_(a) and said_(b):
+                    ta = [i for i in b if i["what"] == "text"]
+                    seen_.append(min(i.get("first_base", i["base"]) for i in b)
+                                 - min(i["base"] for i in a) - ta[0]["size"])
+            seen_ = sorted(g for g in seen_ if g > 0)
+            if seen_:
+                line_gap = seen_[len(seen_) // 4]
         # every line the form typed for someone to write on, so a rule that
         # goes missing is counted rather than silently lost: the word census
         # cannot see one, because a rule has no words in it
@@ -5246,6 +5346,17 @@ def main():
                     and all(i["rect"].y1 <= page.rect.height * 0.16 for i in row)):
                 n += 1
                 continue                    # the form's own title; the header carries it
+            # "[THE REMAINDER OF THIS PAGE HAS BEEN INTENTIONALLY LEFT BLANK]"
+            # is true of the form's page, not the rebuilt one - Collabria's
+            # was followed on the same sheet by the signing block - and goes
+            # the way the form's page numbers do
+            blank_note = [i for i in texts if LEFT_BLANK.search(i["text"])]
+            if blank_note and len(blank_note) == len(row):
+                notes.append(("left_blank_note_dropped",
+                              f"{blank_note[0]['text'].strip()!r} - the rebuild runs the "
+                              f"form's pages on, so the page it spoke of is not there"))
+                n += 1
+                continue
             feet = page_numbers(row, page)
             if feet:
                 dropped_feet += [i["text"].strip() for i in feet]
@@ -5311,6 +5422,17 @@ def main():
                 top_ = min(i.get("first_base", i["base"]) for i in row)
                 gap = max(0.0, top_ - last_base) - (texts[0]["size"] if texts else 9)
                 want = min(18.0, max(0.0, gap)) * squeeze
+                # a form set double-spaced, closed up: a sentence's line under
+                # a sentence's line loses the page's line spacing - a line
+                # break closes, a paragraph break keeps what it had beyond it.
+                # Sentences only: a short "Per: / Name: / Title:" row keeps its
+                # room (closed up, Collabria's officer rows ran together)
+                # (and a short line after one, with no blank in it, is that
+                #  sentence's last line: "Card;", "Libro");")
+                if (args.single_space and line_gap is not None and last_plain and texts
+                        and (sum(len(i["text"]) for i in texts) >= 30 or not has_field)):
+                    want = (0.0 if gap <= line_gap * 1.3
+                            else min(18.0, max(0.0, gap - line_gap)) * squeeze)
                 # (a row under a table keeps clear of its bottom rule: at the
                 #  form's own 2pt, PAD's "I/We the undersigned ..." sat on it)
                 if after_table:
@@ -5335,6 +5457,9 @@ def main():
             across = None
             after_table = False
             last_base = base
+            # (a sentence, or words with no blank: an address line is one too)
+            last_plain = bool(texts) and (sum(len(i["text"]) for i in texts) >= 30
+                                          or not has_field)
             if texts:
                 ended_with = texts[-1]["text"]
 
@@ -5583,6 +5708,7 @@ def main():
                 close_signing(a)
         marks[len(laid)] = (sheet.doc.page_count - 1, sheet.y)
         last_base = None                    # a new page starts its own run
+        last_plain = False
         # (and the next page of the form, unless it opens a document of its
         #  own, carries on from the last words of this one)
         across = ended_with if not closes else None
@@ -5780,6 +5906,14 @@ def main():
     # R.list_all_fields - a page copy once emptied the list)
     for detail in R.radios_to_checkboxes(out):
         notes.append(("radio_to_checkbox", detail))
+    size, sized = R.fields_off_auto(out, args.size)
+    if sized:
+        notes.append(("field_size_set", f"{sized} text field(s) at auto set to {size:g}pt, "
+                                        f"the form's own text size"))
+    left = R.fields_at_auto(out)
+    if left:
+        signing_issues.append(("FIELD_AUTO_LEFT", f"{len(left)} text field(s) still at auto: "
+                                                  + ", ".join(f"p{p} {n}" for p, n in left[:6])))
     unlisted = R.list_all_fields(out)
     if unlisted:
         signing_issues.append(("FIELDS_UNLISTED", f"{unlisted} field(s) were missing from the "

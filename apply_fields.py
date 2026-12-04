@@ -333,11 +333,33 @@ def merge_repeats(path):
     # have their parent, and wrapping them in another broke the group)
     repeated = {n: xs for n, xs in groups.items() if len(xs) > 1
                 and not any(doc.xref_get_key(x, "Parent")[0] == "xref" for x in xs)}
-    if not repeated:
+    # a name the form already holds as a field over its widget(s), placed
+    # again by a mapping's "add": the new widget joins that field. Left a
+    # field of its own, the designer's export refused it ("a field already
+    # exists with the specified name") and the copy was lost (2026-12-04:
+    # TFSA Designation's staff date, RRIF Payment's member number)
+    adopt = {}
+    for n, xs in groups.items():
+        par = [x for x in xs if doc.xref_get_key(x, "Parent")[0] == "xref"]
+        bare = [x for x in xs if x not in par]
+        if par and bare:
+            px = int(doc.xref_get_key(par[0], "Parent")[1].split()[0])
+            if doc.xref_get_key(px, "T")[0] == "string" and doc.xref_get_key(px, "Parent")[0] == "null":
+                adopt[px] = bare
+    if not repeated and not adopt:
         return 0
     fields_ref = doc.xref_get_key(cat, "AcroForm/Fields")
     held = doc.xref_object(int(fields_ref[1].split()[0])) if fields_ref[0] == "xref" else fields_ref[1]
     refs = [int(x) for x in re.findall(r"(\d+) 0 R", held)]
+    for px, bare in adopt.items():
+        kids = re.findall(r"(\d+) 0 R", doc.xref_get_key(px, "Kids")[1])
+        doc.xref_set_key(px, "Kids", "[" + " ".join(f"{k} 0 R" for k in kids + [str(x) for x in bare]) + "]")
+        for x in bare:
+            kept = [ln for ln in doc.xref_object(x).splitlines()
+                    if not re.match(r"\s*/(T|FT|DA|Ff|V|Parent|MaxLen)\b", ln)]
+            doc.update_object(x, "\n".join(kept))
+            doc.xref_set_key(x, "Parent", f"{px} 0 R")
+        refs = [r for r in refs if r not in bare]
     for name, xrefs in repeated.items():
         first = xrefs[0]
         parent = doc.get_new_xref()
@@ -376,7 +398,7 @@ def merge_repeats(path):
     doc.save(path + ".tmp", garbage=3, deflate=True)
     doc.close()
     os.replace(path + ".tmp", path)
-    return len(repeated)
+    return len(repeated) + len(adopt)
 
 
 def hidden(doc, w):
@@ -1064,7 +1086,10 @@ def apply(folder):
 
     for m in extra:
         if not m.get("option"):
-            add_field(doc[m["page"]], m["rect"], m["name"], type_for(m["name"], m.get("type", "text")))
+            # ("choices": a dropdown the form drew with nothing under it -
+            #  Loan Extension 2026-12-04 came back with no fields at all)
+            add_field(doc[m["page"]], m["rect"], m["name"], type_for(m["name"], m.get("type", "text")),
+                      m.get("choices", ()))
 
     # a tick-any group's boxes, named Group.Option, under their group
     nest_dotted(doc)
@@ -1131,6 +1156,28 @@ def apply(folder):
         print(f"   ({len(dropped)} default font(s) no field uses taken off: "
               f"{', '.join(dropped[:4])}{'...' if len(dropped) > 4 else ''})")
     add_default_fonts(doc)
+    # A field list a designer pass attached (form.fields.json on the
+    # catalog's /AF) names the fields as they were then, and the designer
+    # reads it in place of the fields themselves: eight forms of the
+    # 2026-12-01 batch came back with their old names. The names are the
+    # fields' now, so it goes.
+    # (on /AF, and under the designer's own catalog key, which it reads first)
+    if any(doc.xref_get_key(doc.pdf_catalog(), k)[0] != "null" for k in ("AF", "PdfRequirementDesigner")):
+        for k in ("AF", "PdfRequirementDesigner"):
+            doc.xref_set_key(doc.pdf_catalog(), k, "null")
+        print("   (an attached field list from an earlier designer pass taken off)")
+    # and that pass's document scripts. The designer writes its own on
+    # export; a business's copy of Safe Deposit Box Content List (2026-12-04)
+    # kept the names (Helper_Functions, Main) with strings for the scripts,
+    # and the designer's reader stopped on them
+    cat = doc.pdf_catalog()
+    names = doc.xref_get_key(cat, "Names")
+    if doc.xref_get_key(cat, "Names/JavaScript")[0] != "null":
+        if names[0] == "xref":
+            doc.xref_set_key(int(names[1].split()[0]), "JavaScript", "null")
+        else:
+            doc.xref_set_key(cat, "Names", "null")
+        print("   (document scripts from an earlier designer pass taken off)")
     out_pdf = os.path.join(folder, f"{stem}.pdf")
     doc.save(out_pdf, garbage=3, deflate=True)
     doc.close()

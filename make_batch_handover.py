@@ -21,9 +21,11 @@ README = """Libro forms - {batch} batch
 {rule}
 
 {count} forms the business cleaned itself, as given in "{batch} batch". Nothing
-on their pages was moved or restyled: every page prints exactly as given
-(checked pixel for pixel), and every field the business drew is where and as
-big as they drew it. They were only named and coded:
+on their pages was restyled, and every field the business drew is where they
+drew it. The one change to the printing is the client's rule for signing
+blocks (2026-11-27): rows set so close a field touched the captions above it
+are spread apart into the paper the block already had - listed in
+decisions.txt. Otherwise they were only named and coded:
 
 {specifics}  - load and save validation, formats, character limits;
   - the designer's buttons, Config and requirements, from the Combined Form
@@ -48,6 +50,18 @@ field the designer handles; entry = typed in by the member or staff.
 
 # what was done to each batch's forms beyond the common steps
 SPECIFICS = {
+    "2026-12-01": """\
+  - every field named by the same rules as the main handover. Forms already
+    named in an earlier round take the names, validation and rules settled
+    there; the rest (the Trust and Lottery Trust forms, Collabria, Donation,
+    Enterprise Authority, Limited POA, AFT USD) by reading each page;
+  - a field placed on each printed blank and table cell that had none, and
+    the tick boxes made pick-one groups where the form says pick one;
+  - field names checked against the newest DB list (dbFields.json,
+    2026-12-01), the one the designer was run with;
+  - a field list left attached by an earlier designer pass was taken off
+    the forms that had one, so the designer read the fields as now named;
+""",
     "2026-10-22": """\
   - every field named by the same rules as the main handover. Where the main
     handover has the same form, each field takes the name, validation and
@@ -159,8 +173,15 @@ def main():
             lines = list(mp.get("notes", [])) + list(m["notes"])
             lines += [f"no field on a blank at page {ctx[k]['page'] + 1}: {why}" for k, why in mp.get("skip", {}).items()
                       if k in ctx]
-            lines += [f"taken off: {ctx[k]['existing']!r} at page {ctx[k]['page'] + 1}, "
-                      f"{[round(v) for v in ctx[k]['rect']]}" for k in mp.get("drop", []) if k in ctx]
+            lines += [(f"taken off: {ctx[k]['existing']!r} at page {ctx[k]['page'] + 1}, "
+                       if ctx[k].get("existing") else
+                       f"no field put on what read as a blank at page {ctx[k]['page'] + 1} (not one), ")
+                      + f"{[round(v) for v in ctx[k]['rect']]}" for k in mp.get("drop", []) if k in ctx]
+            changed = os.path.join(naming, m["folder"], "changed after the restyle.json")
+            if os.path.exists(changed):
+                lines += json.load(open(changed, encoding="utf-8"))
+            if not m["config"].get("formId"):
+                lines.append("no Form ID: the workbook's TAG ELEMENT (Form ID in FileOptics) is blank for this form")
             if lines:
                 fh.write(f"{m['production name']}\n" + "".join(f"  - {s}\n" for s in lines) + "\n")
 

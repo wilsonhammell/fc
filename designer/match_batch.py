@@ -57,13 +57,18 @@ def main():
                     "Investment Shares - Class I Buyer Request"),
                    # ("Class l" with a lower-case L in the file name)
                    ("Investment Shares - Class l TFSA Application",
-                    "Investment Shares - Class I Share TFSA Application")):
+                    "Investment Shares - Class I Share TFSA Application"),
+                   # (Owner -> Member: the 2026-12-04 file is renamed, its
+                   #  workbook row is not yet)
+                   ("Membership Closure Form", "Ownership Closure Form")):
         known.setdefault(norm(f), [row])
     out = []
     for f in sorted(os.listdir(batch)):
         if not f.lower().endswith(".pdf"):
             continue
-        folder = f[:-4]
+        # (Windows will not keep a folder name ending in a space: "Breach
+        #  Letter .pdf" is named in "Breach Letter")
+        folder = f[:-4].rstrip(" .")
         root = next((r for r in roots if os.path.isfile(os.path.join(HERE, r, folder, f"{folder}.pdf"))), None)
         stem = folder
         if (CONFIRMED, norm(stem)) not in rows and len(known.get(norm(stem), [])) == 1:

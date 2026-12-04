@@ -79,8 +79,10 @@ TALL = 26.0                  # two lines at 10pt and more is a box written in se
 
 # the buttons, left to right, where the business's coded forms put them:
 # the Remote eSign one last, since its label and code box run on to its right
+# (SaveButton too: the workbook's Save Only column turns it on, and left off
+#  this list it was dropped without a word - 8 forms of the 2026-12-01 batch)
 BUTTON_ORDER = ["PhoneAuthButton", "DigitalSignatureButton", "PrintButton",
-                "SubmitForProcessingButton", "RemoteESignButton"]
+                "SubmitForProcessingButton", "SaveButton", "RemoteESignButton"]
 BUTTON_W = {"SubmitForProcessingButton": 112}
 BUTTON_LEFT, BUTTON_GAP, BUTTON_TOP, BUTTON_H = 151.0, 5.0, 3.0, 18.0
 SLIVER = 2.5
@@ -268,11 +270,11 @@ def button_rects(buttons, page):
     things = [(fitz.Rect(b[:4]), f"the words {b[4]!r}") for b in page.get_text("words")]
     things += [(r, "an image") for d in page.get_images(full=True) for r in page.get_image_rects(d[0])]
 
-    def in_the_way(left):
+    def in_the_way(left, top=BUTTON_TOP):
         # a word's box carries its font's line height above the ink, and an
         # image's box its margins: one that reaches only a sliver into the
         # strip (RRIF Application's legal-size logo and title) is not in the way
-        strip = fitz.Rect(left, BUTTON_TOP, left + width, BUTTON_TOP + BUTTON_H)
+        strip = fitz.Rect(left, top, left + width, top + BUTTON_H)
         return [(r, what) for r, what in things
                 if r.intersects(strip) and min(r.y1, strip.y1) - max(r.y0, strip.y0) > SLIVER]
 
@@ -282,16 +284,43 @@ def button_rects(buttons, page):
     left = BUTTON_LEFT
     while on and in_the_way(left) and left + width <= page.rect.width - 6:
         left = max(r.x1 for r, _ in in_the_way(left)) + BUTTON_GAP
+    # Four buttons and the Remote eSign label and code box (Save Only turns
+    # the fourth on) do not fit from the business's spot: the run slides left
+    # to end at the margin, and up off the top of the logo it then passes over
+    top = BUTTON_TOP
+    if on and left + width > page.rect.width - 6:
+        left = max(6.0, page.rect.width - 6 - width)
+        top = 0.5
+    # Still over something (Night Deposit 2026-12-04: logo left, a 14pt title
+    # right, no room between for the 429pt run): up against the page's top
+    # edge, clear of the pictures, where a word's box reaches in only with the
+    # leading above its letters (its top quarter - the title's ink starts 5pt
+    # into its 20pt box)
+    def inked(l, t):
+        strip = fitz.Rect(l, t, l + width, t + BUTTON_H)
+        out = []
+        for r, what in things:
+            ink = fitz.Rect(r.x0, r.y0 + 0.25 * r.height, r.x1, r.y1) if what.startswith("the words") else r
+            if ink.intersects(strip) and min(ink.y1, strip.y1) - max(ink.y0, strip.y0) > SLIVER:
+                out.append((r, what))
+        return out
+
+    if on and in_the_way(left, top):
+        pics = [r for r, what in things if what == "an image"]
+        for l in sorted({6.0, BUTTON_LEFT} | {r.x1 + BUTTON_GAP for r in pics}):
+            if l + width <= page.rect.width - 6 and not inked(l, 0.0):
+                left, top = l, 0.0
+                break
     out, x = {}, left
     for b in on:
         w = BUTTON_W.get(b, 80)
-        out[b] = {"x": x, "y": page.rect.height - BUTTON_TOP - BUTTON_H, "width": w, "height": BUTTON_H}
+        out[b] = {"x": x, "y": page.rect.height - top - BUTTON_H, "width": w, "height": BUTTON_H}
         x += w + BUTTON_GAP
     clash = []
     if on:
         if left + width > page.rect.width - 6:
             clash.append(f"the buttons run to x={left + width:.0f}, past the page edge")
-        for r, what in in_the_way(left):
+        for r, what in (inked(left, top) if top == 0.0 else in_the_way(left, top)):
             clash.append(f"over {what} at {r.x0:.0f},{r.y0:.0f}")
     return out, clash
 

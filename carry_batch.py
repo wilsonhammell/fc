@@ -36,7 +36,11 @@ REVIEWED = {"Guaranteed Investment Certificate": "Guaranteed Investment Certific
             # one reviewed file served all three on the main set
             "Hypothecation Agreement - Bonds": "Hypothecation Agreement",
             "Hypothecation Agreement - Mutual Funds": "Hypothecation Agreement",
-            "Hypothecation Agreement - Stocks": "Hypothecation Agreement"}
+            "Hypothecation Agreement - Stocks": "Hypothecation Agreement",
+            "Direction of Hatching Egg & Chicken Quota": "Direction of Hatching Egg & Chick Quota"}
+# the batches' own reviewed naming, newest first, after the main set
+BATCHES = ["field naming 2026-12-01", "field naming 2026-11-01", "field naming 10-28", "field naming 10-23 Just reqs",
+           "field naming 2026-10-22"]
 KEEP = ("name", "kind", "label", "desc", "save", "custom", "save_on", "option", "format",
         "facing", "editable", "load", "note", "maxlen", "type")
 
@@ -53,9 +57,12 @@ def near(a, b):
 def reviewed(form):
     """(context, mapping) of the reviewed copy: the as-is copy where the
     business's version is one, else the restyled one."""
-    for root in (AS_IS, NAMING):
+    for root in [AS_IS, NAMING] + [os.path.join(HERE, b) for b in BATCHES]:
         d = os.path.join(root, REVIEWED.get(form, form))
-        if os.path.exists(os.path.join(d, "mapping.json")):
+        # (both: the 2026-11-01 batch came from the other computer with its
+        #  mappings but not its context, and there is nothing to match against)
+        if (os.path.exists(os.path.join(d, "mapping.json"))
+                and os.path.exists(os.path.join(d, "context.json"))):
             return (json.load(open(os.path.join(d, "context.json"), encoding="utf-8")),
                     json.load(open(os.path.join(d, "mapping.json"), encoding="utf-8")), d)
     return None, None, None

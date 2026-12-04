@@ -1870,6 +1870,10 @@ def restyle_page(page, fonts, size, pad, centre_tol, min_indent, keep_size_ratio
         else:
             b = fitz.Rect(ln["bbox"])
             rects += clip_out(fitz.Rect(b.x0 - pad, b.y0 - pad, b.x1 + pad, b.y1 + pad), keeps)
+    # the tick boxes being kept, where they stand before anything is erased
+    boxes_before = [(c[0], fitz.Rect(c[3]), c[2][1]) for t in page.get_texttrace()
+                    for c in t["chars"] if c[0] in TICK_GLYPHS
+                    and any(fitz.Rect(c[3]).intersects(k) for k in keeps)]
     forget(page)                       # the page is about to change
     for r in rects:
         page.add_redact_annot(r, fill=None, cross_out=False)
@@ -1878,9 +1882,40 @@ def restyle_page(page, fonts, size, pad, centre_tol, min_indent, keep_size_ratio
                           graphics=fitz.PDF_REDACT_LINE_ART_NONE,
                           text=fitz.PDF_REDACT_TEXT_REMOVE)
 
+    # A kept tick box that shared its run of text with words being erased can
+    # slide along when they go: RRSP Withdrawal's "Transfer to RRIF: [] New
+    # []" had its boxes 30 and 41pt to the right, on top of the words. One
+    # that is not where it was comes off and is drawn as the square it is.
+    moved_boxes = []
+    if boxes_before:
+        after = [(c[0], fitz.Rect(c[3]), c[2][1]) for t in page.get_texttrace()
+                 for c in t["chars"] if c[0] in TICK_GLYPHS]
+        home = lambda r, rs: any(abs(r.x0 - o.x0) <= 1 and abs(r.y0 - o.y0) <= 1 for o in rs)
+        lost = [b for b in boxes_before if not home(b[1], [a[1] for a in after])]
+        strays = [a for a in after if not home(a[1], [b[1] for b in boxes_before])]
+        if lost and len(strays) == len(lost):
+            for code, r, base in strays:
+                page.add_redact_annot(r, fill=None, cross_out=False)
+            page.apply_redactions(images=fitz.PDF_REDACT_IMAGE_NONE,
+                                  graphics=fitz.PDF_REDACT_LINE_ART_NONE,
+                                  text=fitz.PDF_REDACT_TEXT_REMOVE)
+            for code, r, base in lost:
+                # where the glyph inks: a 12pt MS-Gothic box is a square
+                # 8.5pt across, 1.5pt in from its left and top
+                u = r.height / 12
+                page.draw_rect(fitz.Rect(r.x0 + 1.5 * u, r.y0 + 1.5 * u,
+                                         r.x0 + 10 * u, r.y0 + 10 * u),
+                               color=(0, 0, 0), width=0.6, overlay=True)
+                moved_boxes.append((code, r, base))
+            issues.append(("tick_box_redrawn",
+                           f"{len(lost)} tick box(es) that slid when the words beside "
+                           f"them were set again, drawn back where they were"))
+
     # --- redraw ------------------------------------------------------------
     expected = Counter()        # glyph-count changes made on purpose
     expected.update(dropped)
+    for code, _r, base in moved_boxes:      # now a drawn square, not a glyph
+        expected[(base, code)] -= 1
     for chars, _text, _home in hidden_under:
         for c in chars:
             expected[(c[2][1], c[0])] -= 1
@@ -2044,6 +2079,9 @@ def restyle_page(page, fonts, size, pad, centre_tol, min_indent, keep_size_ratio
 
 # ...or a form code with its revision date in brackets: "EST 107 (06/15)",
 # "500-091 Libro Credit Union (01/23)"
+# tick boxes typed as characters in a symbol font (Arial has none of them)
+TICK_GLYPHS = {0x2610, 0x2611, 0x2612, 0x25A1, 0x2751}
+
 FOOTER_TEXT = re.compile(r"\bpage\s*\d+\s*(of\s*\d+)?\b|\brev(ised|ision)?\.?\s*\d|©"
                          r"|\(\d{1,2}/\d{2,4}\)", re.I)
 
@@ -2533,6 +2571,14 @@ def inline_field_lines(src):
                   or (x[0] >= b.x1 - 2 and x[0] - b.x1 <= 120)]
         if not beside:
             continue
+        # A box hanging under a line to sign on, with only a comma beside it,
+        # is where the signer's name goes - Designated Lottery's "Per: ____ /
+        # , [name box]" - not a blank in a sentence: lined, it drew a stray
+        # line across the signing rows
+        if (not any(re.search(r"[A-Za-z0-9$]", x[4]) for x in beside)
+                and any(b.y0 - 8 <= c[2][1] <= b.y0 + 2 and b.x0 - 2 <= c[3][0] <= b.x1 + 2
+                        for c in unders)):
+            continue
         if any(x[0] < b.x1 - 2 and x[2] > b.x0 + 2 for x in row):
             continue                                  # words inside the box
         if any(b.y1 - 6 <= (r.y0 + r.y1) / 2 <= b.y1 + 6
@@ -2963,7 +3009,7 @@ borrower borrowers producer producers mortgagor lessee lessees member members
 authorized authorizing authorised staff of the please print or type signing
 officer import from above per and applicant applicants co holder holders
 annuitant grantor spouse trustee trustees printed here sign s
-signed credit union libro representative
+signed credit union libro representative replacement settlor contributor
 witnessed by commissioner commissioners oaths notary public for request agent as office a
 if two more are required limited
 authorization employee officers attorney attorneys title
@@ -2984,7 +3030,7 @@ SIGN_JOINS = {"and", "or", "of", "the", "per", "s", "a", "by", "for", "as"}
 # ___" is in signing words from end to end and is a block of names.
 SIGN_ROLE = re.compile(r"sign|witness|borrower|owner|member|joint|producer|mortgagor|attorney|"
                        r"bind the corporation|"
-                       r"lessee|applicant|holder|annuitant|grantor|spouse|trustee|"
+                       r"lessee|applicant|holder|annuitant|grantor|spouse|trustee|settlor|contributor|"
                        r"officer|staff|authori[sz]ed", re.I)
 
 
@@ -3109,10 +3155,29 @@ def signing_areas(page, min_rules=2):
     # "Per:" is an officer's only where the officer binds a corporation under
     # it: LIRA Fed's "Per: ___" lines are Libro's officers signing as agent for
     # the Trustee, and those stay as printed
+    officer_label = lambda t: t.strip(" :").lower() in ("per", "name", "title")
+
+    def binds_below(y, near=None):
+        """Bind-the-corporation words under height y: within 60pt, or further
+        down across nothing but officers' rows - Collabria's two officers'
+        "Per: / Name: / Title:" stand over one "I/We have authority to bind
+        the Corporation", 140pt under the first "Per:"."""
+        for o in lines:
+            if not BINDS.search(o["text"]) or not 0 < o["box"].y0 - y:
+                continue
+            if near is not None and not near(o):
+                continue
+            if o["box"].y0 - y <= 60:
+                return True
+            between = [m for m in lines if y + 2 < m["box"].y0 < o["box"].y0 - 2
+                       and m["box"].x0 < o["box"].x1 and o["box"].x0 < m["box"].x1]
+            if o["box"].y0 - y <= 200 and between and all(officer_label(m["text"]) for m in between):
+                return True
+        return False
+
     for l in lines:
         if l.get("per"):
-            l["signing"] = any(BINDS.search(o["text"]) and 0 < o["box"].y0 - l["box"].y0 <= 60
-                               for o in lines)
+            l["signing"] = binds_below(l["box"].y0)
 
     # A line the width of the words just over it is their underline, not
     # somewhere to sign: Safe Deposit's "Owner Signatures" heading had its
@@ -3196,8 +3261,11 @@ def signing_areas(page, min_rules=2):
             if left_:
                 w = max(left_, key=lambda w: w[2])
                 said_ = signing_words(w[4])
+                # (a joining word says nothing on its own: the "of" before
+                #  "of ___, ___" in a sentence made its blank a signing line)
                 r["cap"] = {"box": fitz.Rect(w[:4]), "text": w[4],
-                            "signing": bool(said_) and all(x in SIGN_WORDS for x in said_)}
+                            "signing": bool(said_) and all(x in SIGN_WORDS for x in said_)
+                                       and any(x not in SIGN_JOINS or x == "per" for x in said_)}
         if r["cap"] is None and r.get("label"):
             r["cap"] = r["label"]
         r["role"] = role(r["cap"])
@@ -3205,16 +3273,14 @@ def signing_areas(page, min_rules=2):
     # the corporation" - is where the officer signs, though its caption only
     # says "Name"
     for r in rules:
-        r["corp"] = any(BINDS.search(l["text"]) and 0 < l["box"].y0 - r["y"] <= 60
-                        and l["box"].x0 - 220 < r["x1"] and r["x0"] < l["box"].x1 + 220
-                        for l in lines)
+        r["corp"] = binds_below(r["y"], lambda l: l["box"].x0 - 220 < r["x1"]
+                                and r["x0"] < l["box"].x1 + 220)
         # (not its "Title:" line, where the officer's title is written)
         if r["cap"] is not None and r["cap"]["text"].strip().lower().startswith("title"):
             r["role"] = "name"
             continue
-        if r["role"] in ("name", "signature") and any(
-                BINDS.search(l["text"]) and 0 < l["box"].y0 - r["y"] <= 60
-                and l["box"].x0 < r["x1"] and r["x0"] < l["box"].x1 for l in lines):
+        if r["role"] in ("name", "signature") and binds_below(
+                r["y"], lambda l: l["box"].x0 < r["x1"] and r["x0"] < l["box"].x1):
             r["role"] = "signature"
     # Whose a line is can depend on the one above it. "Trustee: ___ Witness:
     # ___" over "Signature: ___ Signature: ___" is two people, each with a
@@ -3268,8 +3334,44 @@ def signing_areas(page, min_rules=2):
                 and chain[-1]["x1"] - chain[0]["x0"] > page.rect.width * 0.7
                 and all(o["cap"] is None for o in chain))
     long_lines = [r for r in rules if r["cap"] is None and chained(r)]
+
+    # A blank written into a sentence is the sentence's: "This agreement is
+    # being signed on the ___ day of ___, ___ in the city/town/village of
+    # ___, ___." (Designated Lottery Trust, 2026-11-27 batch) - its blanks
+    # were taken for signing lines and erased with the block, and what was
+    # left read "signed on the ___ day in the city/town/village of". Such a
+    # blank runs on into the sentence's next word on its own line, or closes
+    # a clause with a comma or full stop; a line to sign on does neither.
+    def in_sentence(r):
+        if r.get("label") or (r["cap"] is not None and r["cap"]["signing"]):
+            return False
+        # (drawn or typed) between the words of a sentence on its own row -
+        # words of something other than signing on either side of it
+        # ("Per: ____" has a word before its line and none after: an officer's)
+        row_ = [w for w in words if w[1] - 1 <= r["y"] <= w[3] + 3 and "_" not in w[4]
+                and re.search(r"[A-Za-z]", w[4]) and not signing_words(w[4])]
+        if (any(0 <= r["x0"] - w[2] <= 60 for w in row_)
+                and any(0 <= w[0] - r["x1"] <= 60 for w in row_)):
+            return True
+        if not r["typed"]:
+            return False
+        b = r["box"]
+        word = next((w for w in words if fitz.Rect(w[:4]) == b), None)
+        if word is not None and word[4].rstrip()[-1:] in ",.":
+            return True
+        return any(abs(w[3] - b.y1) <= 2 and 0 <= w[0] - b.x1 <= 12
+                   and re.search(r"[A-Za-z]", w[4]) and not signing_words(w[4])
+                   for w in words)
+
+    sentence = [r for r in rules if in_sentence(r)]
+    # and a line drawn under one of those blanks is that blank's
+    sentence += [r for r in rules if r not in sentence and not r["typed"]
+                 and (r["cap"] is None or not r["cap"]["signing"])
+                 and any(s["typed"] and abs(r["y"] - s["y"]) <= 4
+                         and min(r["x1"], s["x1"]) - max(r["x0"], s["x0"]) > 0.5 * (r["x1"] - r["x0"])
+                         for s in sentence)]
     usable = sorted((r for r in rules
-                     if r not in long_lines
+                     if r not in long_lines and r not in sentence
                      and not any(abs(r["y"] - y) <= 6 for y in corp_rows)
                      and ((r["cap"] is None and not blank_of_something_else(r))
                           or (r["cap"] is not None and r["cap"]["signing"])
@@ -3288,6 +3390,13 @@ def signing_areas(page, min_rules=2):
             # (and where members' rows give way to a corporation's officers:
             #  Hypothecation's two ways of signing are two blocks, not one)
             switch = r["corp"] != run[-1]["corp"] and abs(r["y"] - run[-1]["y"]) > 6
+            # (but not another of the same rows: four "*Replacement Signing
+            #  Officer Signature" rows over one "We have the authority to
+            #  bind" are one block - only the last is near enough the words
+            #  to count as the corporation's, and it was cut off on its own)
+            if switch and r["cap"] is not None and any(
+                    o["cap"] is not None and o["cap"]["text"] == r["cap"]["text"] for o in run):
+                switch = False
             if r["y"] - run[-1]["y"] > reach_ or between or switch:
                 areas.append(run)
                 run = []
@@ -3529,18 +3638,29 @@ def standard_signing(page, area, fonts, size, margin=36.0):
                     and not fitz.Rect(w.rect).intersects(box) and not w.rect.is_empty]
     ground = min(below + draws + fields_below + [page.rect.height - margin])
     floor = ground - max(4.0, 2 * size)
+    # a field is the area's if it sits in it: a form that arrives already
+    # coded has a page-sized DNA_REQ cover over everything, and counted as
+    # the area's it made each row 900pt tall (Loan Conversion, 2026-11-27)
+    def in_area(w):
+        r = fitz.Rect(w.rect)
+        return (r.intersects(box) and r.height <= box.height + 40
+                and box.y0 - 20 <= (r.y0 + r.y1) / 2 <= box.y1 + 20)
     # a staff row for each staff member who signs there: the estate forms
     # have two Libro witnesses, each with a signature field of their own
-    staff_sigs = [w for w in page.widgets() if fitz.Rect(w.rect).intersects(box)
+    staff_sigs = [w for w in page.widgets() if in_area(w)
                   and STAFFISH.search(w.field_name or "")
                   and w.field_type == fitz.PDF_WIDGET_TYPE_SIGNATURE]
-    staff_rows = max(1, len(staff_sigs))
+    # (or a row for each row of staff fields: Safe Deposit Access has two
+    #  staff rows with no signature field between them)
+    staff_rows = max(1, len(staff_sigs),
+                     len(staff_field_rows([w for w in page.widgets() if in_area(w)
+                                           and STAFFISH.search(w.field_name or "")])))
     rows = member_rows(area) + staff_rows
     lead = size * 1.2                       # a caption line
     # a row has to hold the tallest field that will be moved onto it, with
     # the caption of the row above still clear of the field's top
     tallest = max([fitz.Rect(w.rect).height for w in page.widgets()
-                   if fitz.Rect(w.rect).intersects(box)] + [0.0])
+                   if in_area(w)] + [0.0])
     # Rows wanted with clear air between a caption and the next row's field
     # (0.8 of a line); the old tightest - 3pt of air - is the last resort.
     # At the tightest, the client's Assignment of Life Insurance Policy had
@@ -3657,7 +3777,7 @@ def standard_signing(page, area, fonts, size, margin=36.0):
 
     # the fields in the area stay the same fields - their names are how the
     # client's system fills them - and are moved, not made again
-    held = sorted((w for w in page.widgets() if fitz.Rect(w.rect).intersects(box)),
+    held = sorted((w for w in page.widgets() if in_area(w)),
                   key=lambda w: (round(w.rect.y0), w.rect.x0))
     # Fields travel as a signer's group: a signer's name can be three fields
     # on one line - first name, initial, surname - and they belong in one
@@ -3693,8 +3813,17 @@ def standard_signing(page, area, fonts, size, margin=36.0):
         # more groups than the area has signers: a signer's details are
         # spread over more lines than 24pt takes in - Masterline's officer
         # has a Name line and a Title line - and the closest join up
+        # (never two rows alike - the same fields at the same places are two
+        #  signers, whatever the count says: Safe Deposit Access's four
+        #  Trustee rows, counted as three, had two put in one cell)
+        alike = lambda a, b: (len(a) == len(b) and all(
+            abs(x - y) <= 6 for x, y in zip(sorted(w.rect.x0 for w in a),
+                                            sorted(w.rect.x0 for w in b))))
         while area["members"] and len(groups) > area["members"]:
-            k = min(range(1, len(groups)),
+            joinable = [k for k in range(1, len(groups)) if not alike(groups[k], groups[k - 1])]
+            if not joinable:
+                break
+            k = min(joinable,
                     key=lambda k: min(mid(w) for w in groups[k])
                     - max(mid(w) for w in groups[k - 1]))
             groups[k - 1] += groups.pop(k)
@@ -3886,7 +4015,13 @@ def standard_signing(page, area, fonts, size, margin=36.0):
     # "[Libro_witness1.fullname1.label1.name]" otherwise had no cell at all.
     staff_sigs = [w for w in staff_held if w.field_type == SIG]
     staff_groups = [[w] for w in staff_sigs] or [[]]
+    # with no signature field to gather round, each row of staff fields is
+    # one staff member's
+    if not staff_sigs and staff_held:
+        staff_groups = staff_field_rows(staff_held)
     for w in staff_held:
+        if not staff_sigs:
+            break
         if w.field_type == SIG and staff_sigs:
             continue
         k = (min(range(len(staff_sigs)),
@@ -4033,7 +4168,22 @@ def kept_on_declaration(old, new):
 
 
 NO_ROOM_AREAS = []     # (page number, box, members) of areas the block did not fit
-STAFFISH = re.compile(r"witness|staff", re.I)   # a staff member's field, by its name
+# a staff member's field, by its name (REQUESTUSER and PRIMARY_SIGN_DATE are
+# the staff row's on a form that has been through naming)
+STAFFISH = re.compile(r"witness|staff|^REQUESTUSER|^PRIMARY_SIGN_DATE$", re.I)
+
+
+def staff_field_rows(fields):
+    """Staff fields in rows, top down: fields within 10pt of each other's
+    middle are one row."""
+    rows = []
+    for w in sorted(fields, key=lambda w: (w.rect.y0 + w.rect.y1) / 2):
+        m = (w.rect.y0 + w.rect.y1) / 2
+        if rows and m - (rows[-1][-1].rect.y0 + rows[-1][-1].rect.y1) / 2 <= 10:
+            rows[-1].append(w)
+        else:
+            rows.append([w])
+    return rows
 
 
 def signing_excluded(name, path=None):
@@ -4501,6 +4651,11 @@ def split_trailing_rule(spans):
         # rules set apart by a tab - Mortgagor's witness and signature lines -
         # lost the first one, and the census was told to expect it gone
         if n and out and out[-1]["text"][-1:].isspace():
+            break
+        # (split at a tab stop the spaces are gone and the piece says so:
+        #  Ownership Closure's "____   ____   ____" signing row lost its
+        #  first two lines, taken with the last as one rule)
+        if n and out and s.get("tab"):
             break
     return out, style, removed
 
@@ -6072,8 +6227,13 @@ def plan_header(page, title, fonts, args):
         aspect = pix.width / pix.height
     asc, desc = font.ascender * size, -font.descender * size
 
+    # (on the page: Loan Extension - Small Business has something printed
+    #  40pt off its left edge, and the logo set at the content's edge came
+    #  out cut in half)
+    lx = ext.x0 if ext.x0 >= 0 else (args.page_margin if args.page_margin is not None else 36.0)
+
     def layout(top_of_logo):
-        logo = fitz.Rect(ext.x0, top_of_logo, ext.x0 + args.logo_size * aspect,
+        logo = fitz.Rect(lx, top_of_logo, lx + args.logo_size * aspect,
                          top_of_logo + args.logo_size)
         texts = wrap_title(title, font, size, args.title_width) if title else []
         block = (len(texts) - 1) * lead + asc + desc

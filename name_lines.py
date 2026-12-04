@@ -56,6 +56,49 @@ def grids(page):
     return out
 
 
+def rename(w, name):
+    """Give a widget's field a new name. A widget that is the one kid of a
+    field (Acrobat keeps the field and its widget apart - the 2026-12-04
+    Security Agreements) is renamed on the field: setting the widget's own
+    name there makes 'OLD.NEW'."""
+    doc = w.parent.parent
+    par = doc.xref_get_key(w.xref, "Parent")
+    if par[0] == "xref":
+        px = int(par[1].split()[0])
+        kids = doc.xref_get_key(px, "Kids")
+        if kids[0] == "array" and len(kids[1].strip("[]").split()) == 3:
+            doc.xref_set_key(px, "T", fitz.get_pdf_str(name))
+            if doc.xref_get_key(w.xref, "T")[0] != "null":
+                doc.xref_set_key(w.xref, "T", "null")
+            return
+    w.field_name = name
+    w.update()
+
+
+def drop_field(page, w):
+    """Delete a widget, and the field over it when it was that field's only
+    widget: PyMuPDF leaves the emptied field in the form's list, still
+    holding the name, and the designer then finds the name taken."""
+    doc = page.parent
+    par = doc.xref_get_key(w.xref, "Parent")
+    px = int(par[1].split()[0]) if par[0] == "xref" else None
+    if px is not None:
+        kids = doc.xref_get_key(px, "Kids")
+        if not (kids[0] == "array" and len(kids[1].strip("[]").split()) == 3):
+            px = None
+    page.delete_widget(w)
+    if px is None:
+        return
+    cat = doc.pdf_catalog()
+    acro = doc.xref_get_key(cat, "AcroForm")
+    owner = int(acro[1].split()[0]) if acro[0] == "xref" else cat
+    key = "Fields" if acro[0] == "xref" else "AcroForm/Fields"
+    fl = doc.xref_get_key(owner, key)
+    held = doc.xref_object(int(fl[1].split()[0])) if fl[0] == "xref" else fl[1]
+    refs = [r for r in re.findall(r"(\d+) 0 R", held) if int(r) != px]
+    doc.xref_set_key(owner, key, "[" + " ".join(f"{r} 0 R" for r in refs) + "]")
+
+
 def widen(page, said):
     done = 0
     for first, second, third, fourth in grids(page):
@@ -104,11 +147,10 @@ def widen(page, said):
         names = [w.field_name for w in (second, third, fourth)]
         first.rect = fitz.Rect(f.x0, f.y0, end, f.y1)
         first.update()
-        page.delete_widget(second)
+        drop_field(page, second)
         # the names after the first move up one, so they stay 1, 2, ...
         for w, n in ((third, names[0]), (fourth, names[1])):
-            w.field_name = n
-            w.update()
+            rename(w, n)
         said.append(f"page {page.number + 1}: {first.field_name} now runs the full line; "
                     f"{names[2]} (one name slot) dropped, {names[0]} and {names[1]} on the line below")
         done += 1
